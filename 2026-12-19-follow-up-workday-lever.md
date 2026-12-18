@@ -28,3 +28,9 @@ Refusals by some companies no longer stop the others.
 * Workday is slow: Intel took 498 s and AVEVA 417 s, longer than the 300 s health-check limit.
 * The full 830-company run was not repeated, so the totals in the main report are unchanged.
 * The India filter still reads only the first location.
+
+## India filter and other locations (added later the same day)
+* A job now also counts when another of its listed locations names India. Rippling checks every location before skipping a job.
+* On the same saved jobs from the full run: 19,515 → 19,592 usable (**+77**: Lever 26, Greenhouse 24, Recruitee 18, Ashby 8, Personio 1).
+* **Correction:** the main report's "up to 1,257" was far too high. It counted any other location that passed the filter, including bare "Remote" entries. That item is resolved.
+* Tests: ats 263/263 (one database test failed on the first attempt and passed on rerun), api 19/19, no type errors.
