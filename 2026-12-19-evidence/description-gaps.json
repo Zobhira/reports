@@ -1,0 +1,98 @@
+{
+ "ashby": {
+  "listable": 645,
+  "empty": 0,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "lever": {
+  "listable": 1229,
+  "empty": 9,
+  "withSections": 1080,
+  "missing": 1080,
+  "missingChars": 3861372,
+  "hasYearsOnlyInMissing": 767
+ },
+ "greenhouse": {
+  "listable": 1878,
+  "empty": 0,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "smartrecruiters": {
+  "listable": 4797,
+  "empty": 56,
+  "withSections": 4677,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "personio": {
+  "listable": 25,
+  "empty": 1,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "recruitee": {
+  "listable": 255,
+  "empty": 0,
+  "withSections": 200,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "breezyhr": {
+  "listable": 5,
+  "empty": 5,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "teamtailor": {
+  "listable": 23,
+  "empty": 0,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "manatal": {
+  "listable": 31,
+  "empty": 0,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "oracle": {
+  "listable": 7353,
+  "empty": 2524,
+  "withSections": 4705,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "rippling": {
+  "listable": 90,
+  "empty": 0,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ },
+ "keka": {
+  "listable": 3184,
+  "empty": 18,
+  "withSections": 0,
+  "missing": 0,
+  "missingChars": 0,
+  "hasYearsOnlyInMissing": 0
+ }
+}
