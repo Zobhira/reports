@@ -1,0 +1,11 @@
+✖ GET /companies returns a page of companies with a nextCursor (444.0747ms)
+✖ getCompanyJobs returns normalized jobs from the company ATS connector (457.0595ms)
+ℹ tests 19
+ℹ pass 17
+ℹ fail 2
+✖ failing tests:
+✖ GET /companies returns a page of companies with a nextCursor (444.0747ms)
+✖ getCompanyJobs returns normalized jobs from the company ATS connector (457.0595ms)
+ℹ tests 2
+ℹ pass 2
+ℹ fail 0

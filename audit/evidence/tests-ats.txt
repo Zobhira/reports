@@ -1,0 +1,8 @@
+✖ companyExists returns false when no row matches provider+token (252.768ms)
+✖ insertCandidate inserts a new row and returns true (1178.6484ms)
+ℹ tests 234
+ℹ pass 232
+ℹ fail 2
+✖ failing tests:
+✖ companyExists returns false when no row matches provider+token (252.768ms)
+✖ insertCandidate inserts a new row and returns true (1178.6484ms)

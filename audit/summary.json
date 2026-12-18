@@ -1,0 +1,2637 @@
+{
+ "jobs": 38247,
+ "P": {
+  "ashby": {
+   "reg": 167,
+   "att": 167,
+   "ok": 162,
+   "fail": 5,
+   "zero": 5,
+   "withIndia": 31,
+   "raw": 5366,
+   "invalid": 0,
+   "placeholder": 15,
+   "locOut": 4707,
+   "india": 192,
+   "remoteInd": 8,
+   "remoteUnc": 444,
+   "dupe": 0,
+   "eligible": 644,
+   "target": 145,
+   "reqs": 167,
+   "r429": 0,
+   "r404": 5,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 83504644,
+   "normBytes": 5650403,
+   "retries": 0,
+   "f": {
+    "title": 644,
+    "location": 644,
+    "description": 644,
+    "applyUrl": 644,
+    "postedAt": 644,
+    "employmentType": 644,
+    "department": 644,
+    "externalId": 644
+   },
+   "levels": {
+    "junior": 86,
+    "senior": 403,
+    "fresher": 21,
+    "mid": 37,
+    "unclear": 96,
+    "internship": 1
+   },
+   "types": {
+    "full_time": 609,
+    "contract": 8,
+    "part_time": 27
+   },
+   "rawKeys": {
+    "id": 5366,
+    "title": 5366,
+    "department": 5366,
+    "team": 5366,
+    "employmentType": 5366,
+    "location": 5366,
+    "shouldDisplayCompensationOnJobPostings": 5366,
+    "secondaryLocations": 1115,
+    "publishedAt": 5366,
+    "isListed": 5366,
+    "isRemote": 4477,
+    "workplaceType": 4477,
+    "address": 5249,
+    "jobUrl": 5366,
+    "applyUrl": 5366,
+    "descriptionHtml": 5366,
+    "descriptionPlain": 5366,
+    "compensation": 5366
+   },
+   "medMs": 305,
+   "p95": 669,
+   "avgMs": 355
+  },
+  "greenhouse": {
+   "reg": 162,
+   "att": 162,
+   "ok": 155,
+   "fail": 7,
+   "zero": 4,
+   "withIndia": 79,
+   "raw": 18288,
+   "invalid": 0,
+   "placeholder": 46,
+   "locOut": 16364,
+   "india": 1270,
+   "remoteInd": 23,
+   "remoteUnc": 585,
+   "dupe": 20,
+   "eligible": 1878,
+   "target": 385,
+   "reqs": 162,
+   "r429": 0,
+   "r404": 7,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 246720894,
+   "normBytes": 15440530,
+   "retries": 0,
+   "f": {
+    "title": 1878,
+    "location": 1878,
+    "description": 1878,
+    "applyUrl": 1878,
+    "postedAt": 1878,
+    "department": 1878,
+    "externalId": 1878
+   },
+   "levels": {
+    "unclear": 324,
+    "senior": 1169,
+    "junior": 188,
+    "mid": 118,
+    "fresher": 66,
+    "internship": 13
+   },
+   "types": {},
+   "rawKeys": {
+    "absolute_url": 18288,
+    "data_compliance": 18288,
+    "internal_job_id": 18246,
+    "location": 18288,
+    "metadata": 15191,
+    "id": 18288,
+    "updated_at": 18288,
+    "requisition_id": 17508,
+    "title": 18288,
+    "company_name": 18288,
+    "first_published": 18286,
+    "language": 18288,
+    "application_deadline": 5,
+    "content": 18288,
+    "departments": 18275,
+    "offices": 18188,
+    "ai_disclaimer": 1651,
+    "include_ai_disclaimer": 5813,
+    "ai_opt_out_request_url": 9929,
+    "education": 3797,
+    "employment": 392
+   },
+   "medMs": 468,
+   "p95": 2984,
+   "avgMs": 915
+  },
+  "lever": {
+   "reg": 113,
+   "att": 113,
+   "ok": 112,
+   "fail": 1,
+   "zero": 6,
+   "withIndia": 83,
+   "raw": 4146,
+   "invalid": 0,
+   "placeholder": 7,
+   "locOut": 2633,
+   "india": 1402,
+   "remoteInd": 20,
+   "remoteUnc": 84,
+   "dupe": 2,
+   "eligible": 1506,
+   "target": 226,
+   "reqs": 113,
+   "r429": 0,
+   "r404": 1,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 64076291,
+   "normBytes": 4612393,
+   "retries": 0,
+   "f": {
+    "title": 1506,
+    "location": 1506,
+    "description": 1492,
+    "applyUrl": 1506,
+    "postedAt": 1506,
+    "employmentType": 1125,
+    "department": 1500,
+    "externalId": 1506
+   },
+   "levels": {
+    "junior": 88,
+    "senior": 925,
+    "unclear": 355,
+    "internship": 34,
+    "mid": 57,
+    "fresher": 47
+   },
+   "types": {
+    "full_time": 1015,
+    "internship": 24,
+    "other": 29,
+    "contract": 56,
+    "part_time": 1
+   },
+   "rawKeys": {
+    "additionalPlain": 2575,
+    "additional": 2638,
+    "categories": 4146,
+    "createdAt": 4146,
+    "descriptionPlain": 3942,
+    "description": 4096,
+    "id": 4146,
+    "lists": 3010,
+    "text": 4146,
+    "country": 4060,
+    "workplaceType": 4146,
+    "opening": 1514,
+    "openingPlain": 1514,
+    "descriptionBody": 3981,
+    "descriptionBodyPlain": 3742,
+    "hostedUrl": 4146,
+    "applyUrl": 4146,
+    "salaryDescription": 519,
+    "salaryDescriptionPlain": 519,
+    "salaryRange": 1177
+   },
+   "medMs": 561,
+   "p95": 3561,
+   "avgMs": 1062
+  },
+  "smartrecruiters": {
+   "reg": 97,
+   "att": 97,
+   "ok": 97,
+   "fail": 0,
+   "zero": 11,
+   "withIndia": 84,
+   "raw": 1260,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 0,
+   "india": 1192,
+   "remoteInd": 0,
+   "remoteUnc": 68,
+   "dupe": 39,
+   "eligible": 1260,
+   "target": 438,
+   "reqs": 1357,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 20692541,
+   "normBytes": 2741133,
+   "retries": 0,
+   "f": {
+    "title": 1260,
+    "location": 1260,
+    "description": 1205,
+    "applyUrl": 1260,
+    "postedAt": 1260,
+    "employmentType": 1259,
+    "externalId": 1260,
+    "levelHint": 419,
+    "department": 1140
+   },
+   "levels": {
+    "senior": 704,
+    "junior": 214,
+    "fresher": 156,
+    "unclear": 118,
+    "internship": 21,
+    "mid": 47
+   },
+   "types": {
+    "full_time": 1214,
+    "contract": 23,
+    "part_time": 6,
+    "internship": 16
+   },
+   "rawKeys": {
+    "list": 1260,
+    "detail": 1260
+   },
+   "medMs": 268,
+   "p95": 525,
+   "avgMs": 317
+  },
+  "personio": {
+   "reg": 17,
+   "att": 17,
+   "ok": 16,
+   "fail": 1,
+   "zero": 0,
+   "withIndia": 7,
+   "raw": 156,
+   "invalid": 0,
+   "placeholder": 1,
+   "locOut": 121,
+   "india": 17,
+   "remoteInd": 2,
+   "remoteUnc": 15,
+   "dupe": 0,
+   "eligible": 34,
+   "target": 10,
+   "reqs": 17,
+   "r429": 0,
+   "r404": 1,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 2265976,
+   "normBytes": 313616,
+   "retries": 0,
+   "f": {
+    "title": 34,
+    "location": 34,
+    "applyUrl": 34,
+    "postedAt": 34,
+    "employmentType": 33,
+    "department": 30,
+    "externalId": 34,
+    "description": 33
+   },
+   "levels": {
+    "unclear": 7,
+    "junior": 5,
+    "senior": 17,
+    "mid": 3,
+    "internship": 2
+   },
+   "types": {
+    "part_time": 1,
+    "contract": 4,
+    "full_time": 25,
+    "internship": 1,
+    "temporary": 1,
+    "other": 1
+   },
+   "rawKeys": {
+    "id": 156,
+    "subcompany": 148,
+    "office": 156,
+    "department": 145,
+    "recruitingCategory": 127,
+    "name": 156,
+    "jobDescriptions": 112,
+    "jobDescriptionCombined": 112,
+    "employmentType": 156,
+    "seniority": 156,
+    "schedule": 156,
+    "yearsOfExperience": 108,
+    "occupation": 156,
+    "occupationCategory": 156,
+    "createdAt": 156,
+    "applyUrl": 156,
+    "keywords": 116,
+    "salaryInformation": 12,
+    "additionalOffices": 57
+   },
+   "medMs": 1267,
+   "p95": 2919,
+   "avgMs": 1383
+  },
+  "teamtailor": {
+   "reg": 2,
+   "att": 2,
+   "ok": 2,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 1,
+   "raw": 29,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 6,
+   "india": 23,
+   "remoteInd": 0,
+   "remoteUnc": 0,
+   "dupe": 0,
+   "eligible": 23,
+   "target": 6,
+   "reqs": 2,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 625682,
+   "normBytes": 158207,
+   "retries": 0,
+   "f": {
+    "title": 23,
+    "location": 23,
+    "description": 23,
+    "applyUrl": 23,
+    "postedAt": 23,
+    "employmentType": 23,
+    "externalId": 23
+   },
+   "levels": {
+    "junior": 2,
+    "senior": 17,
+    "mid": 4
+   },
+   "types": {
+    "full_time": 23
+   },
+   "rawKeys": {
+    "id": 29,
+    "title": 29,
+    "url": 29,
+    "date_published": 29,
+    "content_html": 29,
+    "_jobposting": 29
+   },
+   "medMs": 1271,
+   "p95": 1271,
+   "avgMs": 1000
+  },
+  "breezyhr": {
+   "reg": 2,
+   "att": 2,
+   "ok": 2,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 1,
+   "raw": 13,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 8,
+   "india": 1,
+   "remoteInd": 3,
+   "remoteUnc": 1,
+   "dupe": 0,
+   "eligible": 5,
+   "target": 0,
+   "reqs": 2,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 12818,
+   "normBytes": 1637,
+   "retries": 0,
+   "f": {
+    "title": 5,
+    "location": 5,
+    "applyUrl": 5,
+    "postedAt": 5,
+    "employmentType": 5,
+    "department": 5,
+    "externalId": 5
+   },
+   "levels": {
+    "unclear": 5
+   },
+   "types": {
+    "contract": 5
+   },
+   "rawKeys": {
+    "id": 13,
+    "friendly_id": 13,
+    "name": 13,
+    "url": 13,
+    "published_date": 13,
+    "type": 13,
+    "location": 13,
+    "department": 10,
+    "salary": 0,
+    "company": 13,
+    "locations": 13
+   },
+   "medMs": 717,
+   "p95": 717,
+   "avgMs": 550
+  },
+  "manatal": {
+   "reg": 4,
+   "att": 4,
+   "ok": 4,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 4,
+   "raw": 32,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 1,
+   "india": 31,
+   "remoteInd": 0,
+   "remoteUnc": 0,
+   "dupe": 0,
+   "eligible": 31,
+   "target": 16,
+   "reqs": 4,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 156734,
+   "normBytes": 143152,
+   "retries": 0,
+   "f": {
+    "title": 31,
+    "description": 31,
+    "externalId": 31,
+    "location": 27
+   },
+   "levels": {
+    "senior": 15,
+    "junior": 7,
+    "internship": 5,
+    "mid": 1,
+    "fresher": 3
+   },
+   "types": {},
+   "rawKeys": {
+    "id": 32,
+    "status": 32,
+    "visibility": 32,
+    "is_pinned": 32,
+    "is_hide_salary": 32,
+    "payment_frequency": 32,
+    "currency": 32,
+    "minimum_salary": 21,
+    "maximum_salary": 21,
+    "location": 32,
+    "translations": 32,
+    "client": 4
+   },
+   "medMs": 413,
+   "p95": 894,
+   "avgMs": 478
+  },
+  "recruitee": {
+   "reg": 21,
+   "att": 21,
+   "ok": 21,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 20,
+   "raw": 1663,
+   "invalid": 0,
+   "placeholder": 6,
+   "locOut": 1305,
+   "india": 312,
+   "remoteInd": 25,
+   "remoteUnc": 15,
+   "dupe": 1,
+   "eligible": 352,
+   "target": 64,
+   "reqs": 21,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 28542506,
+   "normBytes": 1317513,
+   "retries": 0,
+   "f": {
+    "title": 352,
+    "location": 352,
+    "description": 352,
+    "applyUrl": 352,
+    "postedAt": 352,
+    "employmentType": 352,
+    "department": 309,
+    "externalId": 352
+   },
+   "levels": {
+    "senior": 156,
+    "mid": 10,
+    "internship": 6,
+    "junior": 38,
+    "unclear": 132,
+    "fresher": 10
+   },
+   "types": {
+    "full_time": 297,
+    "internship": 2,
+    "contract": 48,
+    "part_time": 5
+   },
+   "rawKeys": {
+    "created_at": 1663,
+    "options_phone": 1663,
+    "position": 1663,
+    "experience_code": 1663,
+    "updated_at": 1663,
+    "guid": 1663,
+    "highlight": 579,
+    "locations_question_required": 1663,
+    "close_at": 0,
+    "state_name": 1639,
+    "open_questions": 1424,
+    "max_hours_per_week": 314,
+    "education_code": 1663,
+    "slug": 1663,
+    "options_cv": 1663,
+    "postal_code": 224,
+    "on_site": 1663,
+    "state_code": 1639,
+    "hybrid": 1663,
+    "country": 1663,
+    "location_question_visible": 1663,
+    "published_at": 1663,
+    "mailbox_email": 1663,
+    "options_photo": 1663,
+    "salary": 1663,
+    "title": 1663,
+    "category_code": 1663,
+    "options_cover_letter": 1663,
+    "department": 1538,
+    "max_hours": 299,
+    "options_title": 1663,
+    "locations_question": 1662,
+    "requirements": 1245,
+    "description": 1663,
+    "careers_url": 1663,
+    "options_salutation": 1663,
+    "location": 1663,
+    "locations_question_type": 1663,
+    "sharing_title": 1663,
+    "cover_image": 48,
+    "remote": 1663,
+    "tags": 668,
+    "sharing_description": 1663,
+    "dynamic_fields": 20,
+    "sharing_image": 69,
+    "id": 1663,
+    "translations": 1663,
+    "company_name": 1663,
+    "employment_type_code": 1663,
+    "country_code": 1663,
+    "min_hours": 300,
+    "locations": 1663,
+    "city": 1663,
+    "status": 1663,
+    "careers_apply_url": 1663,
+    "min_hours_per_week": 315
+   },
+   "medMs": 1893,
+   "p95": 3278,
+   "avgMs": 2095
+  },
+  "workday": {
+   "reg": 92,
+   "att": 24,
+   "ok": 2,
+   "fail": 22,
+   "zero": 0,
+   "withIndia": 2,
+   "raw": 59,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 1,
+   "india": 58,
+   "remoteInd": 0,
+   "remoteUnc": 0,
+   "dupe": 0,
+   "eligible": 58,
+   "target": 2,
+   "reqs": 305,
+   "r429": 289,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 8407772,
+   "normBytes": 108950,
+   "retries": 0,
+   "f": {
+    "title": 58,
+    "location": 58,
+    "description": 10,
+    "applyUrl": 58,
+    "postedAt": 27,
+    "employmentType": 10,
+    "externalId": 58
+   },
+   "levels": {
+    "senior": 40,
+    "unclear": 16,
+    "junior": 2
+   },
+   "types": {
+    "full_time": 10
+   },
+   "rawKeys": {
+    "posting": 59,
+    "detail": 59
+   },
+   "medMs": 256,
+   "p95": 1485,
+   "avgMs": 479
+  },
+  "oracle": {
+   "reg": 29,
+   "att": 29,
+   "ok": 28,
+   "fail": 1,
+   "zero": 0,
+   "withIndia": 28,
+   "raw": 3589,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 0,
+   "india": 3519,
+   "remoteInd": 4,
+   "remoteUnc": 66,
+   "dupe": 244,
+   "eligible": 3589,
+   "target": 762,
+   "reqs": 3654,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 1,
+   "bytes": 59459427,
+   "normBytes": 24084806,
+   "retries": 0,
+   "f": {
+    "title": 3589,
+    "location": 3589,
+    "description": 3165,
+    "applyUrl": 3589,
+    "postedAt": 3589,
+    "employmentType": 2193,
+    "department": 2122,
+    "externalId": 3589
+   },
+   "levels": {
+    "junior": 349,
+    "senior": 2190,
+    "mid": 197,
+    "unclear": 637,
+    "internship": 22,
+    "fresher": 194
+   },
+   "types": {
+    "full_time": 1957,
+    "part_time": 6,
+    "other": 230
+   },
+   "rawKeys": {
+    "requisition": 3589,
+    "detail": 3589
+   },
+   "medMs": 396,
+   "p95": 594,
+   "avgMs": 447
+  },
+  "rippling": {
+   "reg": 1,
+   "att": 1,
+   "ok": 1,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 1,
+   "raw": 91,
+   "invalid": 0,
+   "placeholder": 0,
+   "locOut": 0,
+   "india": 90,
+   "remoteInd": 1,
+   "remoteUnc": 0,
+   "dupe": 3,
+   "eligible": 91,
+   "target": 21,
+   "reqs": 92,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 2057213,
+   "normBytes": 1389620,
+   "retries": 0,
+   "f": {
+    "title": 91,
+    "location": 91,
+    "description": 91,
+    "applyUrl": 91,
+    "postedAt": 91,
+    "employmentType": 91,
+    "department": 91,
+    "externalId": 91
+   },
+   "levels": {
+    "junior": 12,
+    "senior": 68,
+    "fresher": 6,
+    "mid": 3,
+    "unclear": 2
+   },
+   "types": {
+    "full_time": 91
+   },
+   "rawKeys": {
+    "list": 91,
+    "detail": 91
+   },
+   "medMs": 387,
+   "p95": 579,
+   "avgMs": 427
+  },
+  "keka": {
+   "reg": 123,
+   "att": 123,
+   "ok": 123,
+   "fail": 0,
+   "zero": 0,
+   "withIndia": 123,
+   "raw": 3555,
+   "invalid": 0,
+   "placeholder": 1,
+   "locOut": 341,
+   "india": 3209,
+   "remoteInd": 0,
+   "remoteUnc": 4,
+   "dupe": 79,
+   "eligible": 3213,
+   "target": 2535,
+   "reqs": 123,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "timeouts": 0,
+   "bytes": 40614972,
+   "normBytes": 22382862,
+   "retries": 0,
+   "f": {
+    "title": 3213,
+    "location": 3191,
+    "description": 3195,
+    "applyUrl": 3213,
+    "postedAt": 3208,
+    "department": 3154,
+    "minExperienceYears": 2802,
+    "externalId": 3213
+   },
+   "levels": {
+    "junior": 1071,
+    "senior": 648,
+    "fresher": 741,
+    "mid": 568,
+    "internship": 155,
+    "unclear": 30
+   },
+   "types": {},
+   "rawKeys": {
+    "id": 3555,
+    "title": 3555,
+    "description": 3536,
+    "departmentIdentifier": 3555,
+    "departmentName": 3485,
+    "excerpt": 3533,
+    "jobLocations": 3284,
+    "jobType": 3555,
+    "experience": 3102,
+    "salaryRange": 3555,
+    "salaryRangeFormat": 1535,
+    "publishedOn": 3555,
+    "publishedSinceDays": 3555,
+    "skillNames": 706,
+    "jobNumber": 1395,
+    "ogImagePath": 63
+   },
+   "medMs": 434,
+   "p95": 1410,
+   "avgMs": 558
+  }
+ },
+ "latency": {
+  "median": 348,
+  "p95": 948,
+  "requests": 6019
+ },
+ "company": {
+  "avg": 1921,
+  "median": 487,
+  "p95": 9963
+ },
+ "errors": {
+  "greenhouse: invalid token or endpoint (404)": 7,
+  "ashby: invalid token or endpoint (404)": 5,
+  "workday: rate limited": 22,
+  "lever: invalid token or endpoint (404)": 1,
+  "personio: invalid token or endpoint (404)": 1,
+  "oracle: other": 1
+ },
+ "errorKinds": {
+  "invalid token or endpoint (404)": 14,
+  "rate limited": 22,
+  "other": 1
+ },
+ "round": {
+  "smartrecruiters:100": 2,
+  "keka:100": 1
+ },
+ "dup": {
+  "dupSameId": 0,
+  "dupSameTitleLoc": 1379,
+  "dupSameDesc": 862,
+  "crossCompanyGroups": 0,
+  "crossEx": []
+ },
+ "skills": {
+  "jobs": 12684,
+  "withAny": 10210,
+  "avg": 4.112898139388205,
+  "median": 3,
+  "dist": {
+   "0": 2474,
+   "6-10": 2015,
+   "3-5": 3667,
+   "11+": 1185,
+   "1-2": 3343
+  },
+  "unique": 158,
+  "top": [
+   [
+    "Communication",
+    6458
+   ],
+   [
+    "Leadership",
+    3078
+   ],
+   [
+    "Collaboration",
+    2453
+   ],
+   [
+    "Python",
+    1645
+   ],
+   [
+    "Excel",
+    1626
+   ],
+   [
+    "SQL",
+    1345
+   ],
+   [
+    "AWS",
+    1289
+   ],
+   [
+    "Agile",
+    1215
+   ],
+   [
+    "Attention to Detail",
+    1152
+   ],
+   [
+    "Azure",
+    1082
+   ],
+   [
+    "CI/CD",
+    1067
+   ],
+   [
+    "REST API",
+    994
+   ],
+   [
+    "Stakeholder Management",
+    938
+   ],
+   [
+    "Software Testing",
+    874
+   ],
+   [
+    "Interpersonal Skills",
+    806
+   ],
+   [
+    "Networking",
+    728
+   ],
+   [
+    "DevOps",
+    717
+   ],
+   [
+    "Java",
+    683
+   ],
+   [
+    "GCP",
+    682
+   ],
+   [
+    "Kubernetes",
+    676
+   ],
+   [
+    "C",
+    654
+   ],
+   [
+    "Negotiation",
+    633
+   ],
+   [
+    "Project Management",
+    616
+   ],
+   [
+    "Risk Management",
+    616
+   ],
+   [
+    "Git",
+    557
+   ]
+  ]
+ },
+ "age": {
+  "0-7": 1649,
+  "91-365": 3561,
+  "8-30": 2817,
+  "31-90": 2939,
+  "365+": 1651,
+  "none": 67
+ },
+ "basis": {
+  "title level suffix or description": 326,
+  "title (strong word)": 1384,
+  "title (soft word)": 4494,
+  "description": 1783,
+  "nothing (unclear)": 1722,
+  "ATS level label": 386,
+  "ATS years field": 2589
+ },
+ "contradictions": 1585,
+ "contraEx": [
+  {
+   "company": "Kong",
+   "title": "Senior Technical Support Engineer",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "Harvey",
+   "title": "Senior Engineering Manager, Backend",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "FamPay",
+   "title": "Product Manager",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "OpenAI",
+   "title": "Account Director, Large Enterprise",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "ElevenLabs",
+   "title": "Partner Manager - Public Sector Partnerships",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "Sarvam AI",
+   "title": "Engagement Manager",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "Sarvam AI",
+   "title": "Product Manager",
+   "byDesc": "junior",
+   "final": "senior"
+  },
+  {
+   "company": "Sarvam AI",
+   "title": "Solution Architect",
+   "byDesc": "junior",
+   "final": "senior"
+  }
+ ],
+ "restrictN": 18,
+ "restrict": [
+  {
+   "company": "Samsara",
+   "title": "Enterprise Core Sales Engineer - Northeast",
+   "location": "Remote - MA; Remote - NJ; Remote - NY; Remote - PA",
+   "text": " various SaaS-based integrations Must be located within and authorized to work in the United States An ideal candidate also has: Bachelor’s of Science degree o"
+  },
+  {
+   "company": "Samsara",
+   "title": "Enterprise Core Sales Engineer - Southeast",
+   "location": "Remote - FL; Remote - GA; Remote - NC; Remote - TN",
+   "text": " various SaaS-based integrations Must be located within and authorized to work in the United States An ideal candidate also has: Bachelor’s of Science degree o"
+  },
+  {
+   "company": "Samsara",
+   "title": "Enterprise Core Sales Engineer - TOLA",
+   "location": "Remote - OK; Remote - TX",
+   "text": " various SaaS-based integrations Must be located within and authorized to work in the United States An ideal candidate also has: Bachelor’s of Science degree o"
+  },
+  {
+   "company": "Samsara",
+   "title": "Enterprise Sales Engineer- Northeast",
+   "location": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+   "text": " various SaaS-based integrations Must be located within and authorized to work in the United States An ideal candidate also has: Bachelor's of Science degree o"
+  },
+  {
+   "company": "UiPath",
+   "title": "Enterprise Sales Executive — Regional Banking & Credit Unions",
+   "location": "Remote-Texas",
+   "text": "rred Ability to travel approximately 50% Candidates must be authorized to work in the United States #LI-BS1 Maybe you don’t tick all the boxes above—but still "
+  },
+  {
+   "company": "UiPath",
+   "title": "Principal AI Architect, Sales - Life Sciences ",
+   "location": "Remote-Texas",
+   "text": "ice, or contract research organizations. Candidates must be authorized to work in the United States for this role. Ability to travel up to 25% #LI-KS6 Maybe yo"
+  },
+  {
+   "company": "UiPath",
+   "title": "Principal AI Solutions Architect – Healthcare (Presales)",
+   "location": "Remote-Texas",
+   "text": "isory roles. Logistics Up to 25% travel. Candidates must be authorized to work in the United States. #LI-KS6 Maybe you don’t tick all the boxes above—but still"
+  },
+  {
+   "company": "UiPath",
+   "title": "Technical Account Manager - Federal ",
+   "location": "Remote-Virginia",
+   "text": "e with government security requirements. Candidates must be authorized to work in the United States for this role Develop reusable POC templates, deployment ac"
+  },
+  {
+   "company": "UiPath",
+   "title": "Manager, Customer Success - Pub Sec",
+   "location": "Remote-Washington, D.C.",
+   "text": " people management and team leadership · Candidates must be authorized to work in the United States for this role · Proven track record in broad portfolio impa"
+  },
+  {
+   "company": "UiPath",
+   "title": "Associate Sales Representative - Federal Civilian",
+   "location": "Remote-Maryland",
+   "text": "ving skills and a self-starter mentality Candidates must be authorized to work in the United States for this role #LI-BS1 Maybe you don’t tick all the boxes ab"
+  },
+  {
+   "company": "UiPath",
+   "title": "Associate Sales Representative - Public Sector",
+   "location": "Remote-Maryland",
+   "text": "ving skills and a self-starter mentality Candidates must be authorized to work in the United States for this role #LI-BS1 Maybe you don’t tick all the boxes ab"
+  },
+  {
+   "company": "UiPath",
+   "title": "Renewals Specialist ",
+   "location": "Remote",
+   "text": " Sales Navigator for account management. Candidates must be authorized to work in the United States for this role. #LI-KS6 Maybe you don’t tick all the boxes a"
+  }
+ ],
+ "rejectedLoc": [
+  [
+   "San Francisco",
+   1324
+  ],
+  [
+   "London",
+   806
+  ],
+  [
+   "United States",
+   593
+  ],
+  [
+   "Seoul, South Korea",
+   418
+  ],
+  [
+   "Hybrid",
+   400
+  ],
+  [
+   "San Francisco, CA",
+   303
+  ],
+  [
+   "Singapore",
+   301
+  ],
+  [
+   "Tokyo, Japan",
+   290
+  ],
+  [
+   "New York City",
+   284
+  ],
+  [
+   "New York",
+   260
+  ],
+  [
+   "Remote - US",
+   258
+  ],
+  [
+   "(none)",
+   251
+  ],
+  [
+   "San Mateo, CA, United States",
+   231
+  ],
+  [
+   "Remote - USA",
+   227
+  ],
+  [
+   "Dublin, Ireland",
+   217
+  ],
+  [
+   "London, United Kingdom",
+   209
+  ],
+  [
+   "San Mateo, CA United States",
+   190
+  ],
+  [
+   "San Francisco, CA | New York City, NY",
+   180
+  ],
+  [
+   "San Francisco, California",
+   169
+  ],
+  [
+   "New York, NY",
+   168
+  ],
+  [
+   "Remote - United States",
+   158
+  ],
+  [
+   "Tokyo",
+   147
+  ],
+  [
+   "Paris, France",
+   144
+  ],
+  [
+   "London, UK",
+   143
+  ],
+  [
+   "Chicago",
+   143
+  ],
+  [
+   "Taipei, Taiwan",
+   141
+  ],
+  [
+   "United Kingdom",
+   128
+  ],
+  [
+   "United States of America",
+   126
+  ],
+  [
+   "Remote, United States",
+   120
+  ],
+  [
+   "Sydney, Australia",
+   119
+  ],
+  [
+   "Santa Clara, California",
+   118
+  ],
+  [
+   "Bangkok, Thailand",
+   116
+  ],
+  [
+   "Remote US",
+   114
+  ],
+  [
+   "Dublin",
+   113
+  ],
+  [
+   "Amsterdam, Netherlands",
+   110
+  ],
+  [
+   "US-CA-Menlo Park",
+   108
+  ],
+  [
+   "Toronto",
+   96
+  ],
+  [
+   "Philippines",
+   93
+  ],
+  [
+   "Canada",
+   90
+  ],
+  [
+   "Barcelona, Spain",
+   90
+  ],
+  [
+   "Manila, Philippines",
+   85
+  ],
+  [
+   "Distributed",
+   82
+  ],
+  [
+   "San Francisco, CA • New York, NY • United States",
+   78
+  ],
+  [
+   "Poland",
+   77
+  ],
+  [
+   "Austin",
+   74
+  ],
+  [
+   "Mountain View, CA, USA",
+   73
+  ],
+  [
+   "San Francisco, CA | New York City, NY | Seattle, WA",
+   72
+  ],
+  [
+   "Remote Canada",
+   70
+  ],
+  [
+   "New York City Office",
+   70
+  ],
+  [
+   "Bangkok",
+   70
+  ],
+  [
+   "New York, New York, USA",
+   69
+  ],
+  [
+   "Manchester",
+   68
+  ],
+  [
+   "United States (Remote)",
+   67
+  ],
+  [
+   "Amsterdam",
+   67
+  ],
+  [
+   "London, England",
+   67
+  ],
+  [
+   "Bay Area, CA, United States of America",
+   66
+  ],
+  [
+   "Mexico City, Mexico",
+   65
+  ],
+  [
+   "London, Greater London",
+   64
+  ],
+  [
+   "Chicago, Illinois",
+   62
+  ],
+  [
+   "San Francisco HQ",
+   62
+  ],
+  [
+   "New York City, NY",
+   61
+  ],
+  [
+   "South Korea",
+   61
+  ],
+  [
+   "Spain",
+   60
+  ],
+  [
+   "San Francisco, California, United States",
+   59
+  ],
+  [
+   "Washington, DC",
+   59
+  ],
+  [
+   "In-Office",
+   59
+  ],
+  [
+   "Sydney",
+   58
+  ],
+  [
+   "Mexico",
+   57
+  ],
+  [
+   "United States - Remote",
+   56
+  ],
+  [
+   "Germany",
+   55
+  ],
+  [
+   "New York, United States",
+   55
+  ],
+  [
+   "Berlin, Germany",
+   54
+  ],
+  [
+   "Singapore, Singapore",
+   54
+  ],
+  [
+   "New York, New York",
+   53
+  ],
+  [
+   "Seattle",
+   52
+  ],
+  [
+   "San Francisco Bay Area",
+   51
+  ],
+  [
+   "Santa Clara, California, USA",
+   50
+  ],
+  [
+   "Munich, Germany",
+   49
+  ],
+  [
+   "Los Angeles, California, United States",
+   49
+  ],
+  [
+   "Shanghai, China",
+   48
+  ],
+  [
+   "US-WA-Bellevue",
+   48
+  ],
+  [
+   "Remote - Canada",
+   46
+  ],
+  [
+   "Remote, US",
+   46
+  ],
+  [
+   "Madrid, Spain",
+   45
+  ],
+  [
+   "California",
+   45
+  ],
+  [
+   "San Francisco, CA, United States",
+   43
+  ],
+  [
+   "Buenos Aires, Argentina",
+   42
+  ],
+  [
+   "London, England, United Kingdom",
+   41
+  ],
+  [
+   "New York Office",
+   41
+  ],
+  [
+   "Mexico City",
+   40
+  ],
+  [
+   "Toronto, Canada",
+   39
+  ],
+  [
+   "San Francisco, CA, USA",
+   39
+  ],
+  [
+   "San Francisco, CA, US; Remote, US",
+   39
+  ],
+  [
+   "Sweden",
+   38
+  ],
+  [
+   "US - Remote",
+   38
+  ],
+  [
+   "San Francisco, USA",
+   38
+  ],
+  [
+   "Toronto, ON, Canada",
+   38
+  ],
+  [
+   "Austin, TX",
+   37
+  ],
+  [
+   "San Francisco Office",
+   37
+  ],
+  [
+   "Lehi, UT, US",
+   37
+  ],
+  [
+   "USA - Remote",
+   36
+  ],
+  [
+   "Japan",
+   36
+  ],
+  [
+   "Remote (United States | Canada)",
+   36
+  ],
+  [
+   "United States, Remote",
+   36
+  ],
+  [
+   "New York City, United States",
+   36
+  ],
+  [
+   "São Paulo",
+   35
+  ],
+  [
+   "Mountain View, California",
+   35
+  ],
+  [
+   "Palo Alto, CA",
+   35
+  ],
+  [
+   "Tokyo, JPN",
+   35
+  ],
+  [
+   "Warsaw, Poland",
+   34
+  ],
+  [
+   "Chicago, Illinois, United States",
+   34
+  ],
+  [
+   "Tel Aviv",
+   34
+  ],
+  [
+   "Mountain View, CA, USA; San Francisco, CA, USA",
+   34
+  ],
+  [
+   "Melbourne, Australia",
+   33
+  ],
+  [
+   "Hong Kong",
+   33
+  ],
+  [
+   "West Midlands",
+   33
+  ],
+  [
+   "Canada - Remote (ON, AB, BC, or NS Only)",
+   33
+  ],
+  [
+   "Australia",
+   32
+  ],
+  [
+   "Milan, Italy",
+   32
+  ],
+  [
+   "Stockholm, Sweden",
+   32
+  ],
+  [
+   "Vancouver, BC",
+   32
+  ],
+  [
+   "Prague, Czech Republic",
+   32
+  ],
+  [
+   "Remote",
+   31
+  ],
+  [
+   "New York City, NY; San Francisco, CA",
+   31
+  ],
+  [
+   "Remote - Germany",
+   30
+  ],
+  [
+   "Argentina",
+   30
+  ],
+  [
+   "Malaysia",
+   30
+  ],
+  [
+   "Warsaw",
+   30
+  ],
+  [
+   "Lausanne",
+   30
+  ],
+  [
+   "Baku",
+   30
+  ],
+  [
+   "Milpitas",
+   30
+  ],
+  [
+   "Dubai, United Arab Emirates",
+   29
+  ],
+  [
+   "Brazil",
+   29
+  ],
+  [
+   "New York, New York, United States",
+   29
+  ],
+  [
+   "Mountain View, CA",
+   29
+  ],
+  [
+   "Surrey",
+   29
+  ],
+  [
+   "Cardiff, London or Remote (UK)",
+   29
+  ],
+  [
+   "Remote - US: Select locations",
+   29
+  ],
+  [
+   "California, United States",
+   28
+  ],
+  [
+   "France",
+   28
+  ],
+  [
+   "Foster City, CA",
+   28
+  ],
+  [
+   "Lisbon, Portugal",
+   28
+  ],
+  [
+   "Kuala Lumpur, Malaysia",
+   28
+  ],
+  [
+   "Oakland, California, United States, AMER",
+   28
+  ],
+  [
+   "Seattle, Washington, United States",
+   28
+  ],
+  [
+   "Ireland",
+   27
+  ],
+  [
+   "Mountain View, California; San Francisco, California",
+   27
+  ],
+  [
+   "Remote - UK",
+   27
+  ],
+  [
+   "Boston, MA",
+   27
+  ],
+  [
+   "Remote, United Kingdom",
+   27
+  ],
+  [
+   "Indonesia",
+   26
+  ],
+  [
+   "Billerica, MA",
+   26
+  ],
+  [
+   "New York City, NY; San Francisco, CA; Seattle, WA",
+   26
+  ],
+  [
+   "Shanghai",
+   26
+  ],
+  [
+   "San Francisco, CA; New York, NY",
+   26
+  ],
+  [
+   "Remote - Canada: Select locations",
+   26
+  ],
+  [
+   "New York, NY; Pittsburgh, PA",
+   26
+  ],
+  [
+   "Colombia",
+   25
+  ],
+  [
+   "Bellevue",
+   25
+  ],
+  [
+   "Toronto, Ontario, Canada",
+   25
+  ],
+  [
+   "Denver, Colorado, United States, AMER",
+   25
+  ],
+  [
+   "Jakarta",
+   25
+  ],
+  [
+   "Makati",
+   25
+  ],
+  [
+   "LONDON",
+   25
+  ],
+  [
+   "Birmingham",
+   25
+  ],
+  [
+   "Dallas",
+   24
+  ],
+  [
+   "Paris",
+   24
+  ],
+  [
+   "North America",
+   24
+  ],
+  [
+   "Remote - Mexico",
+   24
+  ],
+  [
+   "Portugal",
+   24
+  ],
+  [
+   "Los Angeles",
+   24
+  ],
+  [
+   "Greece",
+   24
+  ],
+  [
+   "Hybrid - San Francisco",
+   24
+  ],
+  [
+   "Tel Aviv, Israel",
+   24
+  ],
+  [
+   "Taoyuan, Taiwan",
+   24
+  ],
+  [
+   "Bulgaria",
+   24
+  ],
+  [
+   "South Yorkshire",
+   24
+  ],
+  [
+   "Den Haag, Netherlands",
+   24
+  ],
+  [
+   "Switzerland",
+   23
+  ],
+  [
+   "Boston",
+   23
+  ],
+  [
+   "Tokyo, Japan ",
+   23
+  ],
+  [
+   "San Francisco, CA | Seattle, WA",
+   23
+  ],
+  [
+   "Austin, Texas",
+   23
+  ],
+  [
+   "Bucharest",
+   23
+  ],
+  [
+   "Beijing, China",
+   23
+  ],
+  [
+   "Montreal",
+   23
+  ],
+  [
+   "Serbia",
+   23
+  ],
+  [
+   "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   23
+  ],
+  [
+   "Essex",
+   23
+  ],
+  [
+   "Kuwait City, Kuwait",
+   23
+  ],
+  [
+   "Los Angeles, United States",
+   23
+  ],
+  [
+   "CDMX, Mexico",
+   23
+  ],
+  [
+   "Thailand",
+   22
+  ],
+  [
+   "Sao Paulo, Brazil",
+   22
+  ],
+  [
+   "Dallas, Texas, United States",
+   22
+  ],
+  [
+   "Chicago, IL",
+   22
+  ],
+  [
+   "Columbus, Ohio",
+   22
+  ],
+  [
+   "Palo Alto",
+   22
+  ],
+  [
+   "TLV",
+   22
+  ],
+  [
+   "Cincinnati, United States",
+   22
+  ],
+  [
+   "Toronto, Ontario",
+   21
+  ],
+  [
+   "N/A",
+   21
+  ],
+  [
+   "Remote, Canada; Remote, United States",
+   21
+  ],
+  [
+   "Bethesda, MD",
+   21
+  ],
+  [
+   "Leeds",
+   21
+  ],
+  [
+   "Kfar Saba",
+   21
+  ],
+  [
+   "seoul, South Korea",
+   21
+  ],
+  [
+   "Boston, Massachusetts",
+   20
+  ],
+  [
+   "São Paulo, Brazil",
+   20
+  ],
+  [
+   "Berlin",
+   20
+  ],
+  [
+   "San Francisco (HQ)",
+   20
+  ],
+  [
+   "Kuala Lumpur",
+   20
+  ],
+  [
+   "Birmingham, West Midlands",
+   20
+  ],
+  [
+   "Philadelphia, United States",
+   20
+  ],
+  [
+   "Seattle, WA",
+   19
+  ],
+  [
+   "Munich",
+   19
+  ],
+  [
+   "Costa Rica",
+   19
+  ],
+  [
+   "USA",
+   19
+  ],
+  [
+   "US California (Redwood City) - Office",
+   19
+  ],
+  [
+   "Remote - Singapore",
+   19
+  ],
+  [
+   "Hybrid - San Francisco, New York City, Austin",
+   19
+  ],
+  [
+   "Mountain View, USA",
+   19
+  ],
+  [
+   "San Francisco, CA - Hybrid",
+   19
+  ],
+  [
+   "Hertfordshire",
+   19
+  ],
+  [
+   "Italy",
+   18
+  ],
+  [
+   "Seoul",
+   18
+  ],
+  [
+   "Atlanta, Georgia, United States",
+   18
+  ],
+  [
+   "Chile",
+   18
+  ],
+  [
+   "Seattle, Washington",
+   18
+  ],
+  [
+   "Remote - Japan",
+   18
+  ],
+  [
+   "remote (EU)",
+   18
+  ],
+  [
+   "JP-Tokyo",
+   18
+  ],
+  [
+   "GB-London",
+   18
+  ],
+  [
+   "San Francisco, CA or Remote (USA)",
+   18
+  ],
+  [
+   "Belgium",
+   18
+  ],
+  [
+   "Remote UK",
+   18
+  ],
+  [
+   "San Francisco, United States",
+   18
+  ],
+  [
+   "Barcelona",
+   18
+  ],
+  [
+   "Boston, Massachusetts, USA",
+   18
+  ],
+  [
+   "Houston, Texas, United States",
+   18
+  ],
+  [
+   "Remote - Americas",
+   18
+  ],
+  [
+   "Mexico City / CDMX / Mexico",
+   18
+  ],
+  [
+   "Sao Paulo / SP / Brazil",
+   18
+  ],
+  [
+   "Metro Manila",
+   18
+  ],
+  [
+   "United Kindom, United Kingdom",
+   18
+  ],
+  [
+   "Texas, United States",
+   17
+  ],
+  [
+   "Atlanta, Georgia",
+   17
+  ],
+  [
+   "Remote (United States)",
+   17
+  ],
+  [
+   "US",
+   17
+  ],
+  [
+   "New York, NY; San Francisco, CA",
+   17
+  ]
+ ],
+ "acceptedRemote": [
+  [
+   "Remote",
+   444
+  ],
+  [
+   "World Wide - Remote",
+   196
+  ],
+  [
+   "Santa Clara, CA or Remote",
+   39
+  ],
+  [
+   "Remote ",
+   29
+  ],
+  [
+   "U.S. (Remote)",
+   22
+  ],
+  [
+   "Ukraine, Remote",
+   20
+  ],
+  [
+   "Remote U.S.",
+   15
+  ],
+  [
+   "Global Remote",
+   12
+  ],
+  [
+   "Remote, ro",
+   11
+  ],
+  [
+   "Romania, Remote",
+   11
+  ],
+  [
+   "Slovakia, Remote",
+   11
+  ],
+  [
+   "Remote HQ",
+   9
+  ],
+  [
+   "Bulgaria, Remote",
+   9
+  ],
+  [
+   "NY, SF or Remote ",
+   8
+  ],
+  [
+   "Remote, de",
+   8
+  ],
+  [
+   "Remote, ca",
+   8
+  ],
+  [
+   "Remote, Worldwide",
+   8
+  ],
+  [
+   "Czech Republic, Remote",
+   8
+  ],
+  [
+   "Remote-Texas",
+   7
+  ],
+  [
+   "Remote Role",
+   7
+  ],
+  [
+   "Atlanta, GA - Remote; Denver, CO - Hybrid",
+   7
+  ],
+  [
+   "Remote - U.S.",
+   6
+  ],
+  [
+   "Remote, pl",
+   6
+  ],
+  [
+   "DE_Remote",
+   6
+  ],
+  [
+   "Remote - Washington D.C.",
+   5
+  ],
+  [
+   "Remote - DC",
+   5
+  ],
+  [
+   " -REMOTE, BULGARIA-",
+   5
+  ],
+  [
+   "Remote - Global",
+   5
+  ],
+  [
+   "Remote, Maryland; Remote, Virginia; Remote, Washington D.C.",
+   5
+  ],
+  [
+   "São Paulo, br",
+   5
+  ],
+  [
+   "Tbilisi, Georgia",
+   5
+  ],
+  [
+   "Costa Rica, Remote",
+   5
+  ],
+  [
+   "Remote - Texas",
+   4
+  ],
+  [
+   "Remote - TX",
+   4
+  ],
+  [
+   "Remote - SF Bay Area",
+   4
+  ],
+  [
+   "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
+   4
+  ],
+  [
+   "Remote-Taipei",
+   4
+  ],
+  [
+   "U.S. Remote",
+   4
+  ],
+  [
+   "Remote, Texas",
+   4
+  ],
+  [
+   "Ann Arbor, MI - Remote",
+   4
+  ],
+  [
+   "Remote, hu",
+   4
+  ],
+  [
+   "Remote Spain",
+   4
+  ],
+  [
+   "Remote Poland",
+   4
+  ],
+  [
+   "Atlanta (Remote Friendly)",
+   4
+  ],
+  [
+   "Buenos Aires, Argentina",
+   4
+  ],
+  [
+   "(none)",
+   4
+  ],
+  [
+   "Anywhere USA, United States, Remote",
+   4
+  ],
+  [
+   "Remote - California",
+   3
+  ],
+  [
+   "Remote - Virginia; Remote - Washington D.C.",
+   3
+  ],
+  [
+   "California (Remote)",
+   3
+  ],
+  [
+   "Remote - OK; Remote - TX",
+   3
+  ],
+  [
+   "Remote-Virginia",
+   3
+  ],
+  [
+   "Remote (APAC)",
+   3
+  ],
+  [
+   "Remote (Central & South America)",
+   3
+  ],
+  [
+   "remote",
+   3
+  ],
+  [
+   "Remote, Virginia",
+   3
+  ],
+  [
+   "Remote, NYC, Oakland",
+   3
+  ],
+  [
+   "Remote, mx",
+   3
+  ],
+  [
+   "Remote, gb",
+   3
+  ],
+  [
+   "Remote, dk",
+   3
+  ],
+  [
+   "São Paulo, Remote",
+   3
+  ],
+  [
+   "Worldwide, Remote",
+   3
+  ],
+  [
+   "Romania – Remote",
+   3
+  ],
+  [
+   "Brussels, Belgium",
+   3
+  ],
+  [
+   "Yerevan, Armenia",
+   3
+  ],
+  [
+   "Remote - Dallas",
+   2
+  ],
+  [
+   "Remote - Washington D.C.; Washington, D.C.",
+   2
+  ],
+  [
+   "Remote - AZ",
+   2
+  ],
+  [
+   "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+   2
+  ],
+  [
+   "Remote - MA; Remote - NJ; Remote - NY; Remote - PA",
+   2
+  ],
+  [
+   "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+   2
+  ],
+  [
+   "Remote - FL; Remote - GA; Remote - NC",
+   2
+  ],
+  [
+   "Remote - IL; Remote - TX",
+   2
+  ],
+  [
+   "Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote - VA",
+   2
+  ],
+  [
+   "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
+   2
+  ],
+  [
+   "Remote - AZ; Remote - Dallas; Remote - FL; Remote - GA; Remote - Houston; Remote - PA; Remote - TX",
+   2
+  ],
+  [
+   "Remote - CA; Remote - NC",
+   2
+  ],
+  [
+   "Remote - FL; Remote - GA; Remote - PA",
+   2
+  ],
+  [
+   "San Jose, CR",
+   2
+  ],
+  [
+   "DE - remote",
+   2
+  ],
+  [
+   "Remote-Maryland",
+   2
+  ],
+  [
+   "Remote-Bangkok",
+   2
+  ],
+  [
+   "Remote-Florida",
+   2
+  ],
+  [
+   "Remote (Jamaica)",
+   2
+  ],
+  [
+   "Remote - Luxembourg",
+   2
+  ],
+  [
+   "Remote - Ireland",
+   2
+  ],
+  [
+   "São Paulo/Belo Horizonte (Remote)",
+   2
+  ],
+  [
+   "Remote (North/South America)",
+   2
+  ],
+  [
+   "Remote, KSA",
+   2
+  ],
+  [
+   "REMOTE",
+   2
+  ],
+  [
+   "Remote - Costa Rica",
+   2
+  ],
+  [
+   "Remote Globally",
+   2
+  ],
+  [
+   "Texas Remote",
+   2
+  ],
+  [
+   "California Remote",
+   2
+  ],
+  [
+   "Maryland Remote",
+   2
+  ],
+  [
+   "Remote, Washington D.C.",
+   2
+  ],
+  [
+   "Remote, Michigan",
+   2
+  ],
+  [
+   "Minneapolis, Minnesota; Remote, Iowa",
+   2
+  ],
+  [
+   "Remote, Ohio",
+   2
+  ],
+  [
+   "Remote, California",
+   2
+  ],
+  [
+   "Remote, Florida",
+   2
+  ],
+  [
+   "Idaho Falls, ID or Remote",
+   2
+  ],
+  [
+   "Oak Ridge, TN or Remote",
+   2
+  ],
+  [
+   "Africa - Remote",
+   2
+  ],
+  [
+   "APJ - Remote",
+   2
+  ],
+  [
+   "Remote, se",
+   2
+  ],
+  [
+   "New York, NY; Remote - Global; San Francisco, CA",
+   2
+  ],
+  [
+   "Sofia, bg",
+   2
+  ],
+  [
+   "Global / Remote",
+   2
+  ],
+  [
+   "Bucharest, ro",
+   2
+  ],
+  [
+   "United Arab Emirates, Remote",
+   2
+  ],
+  [
+   "Madrid, Spain",
+   2
+  ],
+  [
+   "Prague, Czechia",
+   2
+  ],
+  [
+   "Copenhagen, Denmark",
+   2
+  ],
+  [
+   "Montreal, Canada",
+   2
+  ],
+  [
+   "Andorra la Vella, Andorra",
+   2
+  ],
+  [
+   "Lahore, Pakistan",
+   2
+  ],
+  [
+   "Remote - West Coast",
+   1
+  ],
+  [
+   "Remote - Arizona",
+   1
+  ],
+  [
+   "New Jersey; Remote - Pennsylvania",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+--- location (expected, got)
+ok	India	India	Engineer	expected=true got=true
+ok	Bengaluru	Bengaluru	Engineer	expected=true got=true
+ok	Bangalore	Bangalore, KA	Engineer	expected=true got=true
+ok	Hyderabad	Hyderabad	Engineer	expected=true got=true
+ok	Delhi NCR	Delhi NCR	Engineer	expected=true got=true
+FAIL	NCR only	NCR	Engineer	expected=true got=false
+ok	Gurgaon	Gurgaon	Engineer	expected=true got=true
+ok	Multiple cities	Pune / Chennai	Engineer	expected=true got=true
+FAIL	Smaller city Surat	Surat, Gujarat	Engineer	expected=true got=false
+FAIL	State only	Karnataka	Engineer	expected=true got=false
+ok	ISO code	Mysuru, IN	Engineer	expected=true got=true
+ok	Remote India	Remote - India	Engineer	expected=true got=true
+ok	Remote worldwide	Remote - Worldwide	Engineer	expected=true got=true
+UNCERTAIN	Remote APAC	Remote - APAC	Engineer	expected=? got=true
+UNCERTAIN	Remote Asia	Remote, Asia	Engineer	expected=? got=true
+ok	Remote US only	Remote - US	Engineer	expected=false got=false
+ok	Remote Europe only	Remote (Europe)	Engineer	expected=false got=false
+ok	India and others	India; Singapore	Engineer	expected=true got=true
+UNCERTAIN	Unspecified remote	Remote	Engineer	expected=? got=true
+ok	Remote Canada	Remote, Canada	Engineer	expected=false got=false
+ok	Remote Poland	Poland (Remote)	Engineer	expected=false got=false
+FAIL	Remote Pakistan	Remote - Pakistan	Engineer	expected=false got=true
+FAIL	Remote Romania	Remote, Romania	Engineer	expected=false got=true
+FAIL	Remote California	Remote - California	Engineer	expected=false got=true
+FAIL	Remote PST	Remote (PST hours)	Engineer	expected=false got=true
+FAIL	Remote Sri Lanka	Sri Lanka (Remote)	Engineer	expected=false got=true
+ok	Indiana	Indianapolis, IN	Engineer	expected=false got=false
+ok	India in title only	null	Sales Manager - India	expected=true got=true
+FAIL	Foreign job, India market title	London, UK	India Market Analyst	expected=false got=true
+FAIL	Hyderabad Pakistan	Hyderabad, Sindh, Pakistan	Engineer	expected=false got=true
+description-only restriction: true (description is never read by the filter)
+--- experience
+ok	0-2 years	Engineer	"0-2 years of experience"	expected=fresher got=fresher
+FAIL	1-3 years	Engineer	"1-3 years of experience"	expected=junior got=fresher
+ok	2+ years	Engineer	"2+ years experience"	expected=junior got=junior
+FAIL	3-5 years	Engineer	"3-5 years experience"	expected=mid got=junior
+ok	5-8 years	Engineer	"5-8 years experience"	expected=mid got=mid
+ok	no experience	Engineer	"No prior experience required"	expected=fresher got=fresher
+FAIL	preferred not required	Engineer	"Experience not required. 5 years preferred."	expected=fresher got=mid
+FAIL	senior title, junior years	Senior Engineer	"Requires 2 years of experience"	expected=junior got=senior
+ok	junior title, senior years	Junior Engineer	"Requires 8 years of experience"	expected=junior got=junior
+FAIL	multiple	Engineer	"6 years of engineering experience, including 2 years with React"	expected=senior got=junior
+FAIL	company age	Engineer	"We have been in business for 25 years."	expected=unclear got=senior
+FAIL	company age + req	Engineer	"For 1 year we grew fast. You need 6+ years experience."	expected=senior got=fresher
+FAIL	age limit	Engineer	"Candidates must be 18 years or older."	expected=unclear got=senior
+FAIL	degree years	Engineer	"A 4 year degree is required."	expected=unclear got=mid
+FAIL	months	Engineer	"6 months of experience"	expected=fresher got=unclear
+FAIL	words	Engineer	"At least three years of experience"	expected=junior got=unclear
+ok	manager fresher	Management Trainee	""	expected=internship got=internship
+FAIL	associate	Associate Software Engineer	""	expected=junior got=unclear
+--- skills
+"JS and JavaScript" -> JavaScript
+"React.js and ReactJS" -> React
+"AWS and Amazon Web Services" -> AWS
+"Postgres and PostgreSQL" -> PostgreSQL
+"K8s and Kubernetes" -> Kubernetes
+"Node and Node.js" -> Node.js
+"C, C++ and C#" -> C++, C#, C
+"We go the extra mile. R&D team." -> 
+"Go to market strategy" -> Go
+"Proficiency in Golang" -> 
+"No Java experience needed." -> Java
+"At our company we use Python. Requirements: Excel" -> Python, Excel
+"Recruitment, sales, accounting, Tally, GST, Figma, customer support, SEO" -> Figma, SEO
+"You express ideas with a spring in your step and rest well" -> Spring Boot, Express.js, REST API
+"Java or Python or Go" -> Python, Java, Go
+"3 years of React experience" -> React
+"Nice to have: Docker. You must know Linux." -> Docker(opt), Linux(opt)
+dictionary 159 {"technology":94,"hardSkill":25,"softSkill":20,"certification":20} aliased 26

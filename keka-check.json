@@ -1,0 +1,2141 @@
+[
+ {
+  "name": "8 Views",
+  "url": "https://8views.keka.com/careers",
+  "tenant": "8views",
+  "ok": true,
+  "total": 10,
+  "listable": 3,
+  "lv": {
+   "junior": 2,
+   "senior": 1
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "A1Apps",
+  "url": "https://a1apps.keka.com/careers",
+  "tenant": "a1apps",
+  "ok": true,
+  "total": 12,
+  "listable": 7,
+  "lv": {
+   "mid": 3,
+   "junior": 3,
+   "internship": 1
+  },
+  "posted": 7,
+  "dept": 7,
+  "years": 7
+ },
+ {
+  "name": "abCoffee",
+  "url": "https://abcoffee.keka.com/careers",
+  "tenant": "abcoffee",
+  "ok": true,
+  "total": 21,
+  "listable": 21,
+  "lv": {
+   "junior": 7,
+   "senior": 6,
+   "mid": 3,
+   "fresher": 5
+  },
+  "posted": 21,
+  "dept": 21,
+  "years": 19
+ },
+ {
+  "name": "Actowiz Solutions",
+  "url": "https://actowiz.keka.com/careers",
+  "tenant": "actowiz",
+  "ok": true,
+  "total": 3,
+  "listable": 3,
+  "lv": {
+   "junior": 3
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "AccioJob",
+  "url": "https://acciojob.keka.com/careers",
+  "tenant": "acciojob",
+  "ok": true,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0
+ },
+ {
+  "name": "AdSparkx Media",
+  "url": "https://adsparkxmedia.keka.com/careers",
+  "tenant": "adsparkxmedia",
+  "ok": true,
+  "total": 7,
+  "listable": 7,
+  "lv": {
+   "junior": 5,
+   "mid": 1,
+   "senior": 1
+  },
+  "posted": 7,
+  "dept": 7,
+  "years": 7
+ },
+ {
+  "name": "21K School",
+  "url": "https://21kschool.keka.com/careers",
+  "tenant": "21kschool",
+  "ok": true,
+  "total": 38,
+  "listable": 38,
+  "lv": {
+   "junior": 21,
+   "senior": 5,
+   "fresher": 7,
+   "mid": 4,
+   "internship": 1
+  },
+  "posted": 38,
+  "dept": 38,
+  "years": 37
+ },
+ {
+  "name": "Aecor",
+  "url": "https://aecor.keka.com/careers",
+  "tenant": "aecor",
+  "ok": true,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0
+ },
+ {
+  "name": "Advait Energy Transitions",
+  "url": "https://advaitenergy.keka.com/careers",
+  "tenant": "advaitenergy",
+  "ok": true,
+  "total": 24,
+  "listable": 24,
+  "lv": {
+   "junior": 4,
+   "fresher": 2,
+   "senior": 10,
+   "mid": 8
+  },
+  "posted": 24,
+  "dept": 24,
+  "years": 24
+ },
+ {
+  "name": "Adit",
+  "url": "https://adit.keka.com/careers",
+  "tenant": "adit",
+  "ok": true,
+  "total": 20,
+  "listable": 17,
+  "lv": {
+   "junior": 10,
+   "senior": 4,
+   "mid": 1,
+   "fresher": 2
+  },
+  "posted": 17,
+  "dept": 17,
+  "years": 17
+ },
+ {
+  "name": "Agrim",
+  "url": "https://agrim.keka.com/careers",
+  "tenant": "agrim",
+  "ok": true,
+  "total": 8,
+  "listable": 8,
+  "lv": {
+   "mid": 1,
+   "internship": 3,
+   "fresher": 3,
+   "junior": 1
+  },
+  "posted": 8,
+  "dept": 8,
+  "years": 5
+ },
+ {
+  "name": "Augnito",
+  "url": "https://augnito.keka.com/careers",
+  "tenant": "augnito",
+  "ok": true,
+  "total": 4,
+  "listable": 3,
+  "lv": {
+   "mid": 2,
+   "fresher": 1
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "Airpay",
+  "url": "https://airpay.keka.com/careers",
+  "tenant": "airpay",
+  "ok": true,
+  "total": 24,
+  "listable": 24,
+  "lv": {
+   "junior": 12,
+   "senior": 9,
+   "mid": 3
+  },
+  "posted": 24,
+  "dept": 24,
+  "years": 24
+ },
+ {
+  "name": "AlgoShack",
+  "url": "https://algoshack.keka.com/careers",
+  "tenant": "algoshack",
+  "ok": true,
+  "total": 51,
+  "listable": 35,
+  "lv": {
+   "junior": 13,
+   "mid": 8,
+   "senior": 8,
+   "internship": 2,
+   "fresher": 4
+  },
+  "posted": 35,
+  "dept": 35,
+  "years": 35
+ },
+ {
+  "name": "Avyaan Management",
+  "url": "https://avyaan.keka.com/careers",
+  "tenant": "avyaan",
+  "ok": false,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0,
+  "error": "Unexpected content-type \"text/html\" from https://avyaan.keka.com/careers/api/jobs/default/active"
+ },
+ {
+  "name": "Amura Marketing Technologies",
+  "url": "https://amura.keka.com/careers",
+  "tenant": "amura",
+  "ok": true,
+  "total": 12,
+  "listable": 12,
+  "lv": {
+   "internship": 5,
+   "junior": 3,
+   "fresher": 3,
+   "senior": 1
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 12
+ },
+ {
+  "name": "Bacancy",
+  "url": "https://bacancy.keka.com/careers",
+  "tenant": "bacancy",
+  "ok": true,
+  "total": 14,
+  "listable": 14,
+  "lv": {
+   "junior": 8,
+   "senior": 3,
+   "fresher": 3
+  },
+  "posted": 14,
+  "dept": 14,
+  "years": 14
+ },
+ {
+  "name": "Beyond Key",
+  "url": "https://beyondkey.keka.com/careers",
+  "tenant": "beyondkey",
+  "ok": true,
+  "total": 22,
+  "listable": 21,
+  "lv": {
+   "mid": 7,
+   "senior": 4,
+   "junior": 7,
+   "fresher": 2,
+   "internship": 1
+  },
+  "posted": 21,
+  "dept": 21,
+  "years": 21
+ },
+ {
+  "name": "Berkowits Hair & Skin Clinic",
+  "url": "https://berkowits.keka.com/careers",
+  "tenant": "berkowits",
+  "ok": true,
+  "total": 29,
+  "listable": 29,
+  "lv": {
+   "junior": 22,
+   "senior": 3,
+   "mid": 4
+  },
+  "posted": 29,
+  "dept": 29,
+  "years": 29
+ },
+ {
+  "name": "Bliss Web Solution",
+  "url": "https://blisswebsolution.keka.com/careers",
+  "tenant": "blisswebsolution",
+  "ok": true,
+  "total": 10,
+  "listable": 10,
+  "lv": {
+   "mid": 2,
+   "fresher": 4,
+   "junior": 4
+  },
+  "posted": 10,
+  "dept": 10,
+  "years": 9
+ },
+ {
+  "name": "Cetark",
+  "url": "https://cetark.keka.com/careers",
+  "tenant": "cetark",
+  "ok": true,
+  "total": 3,
+  "listable": 3,
+  "lv": {
+   "junior": 2,
+   "fresher": 1
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "Bimex Engineers",
+  "url": "https://bimex.keka.com/careers",
+  "tenant": "bimex",
+  "ok": true,
+  "total": 8,
+  "listable": 8,
+  "lv": {
+   "junior": 4,
+   "fresher": 4
+  },
+  "posted": 8,
+  "dept": 8,
+  "years": 8
+ },
+ {
+  "name": "CleanMax",
+  "url": "https://cleanmax.keka.com/careers",
+  "tenant": "cleanmax",
+  "ok": true,
+  "total": 38,
+  "listable": 33,
+  "lv": {
+   "fresher": 7,
+   "junior": 13,
+   "senior": 2,
+   "internship": 1,
+   "mid": 9,
+   "unclear": 1
+  },
+  "posted": 33,
+  "dept": 33,
+  "years": 31
+ },
+ {
+  "name": "BrandStory",
+  "url": "https://brandstory.keka.com/careers",
+  "tenant": "brandstory",
+  "ok": true,
+  "total": 21,
+  "listable": 4,
+  "lv": {
+   "junior": 2,
+   "internship": 1,
+   "fresher": 1
+  },
+  "posted": 4,
+  "dept": 4,
+  "years": 3
+ },
+ {
+  "name": "CLIRNet",
+  "url": "https://clirnet.keka.com/careers",
+  "tenant": "clirnet",
+  "ok": true,
+  "total": 8,
+  "listable": 8,
+  "lv": {
+   "fresher": 4,
+   "unclear": 1,
+   "mid": 1,
+   "junior": 1,
+   "internship": 1
+  },
+  "posted": 8,
+  "dept": 8,
+  "years": 7
+ },
+ {
+  "name": "CloudKaptan",
+  "url": "https://cloudkaptan.keka.com/careers",
+  "tenant": "cloudkaptan",
+  "ok": true,
+  "total": 10,
+  "listable": 5,
+  "lv": {
+   "mid": 3,
+   "internship": 1,
+   "junior": 1
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "CLOUDSUFI",
+  "url": "https://cloudsufi.keka.com/careers",
+  "tenant": "cloudsufi",
+  "ok": true,
+  "total": 7,
+  "listable": 7,
+  "lv": {
+   "senior": 5,
+   "mid": 2
+  },
+  "posted": 7,
+  "dept": 7,
+  "years": 7
+ },
+ {
+  "name": "Coditude",
+  "url": "https://coditude.keka.com/careers",
+  "tenant": "coditude",
+  "ok": true,
+  "total": 21,
+  "listable": 21,
+  "lv": {
+   "mid": 10,
+   "senior": 5,
+   "internship": 4,
+   "fresher": 1,
+   "junior": 1
+  },
+  "posted": 21,
+  "dept": 21,
+  "years": 20
+ },
+ {
+  "name": "Codewinglet",
+  "url": "https://codewinglet.keka.com/careers",
+  "tenant": "codewinglet",
+  "ok": true,
+  "total": 6,
+  "listable": 6,
+  "lv": {
+   "fresher": 4,
+   "senior": 1,
+   "junior": 1
+  },
+  "posted": 6,
+  "dept": 6,
+  "years": 6
+ },
+ {
+  "name": "Discover Dollar",
+  "url": "https://discoverdollar.keka.com/careers",
+  "tenant": "discoverdollar",
+  "ok": true,
+  "total": 10,
+  "listable": 10,
+  "lv": {
+   "fresher": 1,
+   "senior": 3,
+   "internship": 4,
+   "mid": 2
+  },
+  "posted": 10,
+  "dept": 9,
+  "years": 10
+ },
+ {
+  "name": "Dr. B. Lal Clinical Laboratory",
+  "url": "https://drblal.keka.com/careers",
+  "tenant": "drblal",
+  "ok": true,
+  "total": 11,
+  "listable": 11,
+  "lv": {
+   "fresher": 4,
+   "junior": 4,
+   "mid": 1,
+   "senior": 2
+  },
+  "posted": 11,
+  "dept": 11,
+  "years": 11
+ },
+ {
+  "name": "Driver Logistics",
+  "url": "https://driverlogistics.keka.com/careers",
+  "tenant": "driverlogistics",
+  "ok": true,
+  "total": 28,
+  "listable": 28,
+  "lv": {
+   "mid": 5,
+   "fresher": 1,
+   "internship": 11,
+   "junior": 10,
+   "unclear": 1
+  },
+  "posted": 28,
+  "dept": 28,
+  "years": 22
+ },
+ {
+  "name": "E2M Solutions",
+  "url": "https://e2msolutions.keka.com/careers",
+  "tenant": "e2msolutions",
+  "ok": true,
+  "total": 31,
+  "listable": 29,
+  "lv": {
+   "fresher": 7,
+   "mid": 10,
+   "senior": 2,
+   "internship": 1,
+   "junior": 9
+  },
+  "posted": 29,
+  "dept": 29,
+  "years": 29
+ },
+ {
+  "name": "Ecosmob Technologies",
+  "url": "https://ecosmob.keka.com/careers",
+  "tenant": "ecosmob",
+  "ok": true,
+  "total": 5,
+  "listable": 5,
+  "lv": {
+   "mid": 2,
+   "junior": 2,
+   "internship": 1
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "Eka Care",
+  "url": "https://ekacare.keka.com/careers",
+  "tenant": "ekacare",
+  "ok": true,
+  "total": 25,
+  "listable": 20,
+  "lv": {
+   "senior": 2,
+   "junior": 10,
+   "fresher": 4,
+   "mid": 1,
+   "internship": 3
+  },
+  "posted": 20,
+  "dept": 20,
+  "years": 18
+ },
+ {
+  "name": "Comprinno Technologies",
+  "url": "https://comprinno.keka.com/careers",
+  "tenant": "comprinno",
+  "ok": true,
+  "total": 31,
+  "listable": 29,
+  "lv": {
+   "junior": 5,
+   "internship": 4,
+   "mid": 7,
+   "fresher": 5,
+   "senior": 8
+  },
+  "posted": 29,
+  "dept": 29,
+  "years": 29
+ },
+ {
+  "name": "Eloelo",
+  "url": "https://eloelo.keka.com/careers",
+  "tenant": "eloelo",
+  "ok": true,
+  "total": 49,
+  "listable": 38,
+  "lv": {
+   "fresher": 6,
+   "senior": 7,
+   "junior": 17,
+   "mid": 7,
+   "internship": 1
+  },
+  "posted": 38,
+  "dept": 38,
+  "years": 37
+ },
+ {
+  "name": "Entropik",
+  "url": "https://entropik.keka.com/careers",
+  "tenant": "entropik",
+  "ok": true,
+  "total": 2,
+  "listable": 2,
+  "lv": {
+   "fresher": 1,
+   "junior": 1
+  },
+  "posted": 2,
+  "dept": 2,
+  "years": 2
+ },
+ {
+  "name": "Enpro Industries",
+  "url": "https://enpro.keka.com/careers",
+  "tenant": "enpro",
+  "ok": true,
+  "total": 20,
+  "listable": 20,
+  "lv": {
+   "junior": 10,
+   "fresher": 4,
+   "mid": 3,
+   "senior": 3
+  },
+  "posted": 20,
+  "dept": 20,
+  "years": 20
+ },
+ {
+  "name": "EOV Digital",
+  "url": "https://eovdigital.keka.com/careers",
+  "tenant": "eovdigital",
+  "ok": true,
+  "total": 4,
+  "listable": 4,
+  "lv": {
+   "internship": 3,
+   "junior": 1
+  },
+  "posted": 4,
+  "dept": 4,
+  "years": 4
+ },
+ {
+  "name": "Evolve",
+  "url": "https://evolve.keka.com/careers",
+  "tenant": "evolve",
+  "ok": true,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0
+ },
+ {
+  "name": "EYP Creations",
+  "url": "https://eyp.keka.com/careers",
+  "tenant": "eyp",
+  "ok": true,
+  "total": 16,
+  "listable": 11,
+  "lv": {
+   "junior": 2,
+   "mid": 1,
+   "senior": 6,
+   "fresher": 2
+  },
+  "posted": 11,
+  "dept": 11,
+  "years": 4
+ },
+ {
+  "name": "Fairdeal Market",
+  "url": "https://fairdealmarket.keka.com/careers",
+  "tenant": "fairdealmarket",
+  "ok": true,
+  "total": 33,
+  "listable": 32,
+  "lv": {
+   "internship": 4,
+   "mid": 14,
+   "junior": 3,
+   "fresher": 1,
+   "senior": 10
+  },
+  "posted": 32,
+  "dept": 32,
+  "years": 32
+ },
+ {
+  "name": "FinacPlus",
+  "url": "https://finacplus.keka.com/careers",
+  "tenant": "finacplus",
+  "ok": true,
+  "total": 10,
+  "listable": 10,
+  "lv": {
+   "junior": 2,
+   "internship": 3,
+   "senior": 4,
+   "mid": 1
+  },
+  "posted": 10,
+  "dept": 10,
+  "years": 6
+ },
+ {
+  "name": "FarmwiseAI",
+  "url": "https://faihrms.keka.com/careers",
+  "tenant": "faihrms",
+  "ok": true,
+  "total": 6,
+  "listable": 5,
+  "lv": {
+   "mid": 3,
+   "internship": 1,
+   "junior": 1
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 4
+ },
+ {
+  "name": "Flentas Technologies",
+  "url": "https://flentas.keka.com/careers",
+  "tenant": "flentas",
+  "ok": true,
+  "total": 3,
+  "listable": 3,
+  "lv": {
+   "junior": 2,
+   "internship": 1
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "GO DESi",
+  "url": "https://godesi.keka.com/careers",
+  "tenant": "godesi",
+  "ok": true,
+  "total": 13,
+  "listable": 13,
+  "lv": {
+   "junior": 8,
+   "mid": 2,
+   "senior": 1,
+   "internship": 2
+  },
+  "posted": 13,
+  "dept": 13,
+  "years": 11
+ },
+ {
+  "name": "GoComet",
+  "url": "https://gocomet.keka.com/careers",
+  "tenant": "gocomet",
+  "ok": true,
+  "total": 3,
+  "listable": 2,
+  "lv": {
+   "mid": 1,
+   "junior": 1
+  },
+  "posted": 2,
+  "dept": 2,
+  "years": 2
+ },
+ {
+  "name": "GoKwik",
+  "url": "https://gokwik.keka.com/careers",
+  "tenant": "gokwik",
+  "ok": true,
+  "total": 22,
+  "listable": 22,
+  "lv": {
+   "junior": 11,
+   "mid": 5,
+   "senior": 4,
+   "fresher": 2
+  },
+  "posted": 22,
+  "dept": 22,
+  "years": 22
+ },
+ {
+  "name": "GoML",
+  "url": "https://neuralgo.keka.com/careers",
+  "tenant": "neuralgo",
+  "ok": true,
+  "total": 11,
+  "listable": 9,
+  "lv": {
+   "mid": 4,
+   "fresher": 2,
+   "junior": 2,
+   "senior": 1
+  },
+  "posted": 9,
+  "dept": 9,
+  "years": 9
+ },
+ {
+  "name": "Fynd",
+  "url": "https://fynd.keka.com/careers",
+  "tenant": "fynd",
+  "ok": true,
+  "total": 47,
+  "listable": 43,
+  "lv": {
+   "senior": 5,
+   "internship": 1,
+   "mid": 16,
+   "junior": 19,
+   "fresher": 2
+  },
+  "posted": 43,
+  "dept": 43,
+  "years": 43
+ },
+ {
+  "name": "Finnable",
+  "url": "https://finnable.keka.com/careers",
+  "tenant": "finnable",
+  "ok": true,
+  "total": 303,
+  "listable": 296,
+  "lv": {
+   "senior": 131,
+   "fresher": 145,
+   "junior": 13,
+   "unclear": 7
+  },
+  "posted": 296,
+  "dept": 296,
+  "years": 22
+ },
+ {
+  "name": "goSTOPS",
+  "url": "https://gostops.keka.com/careers",
+  "tenant": "gostops",
+  "ok": true,
+  "total": 29,
+  "listable": 29,
+  "lv": {
+   "junior": 12,
+   "mid": 1,
+   "fresher": 14,
+   "unclear": 2
+  },
+  "posted": 29,
+  "dept": 29,
+  "years": 26
+ },
+ {
+  "name": "Hoora Technologies",
+  "url": "https://hoora.keka.com/careers",
+  "tenant": "hoora",
+  "ok": true,
+  "total": 9,
+  "listable": 8,
+  "lv": {
+   "fresher": 2,
+   "senior": 5,
+   "mid": 1
+  },
+  "posted": 8,
+  "dept": 8,
+  "years": 8
+ },
+ {
+  "name": "iCreative Technologies & Aktiv Software",
+  "url": "https://icreativeaktiv.keka.com/careers",
+  "tenant": "icreativeaktiv",
+  "ok": true,
+  "total": 12,
+  "listable": 12,
+  "lv": {
+   "internship": 4,
+   "mid": 3,
+   "fresher": 2,
+   "junior": 2,
+   "senior": 1
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 12
+ },
+ {
+  "name": "Identixweb",
+  "url": "https://identixweb.keka.com/careers",
+  "tenant": "identixweb",
+  "ok": true,
+  "total": 17,
+  "listable": 17,
+  "lv": {
+   "fresher": 8,
+   "junior": 4,
+   "mid": 4,
+   "senior": 1
+  },
+  "posted": 17,
+  "dept": 17,
+  "years": 17
+ },
+ {
+  "name": "HealthAsyst",
+  "url": "https://healthasyst.keka.com/careers",
+  "tenant": "healthasyst",
+  "ok": true,
+  "total": 6,
+  "listable": 5,
+  "lv": {
+   "junior": 2,
+   "senior": 3
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "Hsquare",
+  "url": "https://hsquare.keka.com/careers",
+  "tenant": "hsquare",
+  "ok": true,
+  "total": 27,
+  "listable": 24,
+  "lv": {
+   "fresher": 10,
+   "junior": 5,
+   "internship": 8,
+   "mid": 1
+  },
+  "posted": 24,
+  "dept": 24,
+  "years": 24
+ },
+ {
+  "name": "Infinite Uptime",
+  "url": "https://infiniteuptime.keka.com/careers",
+  "tenant": "infiniteuptime",
+  "ok": true,
+  "total": 6,
+  "listable": 4,
+  "lv": {
+   "senior": 4
+  },
+  "posted": 4,
+  "dept": 4,
+  "years": 3
+ },
+ {
+  "name": "IHL",
+  "url": "https://ihl.keka.com/careers",
+  "tenant": "ihl",
+  "ok": true,
+  "total": 38,
+  "listable": 38,
+  "lv": {
+   "junior": 19,
+   "mid": 9,
+   "unclear": 2,
+   "senior": 6,
+   "fresher": 2
+  },
+  "posted": 38,
+  "dept": 38,
+  "years": 29
+ },
+ {
+  "name": "Inc42",
+  "url": "https://inc42.keka.com/careers",
+  "tenant": "inc42",
+  "ok": true,
+  "total": 27,
+  "listable": 25,
+  "lv": {
+   "junior": 11,
+   "fresher": 3,
+   "mid": 8,
+   "senior": 3
+  },
+  "posted": 25,
+  "dept": 25,
+  "years": 25
+ },
+ {
+  "name": "Inxite Out",
+  "url": "https://inxiteout.keka.com/careers",
+  "tenant": "inxiteout",
+  "ok": true,
+  "total": 11,
+  "listable": 10,
+  "lv": {
+   "junior": 4,
+   "mid": 4,
+   "senior": 2
+  },
+  "posted": 10,
+  "dept": 10,
+  "years": 10
+ },
+ {
+  "name": "JODO",
+  "url": "https://jodo.keka.com/careers",
+  "tenant": "jodo",
+  "ok": true,
+  "total": 5,
+  "listable": 5,
+  "lv": {
+   "mid": 1,
+   "internship": 2,
+   "fresher": 2
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "Jupiter Money",
+  "url": "https://jupiter.keka.com/careers",
+  "tenant": "jupiter",
+  "ok": true,
+  "total": 8,
+  "listable": 7,
+  "lv": {
+   "mid": 2,
+   "junior": 4,
+   "fresher": 1
+  },
+  "posted": 7,
+  "dept": 7,
+  "years": 7
+ },
+ {
+  "name": "Kidvento",
+  "url": "https://kidvento.keka.com/careers",
+  "tenant": "kidvento",
+  "ok": true,
+  "total": 26,
+  "listable": 23,
+  "lv": {
+   "internship": 4,
+   "junior": 7,
+   "mid": 2,
+   "fresher": 9,
+   "senior": 1
+  },
+  "posted": 23,
+  "dept": 23,
+  "years": 22
+ },
+ {
+  "name": "Ketto",
+  "url": "https://ketto.keka.com/careers",
+  "tenant": "ketto",
+  "ok": true,
+  "total": 50,
+  "listable": 40,
+  "lv": {
+   "junior": 23,
+   "fresher": 11,
+   "senior": 2,
+   "internship": 3,
+   "mid": 1
+  },
+  "posted": 40,
+  "dept": 40,
+  "years": 37
+ },
+ {
+  "name": "Keka",
+  "url": "https://hr.keka.com/careers",
+  "tenant": "hr",
+  "ok": true,
+  "total": 41,
+  "listable": 38,
+  "lv": {
+   "internship": 2,
+   "mid": 11,
+   "fresher": 6,
+   "junior": 5,
+   "senior": 14
+  },
+  "posted": 38,
+  "dept": 38,
+  "years": 38
+ },
+ {
+  "name": "KP Group",
+  "url": "https://kpgroup.keka.com/careers",
+  "tenant": "kpgroup",
+  "ok": true,
+  "total": 14,
+  "listable": 13,
+  "lv": {
+   "junior": 3,
+   "senior": 2,
+   "mid": 6,
+   "unclear": 1,
+   "internship": 1
+  },
+  "posted": 13,
+  "dept": 13,
+  "years": 12
+ },
+ {
+  "name": "LambdaTest",
+  "url": "https://lambdatest.keka.com/careers",
+  "tenant": "lambdatest",
+  "ok": true,
+  "total": 18,
+  "listable": 16,
+  "lv": {
+   "junior": 10,
+   "internship": 2,
+   "mid": 3,
+   "senior": 1
+  },
+  "posted": 16,
+  "dept": 16,
+  "years": 16
+ },
+ {
+  "name": "Kuku FM",
+  "url": "https://kukufm.keka.com/careers",
+  "tenant": "kukufm",
+  "ok": true,
+  "total": 22,
+  "listable": 17,
+  "lv": {
+   "junior": 10,
+   "fresher": 1,
+   "unclear": 1,
+   "mid": 1,
+   "internship": 2,
+   "senior": 2
+  },
+  "posted": 17,
+  "dept": 17,
+  "years": 16
+ },
+ {
+  "name": "LenDenClub",
+  "url": "https://lendenclub.keka.com/careers",
+  "tenant": "lendenclub",
+  "ok": true,
+  "total": 21,
+  "listable": 14,
+  "lv": {
+   "junior": 2,
+   "mid": 6,
+   "senior": 5,
+   "fresher": 1
+  },
+  "posted": 14,
+  "dept": 14,
+  "years": 14
+ },
+ {
+  "name": "Loyalytics Consulting",
+  "url": "https://loyalytics.keka.com/careers",
+  "tenant": "loyalytics",
+  "ok": true,
+  "total": 2,
+  "listable": 2,
+  "lv": {
+   "mid": 2
+  },
+  "posted": 2,
+  "dept": 2,
+  "years": 2
+ },
+ {
+  "name": "Lifesight",
+  "url": "https://lifesight.keka.com/careers",
+  "tenant": "lifesight",
+  "ok": true,
+  "total": 12,
+  "listable": 11,
+  "lv": {
+   "senior": 4,
+   "fresher": 3,
+   "mid": 2,
+   "junior": 2
+  },
+  "posted": 11,
+  "dept": 4,
+  "years": 11
+ },
+ {
+  "name": "Kidzonia",
+  "url": "https://kidzoniapreschool.keka.com/careers",
+  "tenant": "kidzoniapreschool",
+  "ok": true,
+  "total": 48,
+  "listable": 47,
+  "lv": {
+   "mid": 10,
+   "fresher": 17,
+   "senior": 3,
+   "junior": 15,
+   "unclear": 1,
+   "internship": 1
+  },
+  "posted": 46,
+  "dept": 47,
+  "years": 44
+ },
+ {
+  "name": "Marutee",
+  "url": "https://marutee.keka.com/careers",
+  "tenant": "marutee",
+  "ok": true,
+  "total": 65,
+  "listable": 64,
+  "lv": {
+   "fresher": 6,
+   "mid": 26,
+   "junior": 17,
+   "senior": 15
+  },
+  "posted": 64,
+  "dept": 64,
+  "years": 57
+ },
+ {
+  "name": "Maruti Techlabs",
+  "url": "https://marutitech.keka.com/careers",
+  "tenant": "marutitech",
+  "ok": true,
+  "total": 1,
+  "listable": 1,
+  "lv": {
+   "junior": 1
+  },
+  "posted": 1,
+  "dept": 1,
+  "years": 1
+ },
+ {
+  "name": "Maxxton India Technologies",
+  "url": "https://maxxton.keka.com/careers",
+  "tenant": "maxxton",
+  "ok": true,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0
+ },
+ {
+  "name": "Matrix Comsec",
+  "url": "https://matrixcomsec.keka.com/careers",
+  "tenant": "matrixcomsec",
+  "ok": true,
+  "total": 21,
+  "listable": 18,
+  "lv": {
+   "fresher": 7,
+   "junior": 7,
+   "senior": 2,
+   "mid": 2
+  },
+  "posted": 18,
+  "dept": 18,
+  "years": 17
+ },
+ {
+  "name": "Metaplore",
+  "url": "https://metaplore.keka.com/careers",
+  "tenant": "metaplore",
+  "ok": true,
+  "total": 9,
+  "listable": 9,
+  "lv": {
+   "senior": 4,
+   "mid": 4,
+   "junior": 1
+  },
+  "posted": 9,
+  "dept": 9,
+  "years": 9
+ },
+ {
+  "name": "Medhavi",
+  "url": "https://medhavi.keka.com/careers",
+  "tenant": "medhavi",
+  "ok": true,
+  "total": 51,
+  "listable": 49,
+  "lv": {
+   "junior": 22,
+   "senior": 9,
+   "mid": 12,
+   "fresher": 6
+  },
+  "posted": 49,
+  "dept": 49,
+  "years": 49
+ },
+ {
+  "name": "Mosaic Wellness",
+  "url": "https://mosaicwellness.keka.com/careers",
+  "tenant": "mosaicwellness",
+  "ok": true,
+  "total": 37,
+  "listable": 35,
+  "lv": {
+   "junior": 6,
+   "fresher": 7,
+   "internship": 6,
+   "senior": 10,
+   "mid": 6
+  },
+  "posted": 35,
+  "dept": 35,
+  "years": 34
+ },
+ {
+  "name": "MS Clinical",
+  "url": "https://msclinical.keka.com/careers",
+  "tenant": "msclinical",
+  "ok": true,
+  "total": 22,
+  "listable": 22,
+  "lv": {
+   "senior": 3,
+   "fresher": 6,
+   "junior": 8,
+   "mid": 5
+  },
+  "posted": 22,
+  "dept": 22,
+  "years": 21
+ },
+ {
+  "name": "NauticFleet",
+  "url": "https://nauticfleet.keka.com/careers",
+  "tenant": "nauticfleet",
+  "ok": true,
+  "total": 2,
+  "listable": 2,
+  "lv": {
+   "mid": 1,
+   "unclear": 1
+  },
+  "posted": 2,
+  "dept": 2,
+  "years": 0
+ },
+ {
+  "name": "Ocean Techventures",
+  "url": "https://ocean.keka.com/careers",
+  "tenant": "ocean",
+  "ok": true,
+  "total": 3,
+  "listable": 3,
+  "lv": {
+   "fresher": 2,
+   "junior": 1
+  },
+  "posted": 3,
+  "dept": 3,
+  "years": 3
+ },
+ {
+  "name": "Omnifi",
+  "url": "https://omnifi.keka.com/careers",
+  "tenant": "omnifi",
+  "ok": true,
+  "total": 9,
+  "listable": 9,
+  "lv": {
+   "junior": 7,
+   "mid": 2
+  },
+  "posted": 9,
+  "dept": 7,
+  "years": 9
+ },
+ {
+  "name": "Neuroniks",
+  "url": "https://neuroniks.keka.com/careers",
+  "tenant": "neuroniks",
+  "ok": true,
+  "total": 11,
+  "listable": 9,
+  "lv": {
+   "mid": 3,
+   "senior": 6
+  },
+  "posted": 9,
+  "dept": 9,
+  "years": 8
+ },
+ {
+  "name": "Pennant Technologies",
+  "url": "https://pennanttech.keka.com/careers",
+  "tenant": "pennanttech",
+  "ok": true,
+  "total": 8,
+  "listable": 8,
+  "lv": {
+   "senior": 6,
+   "mid": 1,
+   "junior": 1
+  },
+  "posted": 8,
+  "dept": 8,
+  "years": 8
+ },
+ {
+  "name": "NewSpace",
+  "url": "https://newspace.keka.com/careers",
+  "tenant": "newspace",
+  "ok": true,
+  "total": 245,
+  "listable": 228,
+  "lv": {
+   "junior": 75,
+   "senior": 57,
+   "mid": 52,
+   "fresher": 31,
+   "internship": 13
+  },
+  "posted": 228,
+  "dept": 213,
+  "years": 212
+ },
+ {
+  "name": "Pointo",
+  "url": "https://pointo.keka.com/careers",
+  "tenant": "pointo",
+  "ok": true,
+  "total": 31,
+  "listable": 30,
+  "lv": {
+   "junior": 18,
+   "fresher": 5,
+   "senior": 4,
+   "internship": 2,
+   "mid": 1
+  },
+  "posted": 30,
+  "dept": 30,
+  "years": 30
+ },
+ {
+  "name": "Primetrace Technologies",
+  "url": "https://primetrace.keka.com/careers",
+  "tenant": "primetrace",
+  "ok": true,
+  "total": 12,
+  "listable": 11,
+  "lv": {
+   "junior": 4,
+   "fresher": 7
+  },
+  "posted": 11,
+  "dept": 11,
+  "years": 11
+ },
+ {
+  "name": "Pramana",
+  "url": "https://pramana.keka.com/careers",
+  "tenant": "pramana",
+  "ok": true,
+  "total": 12,
+  "listable": 12,
+  "lv": {
+   "junior": 3,
+   "mid": 3,
+   "senior": 5,
+   "internship": 1
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 11
+ },
+ {
+  "name": "Praxian Global",
+  "url": "https://praxian.keka.com/careers",
+  "tenant": "praxian",
+  "ok": true,
+  "total": 30,
+  "listable": 30,
+  "lv": {
+   "junior": 10,
+   "senior": 14,
+   "fresher": 3,
+   "internship": 1,
+   "mid": 2
+  },
+  "posted": 30,
+  "dept": 30,
+  "years": 29
+ },
+ {
+  "name": "SecPod",
+  "url": "https://secpod.keka.com/careers",
+  "tenant": "secpod",
+  "ok": true,
+  "total": 12,
+  "listable": 12,
+  "lv": {
+   "fresher": 3,
+   "senior": 2,
+   "junior": 3,
+   "mid": 4
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 12
+ },
+ {
+  "name": "Shopflo",
+  "url": "https://shopflo.keka.com/careers",
+  "tenant": "shopflo",
+  "ok": true,
+  "total": 0,
+  "listable": 0,
+  "lv": {},
+  "posted": 0,
+  "dept": 0,
+  "years": 0
+ },
+ {
+  "name": "Prismforce",
+  "url": "https://prismforce.keka.com/careers",
+  "tenant": "prismforce",
+  "ok": true,
+  "total": 25,
+  "listable": 24,
+  "lv": {
+   "junior": 8,
+   "mid": 5,
+   "fresher": 3,
+   "senior": 8
+  },
+  "posted": 24,
+  "dept": 24,
+  "years": 24
+ },
+ {
+  "name": "Skylark Drones",
+  "url": "https://skylarkdrones.keka.com/careers",
+  "tenant": "skylarkdrones",
+  "ok": true,
+  "total": 16,
+  "listable": 16,
+  "lv": {
+   "fresher": 11,
+   "unclear": 1,
+   "internship": 2,
+   "junior": 2
+  },
+  "posted": 16,
+  "dept": 16,
+  "years": 15
+ },
+ {
+  "name": "Protectol Health",
+  "url": "https://protectol.keka.com/careers",
+  "tenant": "protectol",
+  "ok": true,
+  "total": 25,
+  "listable": 12,
+  "lv": {
+   "junior": 2,
+   "mid": 2,
+   "internship": 1,
+   "fresher": 6,
+   "senior": 1
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 12
+ },
+ {
+  "name": "Sid's Farm",
+  "url": "https://sidsfarm.keka.com/careers",
+  "tenant": "sidsfarm",
+  "ok": true,
+  "total": 17,
+  "listable": 17,
+  "lv": {
+   "junior": 5,
+   "internship": 5,
+   "mid": 1,
+   "fresher": 6
+  },
+  "posted": 17,
+  "dept": 17,
+  "years": 17
+ },
+ {
+  "name": "SmartDocs",
+  "url": "https://smartdocs.keka.com/careers",
+  "tenant": "smartdocs",
+  "ok": true,
+  "total": 29,
+  "listable": 27,
+  "lv": {
+   "fresher": 14,
+   "mid": 5,
+   "junior": 3,
+   "internship": 1,
+   "senior": 4
+  },
+  "posted": 27,
+  "dept": 27,
+  "years": 26
+ },
+ {
+  "name": "Spyne AI",
+  "url": "https://spyneai.keka.com/careers",
+  "tenant": "spyneai",
+  "ok": true,
+  "total": 9,
+  "listable": 9,
+  "lv": {
+   "senior": 4,
+   "junior": 3,
+   "mid": 1,
+   "fresher": 1
+  },
+  "posted": 9,
+  "dept": 9,
+  "years": 9
+ },
+ {
+  "name": "SolarSquare",
+  "url": "https://solarsquare.keka.com/careers",
+  "tenant": "solarsquare",
+  "ok": true,
+  "total": 181,
+  "listable": 152,
+  "lv": {
+   "fresher": 49,
+   "junior": 61,
+   "senior": 22,
+   "mid": 18,
+   "internship": 2
+  },
+  "posted": 152,
+  "dept": 132,
+  "years": 147
+ },
+ {
+  "name": "SuperDNA 3D Lab",
+  "url": "https://superdna.keka.com/careers",
+  "tenant": "superdna",
+  "ok": true,
+  "total": 16,
+  "listable": 13,
+  "lv": {
+   "mid": 5,
+   "junior": 7,
+   "senior": 1
+  },
+  "posted": 13,
+  "dept": 13,
+  "years": 13
+ },
+ {
+  "name": "POP",
+  "url": "https://popclub.keka.com/careers",
+  "tenant": "popclub",
+  "ok": true,
+  "total": 9,
+  "listable": 5,
+  "lv": {
+   "senior": 1,
+   "junior": 2,
+   "fresher": 1,
+   "internship": 1
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "StayVista",
+  "url": "https://stayvista.keka.com/careers",
+  "tenant": "stayvista",
+  "ok": true,
+  "total": 100,
+  "listable": 100,
+  "lv": {
+   "fresher": 14,
+   "junior": 44,
+   "mid": 24,
+   "senior": 11,
+   "internship": 7
+  },
+  "posted": 98,
+  "dept": 99,
+  "years": 100
+ },
+ {
+  "name": "Tarento Group",
+  "url": "https://tarento.keka.com/careers",
+  "tenant": "tarento",
+  "ok": true,
+  "total": 30,
+  "listable": 30,
+  "lv": {
+   "mid": 7,
+   "senior": 19,
+   "junior": 2,
+   "fresher": 2
+  },
+  "posted": 30,
+  "dept": 30,
+  "years": 30
+ },
+ {
+  "name": "Talent Formula",
+  "url": "https://talentformula.keka.com/careers",
+  "tenant": "talentformula",
+  "ok": true,
+  "total": 20,
+  "listable": 20,
+  "lv": {
+   "junior": 10,
+   "mid": 3,
+   "senior": 5,
+   "fresher": 2
+  },
+  "posted": 20,
+  "dept": 20,
+  "years": 20
+ },
+ {
+  "name": "Techdome",
+  "url": "https://techdome.keka.com/careers",
+  "tenant": "techdome",
+  "ok": true,
+  "total": 40,
+  "listable": 40,
+  "lv": {
+   "junior": 8,
+   "mid": 18,
+   "senior": 8,
+   "fresher": 5,
+   "internship": 1
+  },
+  "posted": 40,
+  "dept": 40,
+  "years": 40
+ },
+ {
+  "name": "Teachmint",
+  "url": "https://teachmint.keka.com/careers",
+  "tenant": "teachmint",
+  "ok": true,
+  "total": 50,
+  "listable": 30,
+  "lv": {
+   "junior": 14,
+   "fresher": 5,
+   "senior": 5,
+   "internship": 2,
+   "unclear": 1,
+   "mid": 3
+  },
+  "posted": 30,
+  "dept": 30,
+  "years": 26
+ },
+ {
+  "name": "Techture",
+  "url": "https://techture.keka.com/careers",
+  "tenant": "techture",
+  "ok": true,
+  "total": 45,
+  "listable": 44,
+  "lv": {
+   "senior": 15,
+   "junior": 12,
+   "mid": 11,
+   "fresher": 6
+  },
+  "posted": 44,
+  "dept": 44,
+  "years": 43
+ },
+ {
+  "name": "TechXR",
+  "url": "https://techxr.keka.com/careers",
+  "tenant": "techxr",
+  "ok": true,
+  "total": 71,
+  "listable": 45,
+  "lv": {
+   "fresher": 14,
+   "mid": 4,
+   "junior": 20,
+   "senior": 5,
+   "internship": 2
+  },
+  "posted": 45,
+  "dept": 45,
+  "years": 44
+ },
+ {
+  "name": "Toprankers",
+  "url": "https://toprankers.keka.com/careers",
+  "tenant": "toprankers",
+  "ok": true,
+  "total": 96,
+  "listable": 90,
+  "lv": {
+   "senior": 4,
+   "junior": 47,
+   "fresher": 31,
+   "internship": 1,
+   "mid": 4,
+   "unclear": 3
+  },
+  "posted": 90,
+  "dept": 90,
+  "years": 82
+ },
+ {
+  "name": "Trenser",
+  "url": "https://trenser.keka.com/careers",
+  "tenant": "trenser",
+  "ok": true,
+  "total": 2,
+  "listable": 2,
+  "lv": {
+   "senior": 2
+  },
+  "posted": 2,
+  "dept": 2,
+  "years": 2
+ },
+ {
+  "name": "The Hans Foundation",
+  "url": "https://thf.keka.com/careers",
+  "tenant": "thf",
+  "ok": true,
+  "total": 144,
+  "listable": 108,
+  "lv": {
+   "junior": 37,
+   "fresher": 61,
+   "senior": 3,
+   "mid": 6,
+   "internship": 1
+  },
+  "posted": 108,
+  "dept": 108,
+  "years": 107
+ },
+ {
+  "name": "Systango",
+  "url": "https://systango.keka.com/careers",
+  "tenant": "systango",
+  "ok": true,
+  "total": 14,
+  "listable": 14,
+  "lv": {
+   "senior": 11,
+   "mid": 3
+  },
+  "posted": 14,
+  "dept": 14,
+  "years": 14
+ },
+ {
+  "name": "Turno",
+  "url": "https://turno.keka.com/careers",
+  "tenant": "turno",
+  "ok": true,
+  "total": 42,
+  "listable": 41,
+  "lv": {
+   "senior": 8,
+   "junior": 15,
+   "fresher": 11,
+   "mid": 5,
+   "unclear": 1,
+   "internship": 1
+  },
+  "posted": 41,
+  "dept": 41,
+  "years": 26
+ },
+ {
+  "name": "TripJack",
+  "url": "https://tripjack.keka.com/careers",
+  "tenant": "tripjack",
+  "ok": true,
+  "total": 27,
+  "listable": 27,
+  "lv": {
+   "senior": 3,
+   "mid": 5,
+   "junior": 17,
+   "fresher": 2
+  },
+  "posted": 27,
+  "dept": 27,
+  "years": 25
+ },
+ {
+  "name": "TranZact",
+  "url": "https://fcb.keka.com/careers",
+  "tenant": "fcb",
+  "ok": true,
+  "total": 5,
+  "listable": 5,
+  "lv": {
+   "junior": 5
+  },
+  "posted": 5,
+  "dept": 5,
+  "years": 5
+ },
+ {
+  "name": "TVS Next",
+  "url": "https://tvsnext.keka.com/careers",
+  "tenant": "tvsnext",
+  "ok": true,
+  "total": 32,
+  "listable": 30,
+  "lv": {
+   "internship": 2,
+   "fresher": 4,
+   "senior": 6,
+   "mid": 16,
+   "junior": 2
+  },
+  "posted": 30,
+  "dept": 30,
+  "years": 29
+ },
+ {
+  "name": "Uffizio",
+  "url": "https://uffizio.keka.com/careers",
+  "tenant": "uffizio",
+  "ok": true,
+  "total": 13,
+  "listable": 13,
+  "lv": {
+   "junior": 5,
+   "fresher": 3,
+   "senior": 2,
+   "mid": 3
+  },
+  "posted": 13,
+  "dept": 13,
+  "years": 13
+ },
+ {
+  "name": "Unbox Robotics",
+  "url": "https://unboxrobotics.keka.com/careers",
+  "tenant": "unboxrobotics",
+  "ok": true,
+  "total": 17,
+  "listable": 16,
+  "lv": {
+   "junior": 6,
+   "senior": 2,
+   "mid": 6,
+   "fresher": 2
+  },
+  "posted": 16,
+  "dept": 16,
+  "years": 16
+ },
+ {
+  "name": "Ugaoo",
+  "url": "https://ugaoo.keka.com/careers",
+  "tenant": "ugaoo",
+  "ok": true,
+  "total": 51,
+  "listable": 51,
+  "lv": {
+   "fresher": 11,
+   "junior": 20,
+   "senior": 5,
+   "internship": 4,
+   "mid": 8,
+   "unclear": 3
+  },
+  "posted": 51,
+  "dept": 51,
+  "years": 48
+ },
+ {
+  "name": "TechBlocks",
+  "url": "https://techblocks.keka.com/careers",
+  "tenant": "techblocks",
+  "ok": true,
+  "total": 44,
+  "listable": 28,
+  "lv": {
+   "mid": 4,
+   "senior": 22,
+   "junior": 2
+  },
+  "posted": 28,
+  "dept": 28,
+  "years": 28
+ },
+ {
+  "name": "Wholsum Foods",
+  "url": "https://slurrp.keka.com/careers",
+  "tenant": "slurrp",
+  "ok": true,
+  "total": 20,
+  "listable": 19,
+  "lv": {
+   "senior": 7,
+   "mid": 3,
+   "junior": 7,
+   "internship": 1,
+   "fresher": 1
+  },
+  "posted": 19,
+  "dept": 19,
+  "years": 19
+ },
+ {
+  "name": "Vashi Integrated Solutions",
+  "url": "https://vashi.keka.com/careers",
+  "tenant": "vashi",
+  "ok": true,
+  "total": 119,
+  "listable": 119,
+  "lv": {
+   "junior": 52,
+   "fresher": 36,
+   "mid": 14,
+   "senior": 12,
+   "internship": 4,
+   "unclear": 1
+  },
+  "posted": 117,
+  "dept": 106,
+  "years": 116
+ },
+ {
+  "name": "Zocket",
+  "url": "https://zocket.keka.com/careers",
+  "tenant": "zocket",
+  "ok": true,
+  "total": 1,
+  "listable": 1,
+  "lv": {
+   "junior": 1
+  },
+  "posted": 1,
+  "dept": 1,
+  "years": 1
+ },
+ {
+  "name": "Zippee",
+  "url": "https://zippee.keka.com/careers",
+  "tenant": "zippee",
+  "ok": true,
+  "total": 66,
+  "listable": 64,
+  "lv": {
+   "junior": 31,
+   "senior": 5,
+   "mid": 10,
+   "fresher": 15,
+   "internship": 3
+  },
+  "posted": 64,
+  "dept": 64,
+  "years": 64
+ },
+ {
+  "name": "Yashraj Biotechnology",
+  "url": "https://yashrajbio.keka.com/careers",
+  "tenant": "yashrajbio",
+  "ok": true,
+  "total": 16,
+  "listable": 15,
+  "lv": {
+   "senior": 5,
+   "junior": 5,
+   "fresher": 3,
+   "unclear": 2
+  },
+  "posted": 15,
+  "dept": 15,
+  "years": 12
+ },
+ {
+  "name": "Zanskar Research",
+  "url": "https://zanskar.keka.com/careers",
+  "tenant": "zanskar",
+  "ok": true,
+  "total": 12,
+  "listable": 12,
+  "lv": {
+   "junior": 6,
+   "fresher": 1,
+   "senior": 2,
+   "internship": 1,
+   "mid": 2
+  },
+  "posted": 12,
+  "dept": 12,
+  "years": 12
+ },
+ {
+  "name": "Zuddl",
+  "url": "https://zuddl.keka.com/careers",
+  "tenant": "zuddl",
+  "ok": true,
+  "total": 7,
+  "listable": 4,
+  "lv": {
+   "mid": 3,
+   "junior": 1
+  },
+  "posted": 4,
+  "dept": 4,
+  "years": 4
+ }
+]

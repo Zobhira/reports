@@ -1,0 +1,33 @@
+{
+ "kekaSalary": {
+  "jobs": 3555,
+  "withAmount": 1305,
+  "shapes": {
+   "[\"currency\",\"salaryPeriod\",\"cultureInfo\"]": 1991,
+   "[\"minimum\",\"maximum\",\"currency\",\"salaryPeriod\",\"cultureInfo\"]": 1536,
+   "[\"minimum\",\"currency\",\"salaryPeriod\",\"cultureInfo\"]": 11,
+   "[\"salaryPeriod\",\"cultureInfo\"]": 14,
+   "[\"maximum\",\"currency\",\"salaryPeriod\",\"cultureInfo\"]": 2,
+   "[\"minimum\",\"maximum\",\"salaryPeriod\",\"cultureInfo\"]": 1
+  },
+  "example": {
+   "minimum": 0,
+   "maximum": 1000000,
+   "currency": "INR",
+   "salaryPeriod": 4,
+   "cultureInfo": "en-IN"
+  }
+ },
+ "smartrecruiters": {
+  "listed": 38601,
+  "cutOff": 41,
+  "neverRead": 33402,
+  "errors": 0
+ },
+ "oracle": {
+  "listed": 21952,
+  "cutOff": 12,
+  "neverRead": 10993,
+  "errors": 1
+ }
+}

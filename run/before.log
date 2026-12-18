@@ -1,0 +1,25 @@
+
+> @zobhira/ats@0.1.0 provider-run
+> tsx --env-file=../../.env src/cli/providerRun.ts --ids 5,129,8,162,177,653,645,644,662,272,282,121,122,123,64,23,20,1841,1211,110 --out ../../reports/run/before.json
+
+ashby            Sarvam AI                    ok jobs=45 listable=45 1s 
+greenhouse       MongoDB                      ok jobs=456 listable=88 3s 
+smartrecruiters  Freshworks                   ok jobs=21 listable=21 3s 
+personio         Teamative                    ok jobs=36 listable=2 3s 
+lever            Meesho                       ok jobs=64 listable=63 4s 
+smartrecruiters  Grab                         ok jobs=3 listable=3 1s 
+recruitee        Infopro Learning             ok jobs=44 listable=29 2s 
+keka             SolarSquare                  ok jobs=181 listable=152 1s 
+workday          JLL                          FAIL jobs=0 listable=0 9s Rate limited
+smartrecruiters  Swiggy                       ok jobs=100 listable=100 14s 
+workday          BD (Becton Dickinson) India  FAIL jobs=0 listable=0 9s Rate limited
+smartrecruiters  Nagarro                      ok jobs=61 listable=61 4s 
+smartrecruiters  Sopra Steria                 ok jobs=3 listable=3 1s 
+oracle           Honeywell                    ok jobs=113 listable=113 26s 
+workday          Intel                        FAIL jobs=0 listable=0 9s Rate limited
+workday          NVIDIA                       FAIL jobs=0 listable=0 9s Rate limited
+workday          Salesforce                   ok jobs=39 listable=21 12s 
+oracle           Cummins                      ok jobs=88 listable=88 24s 
+oracle           eClerx                       ok jobs=327 listable=327 42s 
+oracle           Ford                         ok jobs=15 listable=15 17s 
+written C:\Users\satya\Desktop\zobhira\reports\run\before.json

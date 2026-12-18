@@ -1,0 +1,106 @@
+{
+ "eligible": 12684,
+ "strictDuplicates": 364,
+ "categoryCounts": {
+  "remote_title_names_us_state": 135,
+  "remote_dotted_US": 50,
+  "remote_bare": 356,
+  "remote_other": 827,
+  "india_located": 11316,
+  "rejected_indian_place": 42,
+  "rejected_indian_place_us_context": 5,
+  "rejected_secondary_india": 92
+ },
+ "salary": {
+  "ashby": {
+   "returned": 5366,
+   "salaryFilled": 2860
+  },
+  "greenhouse": {
+   "returned": 18288,
+   "salaryFilled": 0
+  },
+  "lever": {
+   "returned": 4146,
+   "salaryFilled": 1124
+  },
+  "smartrecruiters": {
+   "returned": 1260,
+   "salaryFilled": 0
+  },
+  "personio": {
+   "returned": 156,
+   "salaryFilled": 0
+  },
+  "teamtailor": {
+   "returned": 29,
+   "salaryFilled": 0
+  },
+  "breezyhr": {
+   "returned": 13,
+   "salaryFilled": 0
+  },
+  "manatal": {
+   "returned": 32,
+   "salaryFilled": 21
+  },
+  "recruitee": {
+   "returned": 1663,
+   "salaryFilled": 251
+  },
+  "workday": {
+   "returned": 59,
+   "salaryFilled": 0
+  },
+  "oracle": {
+   "returned": 3589,
+   "salaryFilled": 0
+  },
+  "rippling": {
+   "returned": 91,
+   "salaryFilled": 0
+  },
+  "keka": {
+   "returned": 3555,
+   "salaryFilled": 0
+  }
+ },
+ "workday": {
+  "Rate limited": 22,
+  "ok": 2,
+  "not attempted": 68
+ },
+ "providersCsv": {
+  "registered": 830,
+  "attempted": 762,
+  "fetched": 725,
+  "failed": 37,
+  "zero_jobs": 26,
+  "companies_with_india": 464,
+  "raw_returned": 38247,
+  "eligible": 12684,
+  "india": 11316,
+  "target_0_5": 4610
+ },
+ "companiesCsv": {
+  "rows": 830,
+  "eligible": 12684,
+  "withEligible": 575,
+  "notAttempted": 68
+ },
+ "oldSkillSample": {
+  "jobs": 99,
+  "descriptionsCutAt6000": 17,
+  "legionHealth": 5,
+  "nothingFoundNothingLabelledPossible": null,
+  "distinctCompanies": 77,
+  "levels": {
+   "senior": 60,
+   "unclear": 9,
+   "junior": 12,
+   "fresher": 9,
+   "mid": 6,
+   "internship": 3
+  }
+ }
+}

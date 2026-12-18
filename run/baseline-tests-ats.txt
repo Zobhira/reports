@@ -1,0 +1,6 @@
+✖ processCandidate rejects a URL that matches no known provider (323.9439ms)
+ℹ tests 234
+ℹ pass 233
+ℹ fail 1
+✖ failing tests:
+✖ processCandidate rejects a URL that matches no known provider (323.9439ms)

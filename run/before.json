@@ -1,0 +1,509 @@
+{
+ "ranAt": "2026-12-18T21:46:04.651Z",
+ "rows": [
+  {
+   "id": 23,
+   "name": "Sarvam AI",
+   "provider": "ashby",
+   "ok": true,
+   "jobs": 45,
+   "listable": 45,
+   "fields": {
+    "description": 45,
+    "applyUrl": 45,
+    "postedAt": 45,
+    "employmentType": 45,
+    "department": 45,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 238174,
+   "seconds": 1
+  },
+  {
+   "id": 64,
+   "name": "MongoDB",
+   "provider": "greenhouse",
+   "ok": true,
+   "jobs": 456,
+   "listable": 88,
+   "fields": {
+    "description": 88,
+    "applyUrl": 88,
+    "postedAt": 88,
+    "employmentType": 0,
+    "department": 88,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 581392,
+   "seconds": 3
+  },
+  {
+   "id": 5,
+   "name": "Freshworks",
+   "provider": "smartrecruiters",
+   "ok": true,
+   "jobs": 21,
+   "listable": 21,
+   "fields": {
+    "description": 21,
+    "applyUrl": 21,
+    "postedAt": 21,
+    "employmentType": 21,
+    "department": 1,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 22
+   },
+   "coverage": null,
+   "descriptionChars": 47089,
+   "seconds": 3
+  },
+  {
+   "id": 110,
+   "name": "Teamative",
+   "provider": "personio",
+   "ok": true,
+   "jobs": 36,
+   "listable": 2,
+   "fields": {
+    "description": 1,
+    "applyUrl": 2,
+    "postedAt": 2,
+    "employmentType": 2,
+    "department": 2,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 5011,
+   "seconds": 3
+  },
+  {
+   "id": 20,
+   "name": "Meesho",
+   "provider": "lever",
+   "ok": true,
+   "jobs": 64,
+   "listable": 63,
+   "fields": {
+    "description": 63,
+    "applyUrl": 63,
+    "postedAt": 63,
+    "employmentType": 56,
+    "department": 63,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 123845,
+   "seconds": 4
+  },
+  {
+   "id": 8,
+   "name": "Grab",
+   "provider": "smartrecruiters",
+   "ok": true,
+   "jobs": 3,
+   "listable": 3,
+   "fields": {
+    "description": 3,
+    "applyUrl": 3,
+    "postedAt": 3,
+    "employmentType": 3,
+    "department": 3,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 4
+   },
+   "coverage": null,
+   "descriptionChars": 6947,
+   "seconds": 1
+  },
+  {
+   "id": 1211,
+   "name": "Infopro Learning",
+   "provider": "recruitee",
+   "ok": true,
+   "jobs": 44,
+   "listable": 29,
+   "fields": {
+    "description": 29,
+    "applyUrl": 29,
+    "postedAt": 29,
+    "employmentType": 29,
+    "department": 2,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 73593,
+   "seconds": 2
+  },
+  {
+   "id": 1841,
+   "name": "SolarSquare",
+   "provider": "keka",
+   "ok": true,
+   "jobs": 181,
+   "listable": 152,
+   "fields": {
+    "description": 152,
+    "applyUrl": 152,
+    "postedAt": 152,
+    "employmentType": 0,
+    "department": 132,
+    "minExperienceYears": 147,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 1
+   },
+   "coverage": null,
+   "descriptionChars": 758829,
+   "seconds": 1
+  },
+  {
+   "id": 121,
+   "name": "JLL",
+   "provider": "workday",
+   "ok": false,
+   "jobs": 0,
+   "listable": 0,
+   "fields": {},
+   "requests": {
+    "429": 4
+   },
+   "error": "Rate limited",
+   "seconds": 9
+  },
+  {
+   "id": 129,
+   "name": "Swiggy",
+   "provider": "smartrecruiters",
+   "ok": true,
+   "jobs": 100,
+   "listable": 100,
+   "fields": {
+    "description": 100,
+    "applyUrl": 100,
+    "postedAt": 100,
+    "employmentType": 100,
+    "department": 96,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 101
+   },
+   "coverage": null,
+   "descriptionChars": 122191,
+   "seconds": 14
+  },
+  {
+   "id": 122,
+   "name": "BD (Becton Dickinson) India",
+   "provider": "workday",
+   "ok": false,
+   "jobs": 0,
+   "listable": 0,
+   "fields": {},
+   "requests": {
+    "429": 4
+   },
+   "error": "Rate limited",
+   "seconds": 9
+  },
+  {
+   "id": 162,
+   "name": "Nagarro",
+   "provider": "smartrecruiters",
+   "ok": true,
+   "jobs": 61,
+   "listable": 61,
+   "fields": {
+    "description": 58,
+    "applyUrl": 61,
+    "postedAt": 61,
+    "employmentType": 61,
+    "department": 61,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 62
+   },
+   "coverage": null,
+   "descriptionChars": 65231,
+   "seconds": 4
+  },
+  {
+   "id": 177,
+   "name": "Sopra Steria",
+   "provider": "smartrecruiters",
+   "ok": true,
+   "jobs": 3,
+   "listable": 3,
+   "fields": {
+    "description": 3,
+    "applyUrl": 3,
+    "postedAt": 3,
+    "employmentType": 3,
+    "department": 3,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 4
+   },
+   "coverage": null,
+   "descriptionChars": 1804,
+   "seconds": 1
+  },
+  {
+   "id": 644,
+   "name": "Honeywell",
+   "provider": "oracle",
+   "ok": true,
+   "jobs": 113,
+   "listable": 113,
+   "fields": {
+    "description": 113,
+    "applyUrl": 113,
+    "postedAt": 113,
+    "employmentType": 113,
+    "department": 113,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 116
+   },
+   "coverage": null,
+   "descriptionChars": 565892,
+   "seconds": 26
+  },
+  {
+   "id": 123,
+   "name": "Intel",
+   "provider": "workday",
+   "ok": false,
+   "jobs": 0,
+   "listable": 0,
+   "fields": {},
+   "requests": {
+    "429": 4
+   },
+   "error": "Rate limited",
+   "seconds": 9
+  },
+  {
+   "id": 272,
+   "name": "NVIDIA",
+   "provider": "workday",
+   "ok": false,
+   "jobs": 0,
+   "listable": 0,
+   "fields": {},
+   "requests": {
+    "429": 4
+   },
+   "error": "Rate limited",
+   "seconds": 9
+  },
+  {
+   "id": 282,
+   "name": "Salesforce",
+   "provider": "workday",
+   "ok": true,
+   "jobs": 39,
+   "listable": 21,
+   "fields": {
+    "description": 21,
+    "applyUrl": 21,
+    "postedAt": 21,
+    "employmentType": 21,
+    "department": 0,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 41
+   },
+   "coverage": null,
+   "descriptionChars": 264408,
+   "seconds": 12
+  },
+  {
+   "id": 645,
+   "name": "Cummins",
+   "provider": "oracle",
+   "ok": true,
+   "jobs": 88,
+   "listable": 88,
+   "fields": {
+    "description": 88,
+    "applyUrl": 88,
+    "postedAt": 88,
+    "employmentType": 88,
+    "department": 88,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 91
+   },
+   "coverage": null,
+   "descriptionChars": 789061,
+   "seconds": 24
+  },
+  {
+   "id": 653,
+   "name": "eClerx",
+   "provider": "oracle",
+   "ok": true,
+   "jobs": 327,
+   "listable": 327,
+   "fields": {
+    "description": 260,
+    "applyUrl": 327,
+    "postedAt": 327,
+    "employmentType": 38,
+    "department": 3,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 330
+   },
+   "coverage": null,
+   "descriptionChars": 1027961,
+   "seconds": 42
+  },
+  {
+   "id": 662,
+   "name": "Ford",
+   "provider": "oracle",
+   "ok": true,
+   "jobs": 15,
+   "listable": 15,
+   "fields": {
+    "description": 15,
+    "applyUrl": 15,
+    "postedAt": 15,
+    "employmentType": 15,
+    "department": 15,
+    "minExperienceYears": 0,
+    "maxExperienceYears": 0,
+    "locations": 0,
+    "workplaceType": 0,
+    "salary": 0,
+    "education": 0,
+    "sourceSkills": 0
+   },
+   "requests": {
+    "200": 18
+   },
+   "coverage": null,
+   "descriptionChars": 69313,
+   "seconds": 17
+  }
+ ]
+}
