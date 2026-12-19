@@ -1,0 +1,993 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "tried": 92,
+   "seconds": 1013,
+   "complete": 0,
+   "partial": 2,
+   "failed": 90,
+   "usableJobs": 39,
+   "finalIntervalMs": 4000,
+   "requests": {
+    "sent": 277,
+    "ok": 12,
+    "challenged": 171,
+    "rateLimited": 0,
+    "otherFailed": 94
+   }
+  },
+  {
+   "round": 2,
+   "tried": 92,
+   "seconds": 67,
+   "complete": 0,
+   "partial": 2,
+   "failed": 90,
+   "usableJobs": 39,
+   "finalIntervalMs": 500,
+   "requests": {
+    "sent": 122,
+    "ok": 0,
+    "challenged": 0,
+    "rateLimited": 0,
+    "otherFailed": 122
+   }
+  },
+  {
+   "round": 3,
+   "tried": 92,
+   "seconds": 67,
+   "complete": 0,
+   "partial": 2,
+   "failed": 90,
+   "usableJobs": 39,
+   "finalIntervalMs": 500,
+   "requests": {
+    "sent": 122,
+    "ok": 0,
+    "challenged": 0,
+    "rateLimited": 0,
+    "otherFailed": 122
+   }
+  }
+ ],
+ "companies": [
+  {
+   "id": 121,
+   "name": "JLL",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 122,
+   "name": "BD (Becton Dickinson) India",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 123,
+   "name": "Intel",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 124,
+   "name": "Broadcom",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 222,
+   "name": "3M",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 223,
+   "name": "AML RightSource",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 224,
+   "name": "AVEVA",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 225,
+   "name": "Accelleron",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 226,
+   "name": "Alcon",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 227,
+   "name": "Ameriprise Financial",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 228,
+   "name": "Applied Materials",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 229,
+   "name": "Aptiv",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 230,
+   "name": "Arctic Wolf",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 231,
+   "name": "AstraZeneca",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 20,
+   "withDescription": 8,
+   "coverage": {
+    "listed": 24,
+    "read": 24,
+    "pagesFailed": 0,
+    "detailFailed": 12,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 232,
+   "name": "Astreya",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 233,
+   "name": "Bank of America (BA Continuum India)",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 234,
+   "name": "Blue Yonder",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 235,
+   "name": "CSG",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 19,
+   "withDescription": 1,
+   "coverage": {
+    "listed": 29,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 19,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: fetch failed"
+    ]
+   }
+  },
+  {
+   "id": 236,
+   "name": "Carrier",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 237,
+   "name": "Ciena",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 238,
+   "name": "Clarivate",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 239,
+   "name": "Credit Acceptance",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 240,
+   "name": "CrowdStrike",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 241,
+   "name": "Cubic",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 242,
+   "name": "Cushman & Wakefield",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 243,
+   "name": "Danaher",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 244,
+   "name": "Edelman",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 245,
+   "name": "Elanco",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 246,
+   "name": "Equiniti",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 247,
+   "name": "Expedia Group",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 248,
+   "name": "FICO",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 249,
+   "name": "FactSet",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 250,
+   "name": "Fluence",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 251,
+   "name": "GE Appliances",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 252,
+   "name": "Gartner",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 253,
+   "name": "Genpact",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 254,
+   "name": "Guidehouse",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 255,
+   "name": "Guidewire Software",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 256,
+   "name": "HP",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 257,
+   "name": "Hillenbrand",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 258,
+   "name": "ISS STOXX",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 259,
+   "name": "International Flavors & Fragrances",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 260,
+   "name": "Itron",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 261,
+   "name": "Kyndryl",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 262,
+   "name": "LSEG",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 263,
+   "name": "Light & Wonder",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 264,
+   "name": "M&G",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 265,
+   "name": "MSD",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 266,
+   "name": "MUFG",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 267,
+   "name": "Maersk",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 268,
+   "name": "Mastercard",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 269,
+   "name": "Monotype",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 270,
+   "name": "Morgan Stanley",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 271,
+   "name": "Motorola Solutions",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 272,
+   "name": "NVIDIA",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 273,
+   "name": "NXP Semiconductors",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 274,
+   "name": "Nasdaq",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 275,
+   "name": "Netsmart",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 276,
+   "name": "Nordson",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 277,
+   "name": "Northern Trust",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 278,
+   "name": "PATH",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 279,
+   "name": "PTC",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 280,
+   "name": "Philips",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 281,
+   "name": "PwC",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 282,
+   "name": "Salesforce",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 283,
+   "name": "Sandvik",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 284,
+   "name": "Saxo Bank",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 285,
+   "name": "Shell",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 286,
+   "name": "Takeda",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 287,
+   "name": "TaskUs",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 288,
+   "name": "TopBloc",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 289,
+   "name": "Trafigura",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 290,
+   "name": "Transaction Network Services",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 291,
+   "name": "Trellix",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 292,
+   "name": "Trend Micro",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 293,
+   "name": "Trimble",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 294,
+   "name": "TruBridge",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 295,
+   "name": "Visa",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 296,
+   "name": "Warner Bros. Discovery",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 297,
+   "name": "Wilhelmsen",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 298,
+   "name": "WilsonHCG",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 299,
+   "name": "Wolters Kluwer",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 300,
+   "name": "Workday",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 301,
+   "name": "Yahoo",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 302,
+   "name": "Zebra Technologies",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 303,
+   "name": "dentsu",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 304,
+   "name": "Airbus",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 305,
+   "name": "CME Group",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 306,
+   "name": "Flex",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 307,
+   "name": "Micron Technology",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 308,
+   "name": "ServiceTitan",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 309,
+   "name": "VIAVI Solutions",
+   "outcome": "failed",
+   "error": "fetch failed",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  }
+ ]
+}

@@ -1,0 +1,1107 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "tried": 92,
+   "seconds": 3075,
+   "complete": 3,
+   "partial": 7,
+   "failed": 82,
+   "usableJobs": 295,
+   "finalIntervalMs": 4000,
+   "requests": {
+    "sent": 936,
+    "ok": 361,
+    "challenged": 449,
+    "rateLimited": 0,
+    "otherFailed": 126
+   }
+  },
+  {
+   "round": 2,
+   "tried": 89,
+   "seconds": 5135,
+   "complete": 5,
+   "partial": 13,
+   "failed": 74,
+   "usableJobs": 1891,
+   "finalIntervalMs": 4000,
+   "requests": {
+    "sent": 2516,
+    "ok": 1673,
+    "challenged": 812,
+    "rateLimited": 0,
+    "otherFailed": 31
+   }
+  }
+ ],
+ "current": null,
+ "companies": [
+  {
+   "id": 121,
+   "name": "JLL",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 122,
+   "name": "BD (Becton Dickinson) India",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 123,
+   "name": "Intel",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 124,
+   "name": "Broadcom",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 222,
+   "name": "3M",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 223,
+   "name": "AML RightSource",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 224,
+   "name": "AVEVA",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 225,
+   "name": "Accelleron",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 226,
+   "name": "Alcon",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 227,
+   "name": "Ameriprise Financial",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 228,
+   "name": "Applied Materials",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 229,
+   "name": "Aptiv",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 20,
+   "withDescription": 0,
+   "coverage": {
+    "listed": 218,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 20,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 230,
+   "name": "Arctic Wolf",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 231,
+   "name": "AstraZeneca",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 232,
+   "name": "Astreya",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 233,
+   "name": "Bank of America (BA Continuum India)",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 234,
+   "name": "Blue Yonder",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 235,
+   "name": "CSG",
+   "outcome": "failed",
+   "error": "This operation was aborted",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 236,
+   "name": "Carrier",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 237,
+   "name": "Ciena",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 238,
+   "name": "Clarivate",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 239,
+   "name": "Credit Acceptance",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 240,
+   "name": "CrowdStrike",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 241,
+   "name": "Cubic",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 242,
+   "name": "Cushman & Wakefield",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 14,
+   "withDescription": 2,
+   "coverage": {
+    "listed": 273,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 18,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 243,
+   "name": "Danaher",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 244,
+   "name": "Edelman",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 245,
+   "name": "Elanco",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 246,
+   "name": "Equiniti",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 247,
+   "name": "Expedia Group",
+   "outcome": "complete",
+   "error": null,
+   "jobs": 12,
+   "usable": 12,
+   "withDescription": 12,
+   "coverage": {
+    "listed": 12,
+    "read": 12,
+    "pagesFailed": 0,
+    "detailFailed": 0,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 248,
+   "name": "FICO",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 249,
+   "name": "FactSet",
+   "outcome": "complete",
+   "error": null,
+   "jobs": 22,
+   "usable": 22,
+   "withDescription": 22,
+   "coverage": {
+    "listed": 23,
+    "read": 23,
+    "pagesFailed": 0,
+    "detailFailed": 0,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 250,
+   "name": "Fluence",
+   "outcome": "complete",
+   "error": null,
+   "jobs": 2,
+   "usable": 2,
+   "withDescription": 2,
+   "coverage": {
+    "listed": 2,
+    "read": 2,
+    "pagesFailed": 0,
+    "detailFailed": 0,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 251,
+   "name": "GE Appliances",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 3,
+   "usable": 1,
+   "withDescription": 0,
+   "coverage": {
+    "listed": 5,
+    "read": 5,
+    "pagesFailed": 0,
+    "detailFailed": 3,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 252,
+   "name": "Gartner",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 253,
+   "name": "Genpact",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 1545,
+   "usable": 1545,
+   "withDescription": 1543,
+   "coverage": {
+    "listed": 1877,
+    "read": 1873,
+    "pagesFailed": 0,
+    "detailFailed": 2,
+    "truncated": true,
+    "notes": [
+     "read 1873 of 1877 listed"
+    ]
+   }
+  },
+  {
+   "id": 254,
+   "name": "Guidehouse",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 255,
+   "name": "Guidewire Software",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 19,
+   "usable": 19,
+   "withDescription": 3,
+   "coverage": {
+    "listed": 62,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 16,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 256,
+   "name": "HP",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 257,
+   "name": "Hillenbrand",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": {
+    "listed": 84,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 18,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 258,
+   "name": "ISS STOXX",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 259,
+   "name": "International Flavors & Fragrances",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 260,
+   "name": "Itron",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 261,
+   "name": "Kyndryl",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 262,
+   "name": "LSEG",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 12,
+   "usable": 7,
+   "withDescription": 1,
+   "coverage": {
+    "listed": 199,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 10,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 263,
+   "name": "Light & Wonder",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 264,
+   "name": "M&G",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 265,
+   "name": "MSD",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 266,
+   "name": "MUFG",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 267,
+   "name": "Maersk",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 19,
+   "usable": 19,
+   "withDescription": 2,
+   "coverage": {
+    "listed": 257,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 17,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 268,
+   "name": "Mastercard",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 269,
+   "name": "Monotype",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 270,
+   "name": "Morgan Stanley",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 271,
+   "name": "Motorola Solutions",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 272,
+   "name": "NVIDIA",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 273,
+   "name": "NXP Semiconductors",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 274,
+   "name": "Nasdaq",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 275,
+   "name": "Netsmart",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 276,
+   "name": "Nordson",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 20,
+   "usable": 18,
+   "withDescription": 7,
+   "coverage": {
+    "listed": 30,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 13,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 277,
+   "name": "Northern Trust",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 278,
+   "name": "PATH",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 279,
+   "name": "PTC",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 280,
+   "name": "Philips",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 281,
+   "name": "PwC",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 282,
+   "name": "Salesforce",
+   "outcome": "complete",
+   "error": null,
+   "jobs": 197,
+   "usable": 80,
+   "withDescription": 80,
+   "coverage": {
+    "listed": 211,
+    "read": 211,
+    "pagesFailed": 0,
+    "detailFailed": 0,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 283,
+   "name": "Sandvik",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 284,
+   "name": "Saxo Bank",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 285,
+   "name": "Shell",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 286,
+   "name": "Takeda",
+   "outcome": "complete",
+   "error": null,
+   "jobs": 92,
+   "usable": 91,
+   "withDescription": 91,
+   "coverage": {
+    "listed": 118,
+    "read": 118,
+    "pagesFailed": 0,
+    "detailFailed": 0,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 287,
+   "name": "TaskUs",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 288,
+   "name": "TopBloc",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 4,
+   "usable": 4,
+   "withDescription": 0,
+   "coverage": {
+    "listed": 4,
+    "read": 4,
+    "pagesFailed": 0,
+    "detailFailed": 4,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 289,
+   "name": "Trafigura",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 290,
+   "name": "Transaction Network Services",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 291,
+   "name": "Trellix",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 292,
+   "name": "Trend Micro",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 4,
+   "usable": 4,
+   "withDescription": 1,
+   "coverage": {
+    "listed": 4,
+    "read": 4,
+    "pagesFailed": 0,
+    "detailFailed": 3,
+    "truncated": false,
+    "notes": []
+   }
+  },
+  {
+   "id": 293,
+   "name": "Trimble",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 294,
+   "name": "TruBridge",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 295,
+   "name": "Visa",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 296,
+   "name": "Warner Bros. Discovery",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 297,
+   "name": "Wilhelmsen",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 298,
+   "name": "WilsonHCG",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 299,
+   "name": "Wolters Kluwer",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 300,
+   "name": "Workday",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 301,
+   "name": "Yahoo",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 302,
+   "name": "Zebra Technologies",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 19,
+   "usable": 19,
+   "withDescription": 14,
+   "coverage": {
+    "listed": 48,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 5,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 303,
+   "name": "dentsu",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 304,
+   "name": "Airbus",
+   "outcome": "partial",
+   "error": null,
+   "jobs": 14,
+   "usable": 14,
+   "withDescription": 6,
+   "coverage": {
+    "listed": 281,
+    "read": 20,
+    "pagesFailed": 1,
+    "detailFailed": 8,
+    "truncated": true,
+    "notes": [
+     "\"India\": list page 2 failed: Blocked by bot protection"
+    ]
+   }
+  },
+  {
+   "id": 305,
+   "name": "CME Group",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 306,
+   "name": "Flex",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 307,
+   "name": "Micron Technology",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 308,
+   "name": "ServiceTitan",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  },
+  {
+   "id": 309,
+   "name": "VIAVI Solutions",
+   "outcome": "failed",
+   "error": "Blocked by bot protection",
+   "jobs": 0,
+   "usable": 0,
+   "withDescription": 0,
+   "coverage": null
+  }
+ ]
+}
