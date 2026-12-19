@@ -1,0 +1,63 @@
+{
+ "providers": {
+  "lever": {
+   "registered": 2,
+   "attempted": 2,
+   "fetched": 2,
+   "failed": 0,
+   "returned": 81,
+   "usable": 32,
+   "india": 32,
+   "remoteOnly": 0,
+   "target": 8,
+   "unclear": 0,
+   "requests": 2,
+   "r429": 0,
+   "r404": 0,
+   "r5xx": 0,
+   "netErr": 0,
+   "truncatedCompanies": 0,
+   "listedMinusRead": 0,
+   "detailFailed": 0,
+   "fields": {
+    "description": 32,
+    "applyUrl": 32,
+    "postedAt": 32,
+    "employmentType": 31,
+    "department": 32,
+    "locations": 32,
+    "workplaceType": 32
+   }
+  }
+ },
+ "companies": [
+  {
+   "id": 578,
+   "name": "Level AI",
+   "provider": "lever",
+   "ok": true,
+   "attempted": true,
+   "returned": 19,
+   "usable": 16,
+   "truncated": null,
+   "listed": null,
+   "read": null,
+   "detailFailed": null,
+   "error": ""
+  },
+  {
+   "id": 585,
+   "name": "Saviynt",
+   "provider": "lever",
+   "ok": true,
+   "attempted": true,
+   "returned": 62,
+   "usable": 16,
+   "truncated": null,
+   "listed": null,
+   "read": null,
+   "detailFailed": null,
+   "error": ""
+  }
+ ]
+}
