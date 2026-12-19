@@ -1,0 +1,500 @@
+1 I GR
+2 I GR h location tag only; team described as global
+3 I GR
+4 I GR
+5 E IN
+6 U UR h prefers relocation to Toronto; India offices
+7 I GR
+8 E IN
+9 U WW h lists Poland, Netherlands and Global/Remote
+10 I GR
+11 E IN
+12 I GR
+13 E IN
+14 I GR
+15 I GR h location tag only
+16 E IN
+17 I GR
+18 I GR
+19 E IN
+20 E IN
+21 U UR h
+22 I GR
+23 I GR
+24 I GR
+25 I GR
+26 E IN
+27 E IN
+28 E IN
+29 I GR
+30 I GR
+31 I GR
+32 I GR
+33 U UR h US East Coast preferred, Eastern hours required
+34 I GR
+35 E IN
+36 I GR
+37 I GR
+38 E IN
+39 I GR
+40 U NE h Indian company but job location not stated
+41 U VS h visa sponsorship offered, US office role
+42 I GR
+43 E RI residence within APAC required
+44 I GR
+45 I GR
+46 U GR h text says based in Spain; location list says worldwide
+47 I GR
+48 I GR
+49 I GR
+50 E IN
+51 I GR h work-from-anywhere perk against a Latin America location
+52 E IN
+53 U UR
+54 I GR
+55 I GR
+56 I GR h remote, tagged to New York office
+57 E IN
+58 E IN
+59 E IN
+60 E IN
+61 I GR h no description
+62 I GR
+63 E IN
+64 I GR
+65 I GR
+66 I GR
+67 E IN
+68 I GR
+69 E IN
+70 I GR
+71 I GR
+72 I GR
+73 E IN
+74 I GR
+75 I GR
+76 E RI posting states India / US
+77 E IN
+78 U UR h 100% remote in title, tagged London
+79 I GR
+80 I GR
+81 E WW
+82 I GR
+83 E IN
+84 I GR
+85 I GR
+86 I GR
+88 E IN
+89 I GR
+90 E IN
+91 I GR
+92 E IN
+93 I GR
+94 I GR
+95 E IN
+96 I GR
+97 I GR
+98 U UR h
+99 I GR h location tag only
+100 I GR h remote-first company, tagged Belgrade
+87 E RI India is on the approved country list
+101 E IN
+102 E IN
+103 I GR
+104 I GR
+105 I GR
+106 E IN
+107 E IN
+108 E IN
+109 I GR
+110 E IN
+111 I GR
+112 I GR
+113 E IN
+114 E IN
+115 I GR
+116 E IN
+117 I GR
+118 I GR
+119 I GR
+120 E IN
+121 I GR
+122 I GR
+123 I GR h remote, tagged New York; has Bangalore office
+124 E IN
+125 E IN
+126 E IN
+127 I GR
+128 I GR h location tag only
+129 I GR h location tag only
+130 E IN
+131 I GR
+132 I GR
+133 I GR
+134 I GR
+135 I GR
+136 E IN
+137 I GR
+138 E IN
+139 I GR
+140 I GR
+141 E IN
+142 I GR
+143 E IN
+144 E IN
+145 E IN
+146 I GR
+147 E IN
+148 E IN
+149 E IN
+150 E IN
+151 E IN
+152 I GR
+153 U VS h visa sponsorship offered, US office role
+154 I GR
+155 U WW h Colombia and Worldwide - Remote both listed
+156 I GR
+157 I GR
+158 I GR
+159 I GR
+160 I GR
+161 I GR
+162 I GR
+163 E IN
+164 I GR
+165 E IN
+166 E IN
+167 I GR
+168 I GR
+169 E IN
+170 I GR
+171 E IN
+172 E IN
+173 I GR
+174 I GR
+175 E IN
+176 E IN
+177 I GR
+178 U VS h visa sponsorship offered, US office role
+179 E IN
+180 U WW h title says worldwide; only specific countries listed
+181 E IN
+182 E IN
+183 I GR
+184 U VS h visa sponsorship offered, Seoul office role
+185 E IN
+186 E IN
+187 I GR
+188 E IN
+189 I GR
+190 U NE h India company, no job location
+191 I GR
+192 I GR
+193 E IN
+194 E IN
+195 I GR
+196 U GR h text says based in Thailand/Laos; list says worldwide
+197 U NE h no location
+198 E IN
+199 E IN
+200 I GR
+201 I GR
+202 I GR
+203 I GR
+204 U WW h Bangladesh and Worldwide - Remote both listed
+205 I GR
+206 I GR
+207 U UR h
+208 I GR
+209 I GR h location tag only
+210 I GR
+211 U UR h title says Argentina is only listed for platform purposes
+212 E IN
+213 I GR
+214 E IN
+215 I GR
+216 I GR h location tag only
+217 E IN
+218 E IN
+219 E IN
+220 U WW h Philippines and Worldwide - Remote both listed
+221 E IN
+222 U WW h Japan and Remote Worldwide both listed
+223 I GR
+224 E IN
+225 E IN
+226 E IN
+227 I GR
+228 E IN
+229 I GR
+230 E IN
+231 E IN
+232 I GR
+233 U WW h Sweden and Worldwide - Remote both listed
+234 U NE h India company, no job location
+235 U UR h open application, not a job
+236 I GR
+237 I GR h location tag only
+238 E IN
+239 E WW
+240 I GR
+241 E IN
+242 I GR h location tag only
+243 I GR h remote team, tagged Hungary/UK
+244 I GR
+245 I GR
+246 E IN
+247 E IN
+248 E IN
+249 U RL h relocation support, US office role
+250 I GR
+251 E IN
+252 U WW h title says worldwide; only specific countries listed
+253 I GR h location tag only
+254 I GR
+255 E IN India is a listed location
+256 E IN
+257 E IN
+258 E IN
+259 I GR
+260 E IN
+261 I GR
+262 I GR
+263 I GR
+264 I GR
+265 E IN
+266 I GR
+267 I GR
+268 E IN
+269 I GR
+270 I GR
+271 I GR
+272 E WW
+273 U NE h India company, no job location
+274 E IN h India job; US work-authorization boilerplate conflicts
+275 E IN
+276 I GR
+277 I GR
+278 I GR h location tag only
+279 E IN
+280 I GR
+281 U UR h remote or NYC/Oakland; US only implied
+282 I GR
+283 I GR
+284 E IN
+285 I GR
+286 E IN
+287 I GR
+288 I GR
+289 I GR h location tag only
+290 I GR
+291 I GR
+292 E IN
+293 I GR
+294 I GR
+295 I GR
+296 E IN
+297 I GR
+298 I GR
+299 E IN
+300 I GR
+301 E IN
+302 I GR
+303 U GR h text says based in Armenia; list says worldwide
+304 I GR
+305 I GR
+306 I GR
+307 E IN
+308 E IN
+309 E IN
+310 I GR
+311 E IN
+312 U VS h visa sponsorship offered, Zurich office
+313 E IN
+314 I GR
+315 I GR
+316 I GR
+317 U GR h text lists countries; list says worldwide
+318 I GR
+319 U WW h Pakistan and Worldwide - Remote both listed
+320 I GR
+321 I GR
+322 I GR
+323 U UR h
+324 I GR
+325 I GR h Distributed, US offices listed
+326 I GR
+327 I GR
+328 I GR
+329 E IN
+330 I GR
+331 U WW h title says worldwide; tagged Argentina
+332 I GR
+333 I GR
+334 U UR h
+335 I GR
+336 I GR
+337 I GR
+338 U WW h UK and Worldwide - Remote both listed
+339 I GR
+340 U WW h title says worldwide; only specific countries listed
+341 U NE h
+342 U RL h relocation provided, Bangkok
+343 U WW h US and Worldwide - Remote both listed
+344 E IN
+345 I GR
+346 I GR
+347 U NE h India NGO, no job location
+348 E IN
+349 U UR h
+350 I GR
+351 I GR
+352 E IN
+353 I GR
+354 U RL h relocation assistance, US office role
+355 I GR
+356 I GR
+357 E IN
+358 E IN
+359 I GR
+360 U UR h
+361 E IN
+362 I GR
+363 U UR h
+364 I GR
+365 I GR h location tag only
+366 I GR
+367 E IN
+368 I GR h location tag only
+369 E IN
+370 E IN
+371 I GR
+372 I GR
+373 I GR h location tag only
+374 E IN
+375 U VS h visa sponsorship offered, US office role
+376 E IN
+377 I GR
+378 I GR
+379 I GR
+380 E IN
+381 I GR
+382 I GR
+383 I GR
+384 E IN
+385 I GR
+386 I GR
+387 I GR
+388 E IN
+389 I GR
+390 I GR
+391 I GR
+392 I GR
+393 I GR
+394 I GR
+395 E IN
+396 I GR h remote, tagged Kuala Lumpur/Baku/Serbia
+397 I GR
+398 E IN
+399 I GR
+400 E IN
+401 E IN
+402 I GR
+403 E IN
+404 E WW
+405 E IN
+406 U WW h lists UK, Netherlands and Global/Remote
+407 I GR
+408 I GR
+409 U WW h Singapore and Worldwide - Remote both listed
+410 U UR h talent pool, not a job
+411 I GR
+412 E IN
+413 E IN
+414 E IN
+415 E IN
+416 U WW h Thailand and Worldwide - Remote both listed
+417 I GR
+418 I GR corrected after comparison: transcription slip, job is in the West Midlands
+419 I GR
+420 I GR
+421 I GR
+422 E IN
+423 E IN
+424 E IN
+425 I GR h remote, tagged Australia
+426 I GR
+427 E IN
+428 I GR
+429 U WW h Remote Worldwide with Korea/Mexico options
+430 E IN
+431 I GR
+432 U WW h Mexico and Worldwide - Remote both listed
+433 E IN
+434 I GR
+435 I GR
+436 I GR
+437 E IN
+438 I GR
+439 E IN
+440 U UR h
+441 U WW h Portugal and Worldwide - Remote both listed
+442 U VS h visa sponsorship offered, US remote/SF
+443 U WW h Slovakia and Worldwide - Remote both listed
+444 U RL h relocation support, US office role
+445 I GR
+446 U UR h lists New York, San Francisco, Remote
+447 I GR
+448 I GR
+449 I GR
+450 E IN
+451 E IN
+452 I GR
+453 I GR
+454 U NE h India company, no job location
+455 E IN
+456 E IN
+457 E IN
+458 I GR
+459 I GR
+460 E IN
+461 U VS h visa sponsorship offered, US office role
+462 I GR
+463 I GR
+464 I GR
+465 I GR
+466 E IN
+467 I GR
+468 E IN
+469 U GR h text lists countries; list says worldwide
+470 E IN
+471 E IN
+472 E IN
+473 I GR
+474 E IN
+475 E IN
+476 I GR
+477 I RI h APAC listed only as named countries excluding India
+478 I GR
+479 I GR
+480 E IN
+481 I GR
+482 I GR h no description
+483 E RI India is a listed country
+484 I GR
+485 U UR h remote in listed countries; India not visible
+486 E IN
+487 I GR
+488 I GR
+489 I GR
+490 E IN
+491 I GR
+492 I GR
+493 E IN
+494 I GR
+495 E IN
+496 I GR
+497 I GR
+498 I GR
+499 I GR h remote, tagged Lugano
+500 E IN
