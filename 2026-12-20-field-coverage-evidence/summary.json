@@ -1,0 +1,1517 @@
+{
+ "providers": {
+  "ashby": {
+   "companies": 167,
+   "fetched": 162,
+   "failed": 5,
+   "truncated": 0,
+   "listed": 5376,
+   "inspected": 5376,
+   "eligible": 651,
+   "p0all": 5374,
+   "p0eligible": 651
+  },
+  "greenhouse": {
+   "companies": 162,
+   "fetched": 155,
+   "failed": 7,
+   "truncated": 0,
+   "listed": 18295,
+   "inspected": 18295,
+   "eligible": 1883,
+   "p0all": 18286,
+   "p0eligible": 1882
+  },
+  "lever": {
+   "companies": 113,
+   "fetched": 112,
+   "failed": 1,
+   "truncated": 0,
+   "listed": 4156,
+   "inspected": 4156,
+   "eligible": 1537,
+   "p0all": 4100,
+   "p0eligible": 1499
+  },
+  "smartrecruiters": {
+   "companies": 97,
+   "fetched": 97,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 38604,
+   "inspected": 4797,
+   "eligible": 4797,
+   "p0all": 4704,
+   "p0eligible": 4704
+  },
+  "personio": {
+   "companies": 17,
+   "fetched": 16,
+   "failed": 1,
+   "truncated": 0,
+   "listed": 156,
+   "inspected": 156,
+   "eligible": 35,
+   "p0all": 112,
+   "p0eligible": 34
+  },
+  "teamtailor": {
+   "companies": 2,
+   "fetched": 2,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 29,
+   "inspected": 29,
+   "eligible": 23,
+   "p0all": 29,
+   "p0eligible": 23
+  },
+  "breezyhr": {
+   "companies": 2,
+   "fetched": 2,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 13,
+   "inspected": 13,
+   "eligible": 5,
+   "p0all": 0,
+   "p0eligible": 0
+  },
+  "recruitee": {
+   "companies": 21,
+   "fetched": 21,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 1663,
+   "inspected": 1663,
+   "eligible": 381,
+   "p0all": 1662,
+   "p0eligible": 381
+  },
+  "manatal": {
+   "companies": 4,
+   "fetched": 4,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 32,
+   "inspected": 32,
+   "eligible": 31,
+   "p0all": 0,
+   "p0eligible": 0
+  },
+  "oracle": {
+   "companies": 29,
+   "fetched": 28,
+   "failed": 1,
+   "truncated": 2,
+   "listed": 21975,
+   "inspected": 7968,
+   "eligible": 7968,
+   "p0all": 5313,
+   "p0eligible": 5313
+  },
+  "rippling": {
+   "companies": 1,
+   "fetched": 1,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 88,
+   "inspected": 88,
+   "eligible": 88,
+   "p0all": 88,
+   "p0eligible": 88
+  },
+  "keka": {
+   "companies": 123,
+   "fetched": 123,
+   "failed": 0,
+   "truncated": 0,
+   "listed": 3555,
+   "inspected": 3555,
+   "eligible": 3213,
+   "p0all": 3176,
+   "p0eligible": 3084
+  }
+ },
+ "issues": {
+  "ashby": {
+   "location says only \"Remote\"": 365,
+   "description still double-escaped": 4,
+   "source country is India but job judged not eligible": 1,
+   "description under 200 characters": 2
+  },
+  "lever": {
+   "description still double-escaped": 24,
+   "source country is India but job judged not eligible": 17,
+   "employment type mapped to \"other\"": 268,
+   "description empty": 16,
+   "description under 200 characters": 38,
+   "location says only \"Remote\"": 59
+  },
+  "personio": {
+   "location says only \"Remote\"": 11,
+   "description empty": 44,
+   "description still double-escaped": 3,
+   "employment type mapped to \"other\"": 4
+  },
+  "breezyhr": {
+   "description empty": 13
+  },
+  "greenhouse": {
+   "location says only \"Remote\"": 81,
+   "description still double-escaped": 12,
+   "description under 200 characters": 9
+  },
+  "smartrecruiters": {
+   "description under 200 characters": 41,
+   "description empty": 52,
+   "description still double-escaped": 23
+  },
+  "recruitee": {
+   "employment type mapped to \"other\"": 1,
+   "description under 200 characters": 1
+  },
+  "oracle": {
+   "description still double-escaped": 310,
+   "employment type mapped to \"other\"": 230,
+   "description under 200 characters": 127,
+   "description empty": 2528
+  },
+  "keka": {
+   "description under 200 characters": 98,
+   "description empty": 19,
+   "description still double-escaped": 5
+  }
+ },
+ "issueExamples": {
+  "location says only \"Remote\"": [
+   {
+    "provider": "ashby",
+    "company": "Harvey",
+    "id": "ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "Harvey",
+    "id": "09449e28-78b5-4d28-b38a-7ead854f7885",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "Harvey",
+    "id": "c440afde-e272-4580-99c5-d11cc4b720cc",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "Harvey",
+    "id": "2adc1183-4d71-4277-871e-314b7669a241",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "ElevenLabs",
+    "id": "191bba6f-c66d-4ac0-8ddd-300b272046e0",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "ElevenLabs",
+    "id": "9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "ElevenLabs",
+    "id": "6d4c4080-b53b-4b00-8b1d-3ec1e0955135",
+    "value": "Remote"
+   },
+   {
+    "provider": "ashby",
+    "company": "ElevenLabs",
+    "id": "a1dba952-6682-431c-ac7f-a40b5d4f9ccb",
+    "value": "Remote"
+   }
+  ],
+  "description still double-escaped": [
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "a05d6a6e-6923-4fae-a1e0-ebe93fe4ec0a",
+    "value": "/strong> The Buyer – Admin &amp;amp; HR Procurement will support e"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "772f3cdd-4343-4f8d-9140-b40f3b64449a",
+    "value": "iv> 3. Quality Control &amp;amp; Scheduling • Pe"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "0ccb5c09-65f7-4c0f-97ac-bfa9075c15cb",
+    "value": "extreme attention to content &amp;amp; design detail, and care about"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "fcd36805-3d64-47dd-b72e-a7b96f9d794a",
+    "value": "redit for deserving consumers &amp;amp; merchants – and we are commit"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "8b2f5989-2a41-436c-a01c-78468652ac31",
+    "value": "1. School &amp;amp; Stakeholder Coordination</div"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "4c6e737e-0e89-4e06-985f-e7cb6e9481c5",
+    "value": "● Segmentation &amp;amp; Targeting"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "fdd102ff-f128-462e-b5eb-7f48984f0df3",
+    "value": "2. Commercial &amp;amp; Contract Management - Nego"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "4a5c3f39-94d6-4581-9b73-65a2895cb03d",
+    "value": "redit for deserving consumers &amp;amp; merchants – and we are commit"
+   }
+  ],
+  "source country is India but job judged not eligible": [
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "09bf75ae-2f97-424e-8d75-4c15eff218b7",
+    "value": "Patna, Bihar / Area Collection Manager - Manager - Lending Collections (Frontend)"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "a809ac20-1c8b-4d63-a442-181de253a577",
+    "value": "Guntur, Andhra Pradesh / Area Collections Manager - Manager - Guntur - Lending Collections"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "5d98a246-ca94-4c4f-bb63-c77e236d047b",
+    "value": "Surat, Gujarat / Area Collections Manager - Manager - Lending Collections"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "8f638723-e8c3-4280-a78f-944fb5b95aaa",
+    "value": "Patna, Bihar / Area Sales Manager - Manager - Bihar - Lending (LRM)"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "23070e12-22b3-4b77-b24b-0ecb64b9c5b0",
+    "value": "Ludhiana, Punjab / Collection Manager - Ludhiana - Lending Collections"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "8f80d61d-6730-43b2-b6e7-3923897093ad",
+    "value": "Vellore, Tamil Nadu / Collection Manager - Team Lead- Lending Collections (Vellore)"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "178369a0-39ff-44f9-beee-dad18b7d0cac",
+    "value": "Patiala, Haryana / Collection Manager - TL - Lending Collections (EM Recovery)"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "43fd4d7b-9d83-48c5-ae6b-34e0f5f2a9e4",
+    "value": "Sonipat, Haryana / Collection Manager- Business- Lending Collections"
+   }
+  ],
+  "employment type mapped to \"other\"": [
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "8b2f5989-2a41-436c-a01c-78468652ac31",
+    "value": "Contractual"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "a5224554-f92e-4b54-83a8-e8e9494e2e33",
+    "value": "Contractual"
+   },
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "389676ee-f74c-45f6-8843-991135faf8a5",
+    "value": "Contractual"
+   },
+   {
+    "provider": "lever",
+    "company": "AHEAD",
+    "id": "fd10575a-792d-4074-a131-c380d963cfac",
+    "value": "Managed Services"
+   },
+   {
+    "provider": "lever",
+    "company": "AHEAD",
+    "id": "d2b4db4a-619d-42a3-ac7f-f84f788b9b4c",
+    "value": "Managed Services"
+   },
+   {
+    "provider": "lever",
+    "company": "AHEAD",
+    "id": "1cf14cbf-095d-46c9-aa24-0d05de976274",
+    "value": "Managed Services"
+   },
+   {
+    "provider": "lever",
+    "company": "HighLevel",
+    "id": "2dc54e0c-7a0b-420f-9f36-1a0d91a92c92",
+    "value": "EOR Mexico"
+   },
+   {
+    "provider": "lever",
+    "company": "HighLevel",
+    "id": "84831da0-2dbf-4c92-bb9d-379bc20c61e5",
+    "value": "EOR UK"
+   }
+  ],
+  "description empty": [
+   {
+    "provider": "lever",
+    "company": "Paytm",
+    "id": "dcc0e5d5-79c9-4021-84be-a435f54c71d3",
+    "value": "Product Management - Payment Product | Experience : 5-8 yrs"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2894524",
+    "value": "Ausbildung Kauffrau/-mann für Büromanagement"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2898649",
+    "value": "HR Specialist People & Culture"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2623782",
+    "value": "Initiativbewerbung"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2888268",
+    "value": "IT-Administrator (m/w/d)"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2805114",
+    "value": "Lead Consultant SAP Architecture"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2913754",
+    "value": "Recruiter / Talent Acquisition Manager Stuttgart Feuersee"
+   },
+   {
+    "provider": "personio",
+    "company": "Teamative",
+    "id": "2617009",
+    "value": "Sales Manager – ServiceNow"
+   }
+  ],
+  "description under 200 characters": [
+   {
+    "provider": "ashby",
+    "company": "Astro Mechanica",
+    "id": "be15b9d2-2fc7-4b23-80b0-9fc8dfe6f68d",
+    "value": "If you don't see a specific role that fits your background or experience, but want to get in touch, "
+   },
+   {
+    "provider": "smartrecruiters",
+    "company": "Upstox",
+    "id": "743999736664046",
+    "value": "get rs. 300 per account. Just by opening \"UPSTOX\" trading account. payment will send in between 1 da"
+   },
+   {
+    "provider": "ashby",
+    "company": "Midjourney",
+    "id": "3b47cf49-1d9a-4b2c-a82e-3e9d656632c4",
+    "value": "Interested in working with Midjourney? Share your info here."
+   },
+   {
+    "provider": "smartrecruiters",
+    "company": "Unacademy",
+    "id": "743999710953763",
+    "value": "Test 1 Test 2"
+   },
+   {
+    "provider": "smartrecruiters",
+    "company": "Unacademy",
+    "id": "743999672726735",
+    "value": "Blah Blah Blah Qualifications Blah Blah Blah Additional Information Blah Blah Blah"
+   },
+   {
+    "provider": "smartrecruiters",
+    "company": "Kodo",
+    "id": "743999677117049",
+    "value": "webdeveloper Qualifications graduate"
+   },
+   {
+    "provider": "lever",
+    "company": "Weekday",
+    "id": "196363a5-0284-45e5-8e02-b88df94936c1",
+    "value": "This role is for one of our clients Seniority level: Mid-Senior level Employment: Full-time basis (c"
+   },
+   {
+    "provider": "lever",
+    "company": "Weekday",
+    "id": "2bf88a84-8e42-4ac9-b461-96cae893efc3",
+    "value": "This role is for one of our clients Seniority level: Associate Level Min Experience: 3+ years Locati"
+   }
+  ]
+ },
+ "distributions": {
+  "salaryPeriod:ashby": {
+   "1 YEAR": 2686,
+   "1 HOUR": 170,
+   "1 MONTH": 6,
+   "1 TIME": 1
+  },
+  "country:ashby": {
+   "other / not eligible": 4521,
+   "India / eligible": 175,
+   "other / eligible": 393,
+   "eligible only via secondary location": 8,
+   "India / not eligible": 2
+  },
+  "level:ashby": {
+   "junior": 85,
+   "senior": 405,
+   "fresher": 20,
+   "mid": 37,
+   "unclear": 103,
+   "internship": 1
+  },
+  "evidence:ashby": {
+   "India named in primary location": 191,
+   "remote, no India named": 450,
+   "India in a secondary location": 8,
+   "India named in title": 2
+  },
+  "remoteForeign": {
+   "ashby": 384,
+   "breezyhr": 4,
+   "lever": 96,
+   "smartrecruiters": 248,
+   "recruitee": 39,
+   "oracle": 75
+  },
+  "level:greenhouse": {
+   "unclear": 327,
+   "mid": 119,
+   "senior": 1165,
+   "junior": 194,
+   "fresher": 66,
+   "internship": 12
+  },
+  "evidence:greenhouse": {
+   "India named in primary location": 1261,
+   "India in a secondary location": 24,
+   "remote, no India named": 588,
+   "India named in title": 10
+  },
+  "level:lever": {
+   "junior": 195,
+   "senior": 969,
+   "internship": 35,
+   "mid": 128,
+   "unclear": 130,
+   "fresher": 80
+  },
+  "evidence:lever": {
+   "India named in primary location": 1401,
+   "India in a secondary location": 30,
+   "India named in title": 2,
+   "remote, no India named": 104
+  },
+  "country:lever": {
+   "India / eligible": 1411,
+   "India / not eligible": 17,
+   "other / not eligible": 2519,
+   "other / eligible": 123,
+   "eligible only via secondary location": 27
+  },
+  "greenhouseMetadata": {
+   "Departments": 31,
+   "Other Employment Types": 2,
+   "Company Assignment": 743,
+   "Career Page Posting Category": 744,
+   "Location Type": 666,
+   "Job Family Group": 486,
+   "Employment Type": 2210,
+   "Job Title": 346,
+   "Time Type": 1020,
+   "Group": 260,
+   "TA Routing": 260,
+   "Shift Type": 10,
+   "Is this hire for leave coverage?": 1,
+   "Cost Center": 1631,
+   "ELT+1": 65,
+   "HM+1": 74,
+   "Business Unit": 268,
+   "Category": 65,
+   "Sales Region": 23,
+   "ELT": 6,
+   "Job Location": 104,
+   "Job Location ( Base Location )": 25,
+   "Country": 96,
+   "State / Provence": 49,
+   "Remote Position": 116,
+   "Job Profile": 54,
+   "Working Location": 2,
+   "Job Profile Code": 2,
+   "Anaplan ID": 37,
+   "Cost Centre": 37,
+   "Job Site Team": 20,
+   "Department for Careers Page": 9,
+   "Budgeted Comp Split": 12,
+   "Office Requirement": 25,
+   "Post to career page?": 27,
+   "Job Type": 3231,
+   "Referral Bonus": 27,
+   "Location": 27,
+   "Application Close Date": 18,
+   "Team": 680,
+   "HM Employee ID (WD)": 220,
+   "Careersite Department (for job postings)": 220,
+   "mule_sourcers_counter_custom": 131,
+   "mule_recruiters_counter_custom": 131,
+   "Requisition open date": 294,
+   "Seniority": 292,
+   "Target Remote Countries / States Locations [For Job Wrapping]": 51,
+   "FADV_Account": 18,
+   "FADV_Package": 18,
+   "Career Site Categories": 83,
+   "Workplace Type": 197,
+   "Is this job part of ACC?": 188,
+   "Job Posting Location": 560,
+   "Career Site Department": 560,
+   "Geo": 238,
+   "Projected Offer Accept Date (for FP&A)": 238,
+   "Career Site Department Filter": 5,
+   "Workday Cost Center": 222,
+   "Position Reason (Workday)": 216,
+   "Position ID": 455,
+   "Department ID": 455,
+   "Region": 505,
+   "Working Model Eligibility": 455,
+   "Job Level": 791,
+   "JD Link": 391,
+   "Baseline Budgeted Salary": 69,
+   "Job Post Range (United States)": 449,
+   "Job Post Range (Canada)": 449,
+   "Other Large Market Budgeted Salary": 31,
+   "Job Post Range (Italy)": 2,
+   "Job Post Range (Poland)": 4,
+   "How many direct reports under this role?": 25,
+   "Employee Type": 327,
+   "Priority Status": 9,
+   "Work Arrangement": 41,
+   "Area of interest": 39,
+   "State": 12,
+   "Area - Engineering": 76,
+   "Geography": 392,
+   "IC or MG": 392,
+   "Pay Transparency Range": 207,
+   "Does this role require access to ITAR-controlled data?": 49,
+   "Early Career Time Type": 10,
+   "Quota Coverage Type": 227,
+   "Division": 406,
+   "Geo/Region": 345,
+   "Additional Job Post Location": 1,
+   "Team Name": 13,
+   "Designation": 10,
+   "Sub Department": 356,
+   "Experience Range": 33,
+   "City": 1,
+   "Minimum Salary": 5,
+   "Maximum Salary": 5,
+   "Minimum Work Experience": 5,
+   "Maximum Work Experience": 5,
+   "Compensation Band": 51,
+   "Headcount Type": 49,
+   "Compensation": 32,
+   "Interview slot confirmation stages": 2,
+   "External Posting Category": 272,
+   "Job Level (All Offices)": 591,
+   "Job Priority": 167,
+   "External Department": 447,
+   "Business Case": 89,
+   "Entity (For Workday)": 87,
+   "Careers Site Department": 3,
+   "Job Code": 103,
+   "Base Country": 81,
+   "Backfill ID": 81,
+   "Department Name (Career Site)": 81,
+   "Hiring Manager": 21,
+   "Short job board description": 38,
+   "About the role": 1,
+   "Career Site Main Categories": 24,
+   "Employee Class": 28,
+   "Sourcing System": 27,
+   "Job Group": 307,
+   "WWH Req Intake Form": 307,
+   "Visa sponsored": 301,
+   "Careers Site Category": 152,
+   "Job Description": 9,
+   "Priority": 817,
+   "Language Proficiency": 386,
+   "Marketplace Website - Job Cards": 12,
+   "Unique Role Location": 2,
+   "Start of Entry": 66,
+   "Midpoint": 66,
+   "Max of Mature": 66,
+   "Variable Pay Target": 66,
+   "% Travel": 10,
+   "Salary Range": 10,
+   "Private/NHS": 2486,
+   "Sector": 2749,
+   "MAX AHP Sub Sector": 1065,
+   "MAX AHP Profession": 1065,
+   "County": 2681,
+   "Salary Type": 2054,
+   "Salary Band": 2749,
+   "Contact Telephone Number": 2749,
+   "Postcode": 2074,
+   "Bullhorn Reference": 1663,
+   "HSS Sub Sector": 597,
+   "HSS Profession": 597,
+   "Town/City": 2022,
+   "Nursing Sub Sector": 336,
+   "Nursing Professions": 336,
+   "Work pattern": 1936,
+   "Band": 390,
+   "Doctors Sub Sector": 622,
+   "Doctors Professions": 254,
+   "Pulse Contact": 747,
+   "Grade": 604,
+   "Reference": 322,
+   "AHP Sub Sector": 128,
+   "AHP Professions": 55,
+   "AHP Specialism": 53,
+   "Psychological Therapies Professions": 73,
+   "Psychological Therapies Specialism": 68,
+   "MAX AHP Contact": 937,
+   "Psychiatry Professions": 368,
+   "MAX AHP Specialism": 280,
+   "HSS Contact": 543,
+   "HSS Specialism": 237,
+   "Ireland Location": 68,
+   "PERM Job?": 219,
+   "Exemption Status": 82,
+   "Location Cost Tier": 78,
+   "Skillset": 80,
+   "Dropboxer Level": 80,
+   "Career Page Allocation": 79,
+   "Recruiting Team Responsible": 71,
+   "Parent Job ID": 2,
+   "Weighted Value": 1,
+   "Career Track": 103,
+   "Careers Page Department": 128,
+   "External-Facing Department": 35,
+   "External-Facing Sub-Department": 35,
+   "Remote?": 35,
+   "Featured Job Post": 2,
+   "Career Site Function": 176,
+   "Brands": 176,
+   "Position open to remote": 176,
+   "Zone A Salary Range": 176,
+   "Zone B Salary Range": 176,
+   "Zone C Salary Range": 176,
+   "Zone D Salary Range": 176,
+   "Canada Zone A Pay Range": 176,
+   "Canada Zone B Pay Range": 176,
+   "EU Min to Max": 56,
+   "Careers Page - Team": 79,
+   "Careers Page - Open to Remote": 75,
+   "WD - Pay Rate Type": 79,
+   "Sales Team": 6,
+   "Careers Page: Heading": 116,
+   "Careers Page: Team": 116,
+   "Careers Page: Location": 16,
+   "Careers Page Category": 1,
+   "Req Type": 61,
+   "Featured Job (Yes/No)": 5,
+   "Featured Title": 5,
+   "Featured City Name": 5,
+   "Work Location Type": 46,
+   "Workday Department Leader": 50,
+   "Workday Department": 50,
+   "Variable Comp Amt": 12,
+   "Level": 20,
+   "Published Pay Range": 246,
+   "Work Arrangement (internal)": 4,
+   "Salary Range (internal facing)": 4
+  },
+  "level:smartrecruiters": {
+   "senior": 2552,
+   "junior": 1351,
+   "fresher": 428,
+   "unclear": 202,
+   "mid": 204,
+   "internship": 60
+  },
+  "evidence:smartrecruiters": {
+   "India named in primary location": 4542,
+   "India named in title": 7,
+   "remote, no India named": 248
+  },
+  "country:smartrecruiters": {
+   "India / eligible": 4541,
+   "other / eligible": 256
+  },
+  "salaryPeriod:lever": {
+   "per-month-salary": 283,
+   "per-year-salary": 653,
+   "per-hour-wage": 187,
+   "bi-month-salary": 8,
+   "bi-week-salary": 4
+  },
+  "country:teamtailor": {
+   "other / not eligible": 6,
+   "India / eligible": 23
+  },
+  "salaryPeriod:personio": {
+   "yearly": 6,
+   "hourly": 1,
+   "monthly": 5
+  },
+  "level:personio": {
+   "junior": 15,
+   "mid": 6,
+   "senior": 9,
+   "internship": 2,
+   "fresher": 1,
+   "unclear": 2
+  },
+  "evidence:personio": {
+   "remote, no India named": 17,
+   "India in a secondary location": 1,
+   "India named in primary location": 17
+  },
+  "level:teamtailor": {
+   "junior": 2,
+   "senior": 17,
+   "mid": 4
+  },
+  "evidence:teamtailor": {
+   "India named in primary location": 23
+  },
+  "level:breezyhr": {
+   "unclear": 5
+  },
+  "evidence:breezyhr": {
+   "India named in primary location": 1,
+   "remote, no India named": 4
+  },
+  "country:breezyhr": {
+   "India / eligible": 1,
+   "other / not eligible": 8,
+   "other / eligible": 4
+  },
+  "level:recruitee": {
+   "senior": 160,
+   "mid": 33,
+   "internship": 7,
+   "junior": 74,
+   "fresher": 29,
+   "unclear": 78
+  },
+  "evidence:recruitee": {
+   "India named in primary location": 312,
+   "India in a secondary location": 29,
+   "remote, no India named": 40
+  },
+  "country:recruitee": {
+   "India / eligible": 315,
+   "other / not eligible": 1282,
+   "other / eligible": 66,
+   "eligible only via secondary location": 27
+  },
+  "salaryPeriod:recruitee": {
+   "year": 121,
+   "month": 92,
+   "null": 17,
+   "hour": 20
+  },
+  "level:manatal": {
+   "senior": 15,
+   "junior": 7,
+   "internship": 5,
+   "mid": 1,
+   "fresher": 3
+  },
+  "evidence:manatal": {
+   "India named in title": 4,
+   "India named in primary location": 27
+  },
+  "salaryPeriod:manatal": {
+   "month": 2,
+   "year": 1
+  },
+  "country:manatal": {
+   "India / eligible": 27
+  },
+  "salaryPeriod:smartrecruiters": {
+   "YEARLY": 56,
+   "MONTHLY": 24,
+   "DAILY": 1
+  },
+  "level:oracle": {
+   "junior": 656,
+   "senior": 4511,
+   "mid": 337,
+   "unclear": 2054,
+   "fresher": 311,
+   "internship": 99
+  },
+  "evidence:oracle": {
+   "India named in primary location": 7893,
+   "remote, no India named": 75
+  },
+  "country:oracle": {
+   "India / eligible": 7883,
+   "other / eligible": 85
+  },
+  "level:rippling": {
+   "junior": 10,
+   "senior": 67,
+   "fresher": 6,
+   "mid": 3,
+   "unclear": 2
+  },
+  "evidence:rippling": {
+   "India named in primary location": 88
+  },
+  "level:keka": {
+   "junior": 1071,
+   "senior": 644,
+   "fresher": 745,
+   "mid": 568,
+   "internship": 155,
+   "unclear": 30
+  },
+  "evidence:keka": {
+   "India named in primary location": 3191,
+   "remote, no India named": 4,
+   "India named in title": 18
+  },
+  "country:keka": {
+   "India / eligible": 3024,
+   "other / not eligible": 43,
+   "other / eligible": 1
+  },
+  "salaryPeriod:keka": {
+   "null": 1485
+  }
+ },
+ "idStability": {
+  "ashby": {
+   "earlierJobs": 5366,
+   "stillPresent": 5350
+  },
+  "greenhouse": {
+   "earlierJobs": 18288,
+   "stillPresent": 18231
+  },
+  "lever": {
+   "earlierJobs": 4146,
+   "stillPresent": 4142
+  },
+  "smartrecruiters": {
+   "earlierJobs": 1260,
+   "stillPresent": 1260
+  },
+  "personio": {
+   "earlierJobs": 156,
+   "stillPresent": 156
+  },
+  "teamtailor": {
+   "earlierJobs": 29,
+   "stillPresent": 29
+  },
+  "breezyhr": {
+   "earlierJobs": 13,
+   "stillPresent": 13
+  },
+  "manatal": {
+   "earlierJobs": 32,
+   "stillPresent": 32
+  },
+  "recruitee": {
+   "earlierJobs": 1663,
+   "stillPresent": 1662
+  },
+  "oracle": {
+   "earlierJobs": 3589,
+   "stillPresent": 3589
+  },
+  "rippling": {
+   "earlierJobs": 91,
+   "stillPresent": 88
+  },
+  "keka": {
+   "earlierJobs": 3555,
+   "stillPresent": 3555
+  }
+ },
+ "totals": {
+  "provider|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "sourceJobId|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 46128,
+   "lost": 0,
+   "mention": 0
+  },
+  "company|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 24885,
+   "lost": 0,
+   "mention": 0
+  },
+  "title|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 46128,
+   "lost": 0,
+   "mention": 0
+  },
+  "applyUrl|ALL|all": {
+   "n": 46128,
+   "valid": 46095,
+   "raw": 34572,
+   "lost": 0,
+   "mention": 0
+  },
+  "description|ALL|all": {
+   "n": 46128,
+   "valid": 43140,
+   "raw": 43279,
+   "lost": 278,
+   "mention": 0
+  },
+  "location|ALL|all": {
+   "n": 46128,
+   "valid": 45850,
+   "raw": 45850,
+   "lost": 0,
+   "mention": 0
+  },
+  "indiaDecision|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "firstSeen|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "lastSeen|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "status|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 6491,
+   "lost": 6491,
+   "mention": 0
+  },
+  "allLocations|ALL|all": {
+   "n": 46128,
+   "valid": 45850,
+   "raw": 45750,
+   "lost": 0,
+   "mention": 0
+  },
+  "workMode|ALL|all": {
+   "n": 46128,
+   "valid": 14236,
+   "raw": 15406,
+   "lost": 1170,
+   "mention": 11766
+  },
+  "employmentType|ALL|all": {
+   "n": 46128,
+   "valid": 19988,
+   "raw": 30483,
+   "lost": 10495,
+   "mention": 0
+  },
+  "minExp|ALL|all": {
+   "n": 46128,
+   "valid": 3205,
+   "raw": 3205,
+   "lost": 0,
+   "mention": 23365
+  },
+  "maxExp|ALL|all": {
+   "n": 46128,
+   "valid": 2414,
+   "raw": 2406,
+   "lost": 3,
+   "mention": 0
+  },
+  "experienceLevel|ALL|all": {
+   "n": 46128,
+   "valid": 37298,
+   "raw": 6616,
+   "lost": 689,
+   "mention": 0
+  },
+  "requiredSkills|ALL|all": {
+   "n": 46128,
+   "valid": 38129,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "preferredSkills|ALL|all": {
+   "n": 46128,
+   "valid": 9780,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "salaryMin|ALL|all": {
+   "n": 46128,
+   "valid": 5775,
+   "raw": 5866,
+   "lost": 91,
+   "mention": 12517
+  },
+  "salaryMax|ALL|all": {
+   "n": 46128,
+   "valid": 5820,
+   "raw": 5909,
+   "lost": 89,
+   "mention": 0
+  },
+  "salaryCurrency|ALL|all": {
+   "n": 46128,
+   "valid": 5829,
+   "raw": 4829,
+   "lost": 135,
+   "mention": 0
+  },
+  "payPeriod|ALL|all": {
+   "n": 46128,
+   "valid": 4327,
+   "raw": 5916,
+   "lost": 1589,
+   "mention": 0
+  },
+  "education|ALL|all": {
+   "n": 46128,
+   "valid": 2710,
+   "raw": 2710,
+   "lost": 0,
+   "mention": 14838
+  },
+  "department|ALL|all": {
+   "n": 46128,
+   "valid": 43669,
+   "raw": 44176,
+   "lost": 507,
+   "mention": 0
+  },
+  "postingDate|ALL|all": {
+   "n": 46128,
+   "valid": 46088,
+   "raw": 46094,
+   "lost": 6,
+   "mention": 0
+  },
+  "deadline|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 1436,
+   "lost": 1436,
+   "mention": 596
+  },
+  "requisitionId|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 31705,
+   "lost": 31705,
+   "mention": 0
+  },
+  "updatedDate|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 19958,
+   "lost": 19958,
+   "mention": 0
+  },
+  "countryStateCity|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 27102,
+   "lost": 27102,
+   "mention": 0
+  },
+  "visa|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 4019
+  },
+  "language|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 3665
+  },
+  "certifications|ALL|all": {
+   "n": 46128,
+   "valid": 2331,
+   "raw": 0,
+   "lost": 0,
+   "mention": 4380
+  },
+  "benefits|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 20181
+  },
+  "compensationDetail|ALL|all": {
+   "n": 46128,
+   "valid": 0,
+   "raw": 2491,
+   "lost": 2491,
+   "mention": 15440
+  },
+  "seniority|ALL|all": {
+   "n": 46128,
+   "valid": 6616,
+   "raw": 8160,
+   "lost": 2378,
+   "mention": 0
+  },
+  "sourceSkills|ALL|all": {
+   "n": 46128,
+   "valid": 822,
+   "raw": 1490,
+   "lost": 668,
+   "mention": 0
+  },
+  "rawPayload|ALL|all": {
+   "n": 46128,
+   "valid": 46128,
+   "raw": 46128,
+   "lost": 0,
+   "mention": 0
+  },
+  "provider|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "sourceJobId|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 20612,
+   "lost": 0,
+   "mention": 0
+  },
+  "company|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 7177,
+   "lost": 0,
+   "mention": 0
+  },
+  "title|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 20612,
+   "lost": 0,
+   "mention": 0
+  },
+  "applyUrl|ALL|eligible": {
+   "n": 20612,
+   "valid": 20580,
+   "raw": 9399,
+   "lost": 0,
+   "mention": 0
+  },
+  "description|ALL|eligible": {
+   "n": 20612,
+   "valid": 17712,
+   "raw": 17852,
+   "lost": 255,
+   "mention": 0
+  },
+  "location|ALL|eligible": {
+   "n": 20612,
+   "valid": 20586,
+   "raw": 20586,
+   "lost": 0,
+   "mention": 0
+  },
+  "indiaDecision|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "firstSeen|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "lastSeen|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "status|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 5208,
+   "lost": 5208,
+   "mention": 0
+  },
+  "allLocations|ALL|eligible": {
+   "n": 20612,
+   "valid": 20586,
+   "raw": 20560,
+   "lost": 0,
+   "mention": 0
+  },
+  "workMode|ALL|eligible": {
+   "n": 20612,
+   "valid": 6432,
+   "raw": 6967,
+   "lost": 535,
+   "mention": 2640
+  },
+  "employmentType|ALL|eligible": {
+   "n": 20612,
+   "valid": 11894,
+   "raw": 16077,
+   "lost": 4183,
+   "mention": 0
+  },
+  "minExp|ALL|eligible": {
+   "n": 20612,
+   "valid": 2828,
+   "raw": 2828,
+   "lost": 0,
+   "mention": 9609
+  },
+  "maxExp|ALL|eligible": {
+   "n": 20612,
+   "valid": 2110,
+   "raw": 2112,
+   "lost": 3,
+   "mention": 0
+  },
+  "experienceLevel|ALL|eligible": {
+   "n": 20612,
+   "valid": 17679,
+   "raw": 5213,
+   "lost": 282,
+   "mention": 0
+  },
+  "requiredSkills|ALL|eligible": {
+   "n": 20612,
+   "valid": 15411,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "preferredSkills|ALL|eligible": {
+   "n": 20612,
+   "valid": 4522,
+   "raw": 0,
+   "lost": 0,
+   "mention": 0
+  },
+  "salaryMin|ALL|eligible": {
+   "n": 20612,
+   "valid": 1860,
+   "raw": 1911,
+   "lost": 51,
+   "mention": 1445
+  },
+  "salaryMax|ALL|eligible": {
+   "n": 20612,
+   "valid": 1892,
+   "raw": 1942,
+   "lost": 50,
+   "mention": 0
+  },
+  "salaryCurrency|ALL|eligible": {
+   "n": 20612,
+   "valid": 1895,
+   "raw": 1825,
+   "lost": 55,
+   "mention": 0
+  },
+  "payPeriod|ALL|eligible": {
+   "n": 20612,
+   "valid": 530,
+   "raw": 1925,
+   "lost": 1395,
+   "mention": 0
+  },
+  "education|ALL|eligible": {
+   "n": 20612,
+   "valid": 1428,
+   "raw": 1428,
+   "lost": 0,
+   "mention": 7600
+  },
+  "department|ALL|eligible": {
+   "n": 20612,
+   "valid": 18296,
+   "raw": 18803,
+   "lost": 507,
+   "mention": 0
+  },
+  "postingDate|ALL|eligible": {
+   "n": 20612,
+   "valid": 20576,
+   "raw": 20581,
+   "lost": 5,
+   "mention": 0
+  },
+  "deadline|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 1431,
+   "lost": 1431,
+   "mention": 118
+  },
+  "requisitionId|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 15809,
+   "lost": 15809,
+   "mention": 0
+  },
+  "updatedDate|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 2264,
+   "lost": 2264,
+   "mention": 0
+  },
+  "countryStateCity|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 18538,
+   "lost": 18538,
+   "mention": 0
+  },
+  "visa|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 506
+  },
+  "language|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 936
+  },
+  "certifications|ALL|eligible": {
+   "n": 20612,
+   "valid": 1188,
+   "raw": 0,
+   "lost": 0,
+   "mention": 2056
+  },
+  "benefits|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 0,
+   "lost": 0,
+   "mention": 4340
+  },
+  "compensationDetail|ALL|eligible": {
+   "n": 20612,
+   "valid": 0,
+   "raw": 164,
+   "lost": 164,
+   "mention": 2549
+  },
+  "seniority|ALL|eligible": {
+   "n": 20612,
+   "valid": 5213,
+   "raw": 4523,
+   "lost": 144,
+   "mention": 0
+  },
+  "sourceSkills|ALL|eligible": {
+   "n": 20612,
+   "valid": 701,
+   "raw": 860,
+   "lost": 159,
+   "mention": 0
+  },
+  "rawPayload|ALL|eligible": {
+   "n": 20612,
+   "valid": 20612,
+   "raw": 20612,
+   "lost": 0,
+   "mention": 0
+  }
+ }
+}

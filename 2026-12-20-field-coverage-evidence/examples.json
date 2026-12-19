@@ -1,0 +1,8521 @@
+{
+ "provider|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "ashby"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "ashby"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "1ad3f9b8-9d2b-46e[number]b3bb4b0e"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "b435e044-45ab-4395-a681-24131c63ca0e"
+   }
+  ],
+  "missing": []
+ },
+ "company|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Kong"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "Kong"
+   }
+  ],
+  "missing": []
+ },
+ "title|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Software Engineer 2, Managed Gateways"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "Strategic Account Director – PSU/Government"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e[number]b3bb4b0e/applic"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "https://jobs.ashbyhq.com/kong/b435e044-45ab-4395-a681-24131c63ca0e/app"
+   }
+  ],
+  "missing": []
+ },
+ "description|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Help the world move AI. At Kong, we're building the connectivity layer"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "Help the world move AI. At Kong, we're building the connectivity layer"
+   }
+  ],
+  "missing": []
+ },
+ "location|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Bangalore, India"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "New Delhi, India"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "eligible"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Bangalore, India"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "New Delhi, India"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "onsite"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "remote"
+   }
+  ],
+  "missing": [
+   {
+    "id": "e09bee20-1889-434e-8e62-92412994f591",
+    "company": "Zip",
+    "title": "Enterprise Account Executive",
+    "inRawPayload": false
+   },
+   {
+    "id": "191bba6f-c66d-4ac0-8ddd-300b272046e0",
+    "company": "ElevenLabs",
+    "title": "Legal Operations Lead",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "full_time"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "full_time"
+   }
+  ],
+  "missing": []
+ },
+ "minExp|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "junior"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "ef0a1e14-40ee-43d2-aab9-59fc9f6a4b8c",
+    "company": "ElevenLabs",
+    "title": "Transcription / Subtitling Specialist (Freelance)",
+    "inRawPayload": false
+   },
+   {
+    "id": "1713bfd7-a63b-4dd4-b6e7-b0b8b8560a4a",
+    "company": "ElevenLabs",
+    "title": "Dubbing Specialist (Freelance)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "AWS, Azure, GCP, Kubernetes, Networking, Communication, Collaboration"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "REST API, Leadership, Collaboration"
+   }
+  ],
+  "missing": [
+   {
+    "id": "a0ccec8b-c0da-4394-b29c-f4a98c4e514d",
+    "company": "Sarvam AI",
+    "title": "Technical Writer",
+    "inRawPayload": false
+   },
+   {
+    "id": "69cbffb0-2148-4096-aca4-6158821a71ad",
+    "company": "Sarvam AI",
+    "title": "Partnership Manager, Samvaad Self-Serve",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "Nginx"
+   },
+   {
+    "id": "7784ccd4-fe19-40bb-a781-d0226beb4b03",
+    "company": "Kong",
+    "value": "Networking, Communication, Collaboration"
+   }
+  ],
+  "missing": [
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   },
+   {
+    "id": "cdd9c02b-d594-40ad-944e-5f931e8c3148",
+    "company": "Kong",
+    "title": "Staff Solutions Engineer- Mumbai",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|ashby": {
+  "populated": [
+   {
+    "id": "ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+    "company": "Harvey",
+    "value": "120900"
+   },
+   {
+    "id": "09449e28-78b5-4d28-b38a-7ead854f7885",
+    "company": "Harvey",
+    "value": "164000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|ashby": {
+  "populated": [
+   {
+    "id": "ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+    "company": "Harvey",
+    "value": "181300"
+   },
+   {
+    "id": "09449e28-78b5-4d28-b38a-7ead854f7885",
+    "company": "Harvey",
+    "value": "225500"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|ashby": {
+  "populated": [
+   {
+    "id": "ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+    "company": "Harvey",
+    "value": "USD"
+   },
+   {
+    "id": "09449e28-78b5-4d28-b38a-7ead854f7885",
+    "company": "Harvey",
+    "value": "USD"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|ashby": {
+  "populated": [
+   {
+    "id": "ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+    "company": "Harvey",
+    "value": "1 YEAR"
+   },
+   {
+    "id": "09449e28-78b5-4d28-b38a-7ead854f7885",
+    "company": "Harvey",
+    "value": "1 YEAR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "All Cost Center"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "All Cost Center"
+   }
+  ],
+  "missing": []
+ },
+ "postingDate|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "[number]T07:05:17.125Z"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "[number]T12:42:26.739Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": true
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|ashby": {
+  "populated": [
+   {
+    "id": "18c59e96-348f-4dda-adfc-974416d624ca",
+    "company": "Kong",
+    "value": "Certified Kubernetes Administrator"
+   },
+   {
+    "id": "98f658df-36b4-4581-a757-1744605fe5ef",
+    "company": "Kong",
+    "value": "Certified Kubernetes Administrator"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|ashby": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "title": "Software Engineer 2, Managed Gateways",
+    "inRawPayload": false
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "title": "Strategic Account Director – PSU/Government",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|ashby": {
+  "populated": [
+   {
+    "id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+    "company": "Kong",
+    "value": "present"
+   },
+   {
+    "id": "b435e044-45ab-4395-a681-24131c63ca0e",
+    "company": "Kong",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "greenhouse"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "greenhouse"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "[number]"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "[number]"
+   }
+  ],
+  "missing": []
+ },
+ "company|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Vonage"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "LaunchDarkly"
+   }
+  ],
+  "missing": []
+ },
+ "title|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Identity & Numbering Operations"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "Financial Analyst – Revenue & Metrics (Ireland Based)"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "https://job-boards.greenhouse.io/vonage/jobs/[number]"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "https://job-boards.greenhouse.io/launchdarkly/jobs/[number]"
+   }
+  ],
+  "missing": []
+ },
+ "description|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Join Vonage and help us innovate cloud communications for businesses w"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "About the Job: LaunchDarkly is looking for a Data Analyst to join our "
+   }
+  ],
+  "missing": [
+   {
+    "id": "4261222007",
+    "company": "Swayable",
+    "title": "General Submissions, for any job not currently listed",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "location|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Bengaluru"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "Ireland"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "eligible"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Bengaluru | Bangalore, India (Hybrid)"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "Ireland | Hybrid - Bangalore"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "minExp|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|greenhouse": {
+  "populated": [
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "mid"
+   },
+   {
+    "id": "8037959003",
+    "company": "LaunchDarkly",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "8878948002",
+    "company": "Databricks",
+    "title": "AI Engineer, AI FDE",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Communication, Attention to Detail"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "SQL, Snowflake, Salesforce, DevOps, Communication, Collaboration, Atte"
+   }
+  ],
+  "missing": [
+   {
+    "id": "8288761",
+    "company": "Sumo Logic",
+    "title": "Senior Site Reliability Engineer - I",
+    "inRawPayload": false
+   },
+   {
+    "id": "7821378",
+    "company": "Elastic",
+    "title": "Enterprise Account Executive (BFSI)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "SQL, MySQL, Snowflake, Jira, Salesforce"
+   },
+   {
+    "id": "8037959003",
+    "company": "LaunchDarkly",
+    "value": "DevOps, Communication"
+   }
+  ],
+  "missing": [
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   },
+   {
+    "id": "6918763002",
+    "company": "Databricks",
+    "title": "Account Executive",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "Carrier Management"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "Finance"
+   }
+  ],
+  "missing": []
+ },
+ "postingDate|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "[number]T12:43:14.000Z"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "[number]T15:04:54.000Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": true
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "updatedDate|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": true
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "countryStateCity|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "visa|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|greenhouse": {
+  "populated": [
+   {
+    "id": "8004526003",
+    "company": "LaunchDarkly",
+    "value": "CPA"
+   },
+   {
+    "id": "8756138002",
+    "company": "Databricks",
+    "value": "CPA"
+   }
+  ],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|greenhouse": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "title": "Identity & Numbering Operations",
+    "inRawPayload": false
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "title": "Financial Analyst – Revenue & Metrics (Ireland Based)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|greenhouse": {
+  "populated": [
+   {
+    "id": "8939312002",
+    "company": "Vonage",
+    "value": "present"
+   },
+   {
+    "id": "7692792003",
+    "company": "LaunchDarkly",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "lever"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "lever"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "811d4537-ade2-43fa-83c5-e2d07839b402"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "751d9bef-0cc3-43b3-ae[number]ba53b"
+   }
+  ],
+  "missing": []
+ },
+ "company|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "FamPay"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "FamPay"
+   }
+  ],
+  "missing": []
+ },
+ "title|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "Data Analyst"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "People and Culture Manager"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "https://jobs.lever.co/fampay/811d4537-ade2-43fa-83c5-e2d07839b402/appl"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "https://jobs.lever.co/fampay/751d9bef-0cc3-43b3-ae[number]ba53b/apply"
+   }
+  ],
+  "missing": []
+ },
+ "description|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "About Fam (previously FamPay) Fam is India’s first payments app for ev"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "About Fam (previously FamPay) Fam is India’s first payments app for ev"
+   }
+  ],
+  "missing": [
+   {
+    "id": "dcc0e5d5-79c9-4021-84be-a435f54c71d3",
+    "company": "Paytm",
+    "title": "Product Management - Payment Product | Experience : 5-8 yrs",
+    "inRawPayload": false
+   },
+   {
+    "id": "196363a5-0284-45e5-8e02-b88df94936c1",
+    "company": "Weekday",
+    "title": "AI Creative Engineer",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "location|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "Bengaluru"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "Bengaluru"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "eligible"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "Bengaluru"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "Bengaluru"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "onsite"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "onsite"
+   }
+  ],
+  "missing": [
+   {
+    "id": "96caba28-98c4-497b-8e14-9efb2017cfe6",
+    "company": "Smartcuts",
+    "title": "Lead Designer",
+    "inRawPayload": false
+   },
+   {
+    "id": "972aa8d9-d2e9-4bdb-b410-6a15f460e9cf",
+    "company": "Smartcuts",
+    "title": "Software Engineer",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "full_time"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "full_time"
+   }
+  ],
+  "missing": [
+   {
+    "id": "a05d6a6e-6923-4fae-a1e0-ebe93fe4ec0a",
+    "company": "Paytm",
+    "title": "AM / DM | Non IT Purchase",
+    "inRawPayload": true
+   },
+   {
+    "id": "feb33510-9ea7-4b69-b69d-87a41f7c2c2c",
+    "company": "Paytm",
+    "title": "AM/Manager– Procurement (Admin, Real Estate & HR)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "minExp|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "junior"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "df935f72-9721-414e-9a3b-e20a679fef07",
+    "company": "Paytm",
+    "title": "Associate - User Growth (Field Marketing)",
+    "inRawPayload": false
+   },
+   {
+    "id": "772f3cdd-4343-4f8d-9140-b40f3b64449a",
+    "company": "Paytm",
+    "title": "Campaign Management- Traffic Management- Growth",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "Python, Go, SQL, BigQuery, Redshift, Excel, A/B Testing, Communication"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "Leadership, Problem Solving, Collaboration"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2252f8ff-16b1-426e-be9b-3cb8c395fb1c",
+    "company": "Paytm",
+    "title": "Assistant Manager-Sales Operations-Ads Sales",
+    "inRawPayload": false
+   },
+   {
+    "id": "8ea991c7-69ba-4e18-9d8f-10165b7586e6",
+    "company": "Paytm",
+    "title": "Business Manager - F&O - Paytm Money",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|lever": {
+  "populated": [
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "Go"
+   },
+   {
+    "id": "a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
+    "company": "FamPay",
+    "value": "Go"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "213870db-ddfd-4519-9a57-54691d89cca5",
+    "company": "FamPay",
+    "title": "People Operations Intern",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|lever": {
+  "populated": [
+   {
+    "id": "7da888f0-9a71-4941-a0c9-db906eb89447",
+    "company": "Paytm",
+    "value": "5000"
+   },
+   {
+    "id": "8b6f58b9-aff6-4117-af50-506677029cbf",
+    "company": "Weekday",
+    "value": "1800000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|lever": {
+  "populated": [
+   {
+    "id": "7da888f0-9a71-4941-a0c9-db906eb89447",
+    "company": "Paytm",
+    "value": "5000"
+   },
+   {
+    "id": "48096419-c244-4bf1-bb87-bc671685d02e",
+    "company": "Cyara",
+    "value": "30"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|lever": {
+  "populated": [
+   {
+    "id": "7da888f0-9a71-4941-a0c9-db906eb89447",
+    "company": "Paytm",
+    "value": "INR"
+   },
+   {
+    "id": "48096419-c244-4bf1-bb87-bc671685d02e",
+    "company": "Cyara",
+    "value": "INR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|lever": {
+  "populated": [
+   {
+    "id": "7da888f0-9a71-4941-a0c9-db906eb89447",
+    "company": "Paytm",
+    "value": "per-month-salary"
+   },
+   {
+    "id": "48096419-c244-4bf1-bb87-bc671685d02e",
+    "company": "Cyara",
+    "value": "per-year-salary"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "Product"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "People"
+   }
+  ],
+  "missing": [
+   {
+    "id": "c99cc4c5-5da0-4c9f-8754-e3b654d9834d",
+    "company": "Wing Assitant",
+    "title": "General Virtual Assistant - Bilingual: Cantonese-English (Re",
+    "inRawPayload": false
+   },
+   {
+    "id": "d76962fd-8c35-4170-94f1-7af2f28ad500",
+    "company": "Wing Assitant",
+    "title": "General Virtual Assistant - Bilingual: Cantonese-English (Re",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "[number]T11:34:31.006Z"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "[number]T11:04:36.288Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|lever": {
+  "populated": [
+   {
+    "id": "df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
+    "company": "FamPay",
+    "value": "CEH"
+   },
+   {
+    "id": "14994843-374e-4d23-83ef-109c2f52f532",
+    "company": "Paytm",
+    "value": "CPA"
+   }
+  ],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|lever": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "title": "Data Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "title": "People and Culture Manager",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|lever": {
+  "populated": [
+   {
+    "id": "811d4537-ade2-43fa-83c5-e2d07839b402",
+    "company": "FamPay",
+    "value": "present"
+   },
+   {
+    "id": "751d9bef-0cc3-43b3-ae59-7431010ba53b",
+    "company": "FamPay",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "smartrecruiters"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "smartrecruiters"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "[number]"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "[number]"
+   }
+  ],
+  "missing": []
+ },
+ "company|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Freshworks"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Freshworks"
+   }
+  ],
+  "missing": []
+ },
+ "title|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Lead - Business Analyst"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Manager - Inside Sales (North America)"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "https://jobs.smartrecruiters.com/Freshworks/[number]-lead-business-ana"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "https://jobs.smartrecruiters.com/Freshworks/[number]-manager-inside-sa"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000035527855",
+    "company": "WNS Global Services",
+    "title": "Lead Technical Consultant",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "description|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "This role focuses on driving Revenue and Customer Success Operations b"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "We are seeking an exceptionally strategic and results-driven Manager S"
+   }
+  ],
+  "missing": [
+   {
+    "id": "743999736664046",
+    "company": "Upstox",
+    "title": "demat account opening",
+    "inRawPayload": true
+   },
+   {
+    "id": "743999710953763",
+    "company": "Unacademy",
+    "title": "Test Jerin",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "location|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Chennai, in"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Bengaluru, in"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "eligible"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "allLocations|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Chennai, India"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Bengaluru, India"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000163610179",
+    "company": "Freshworks",
+    "value": "hybrid"
+   },
+   {
+    "id": "744000167600669",
+    "company": "Grab",
+    "value": "hybrid"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "full_time"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "full_time"
+   }
+  ],
+  "missing": [
+   {
+    "id": "82369729",
+    "company": "MindTickle",
+    "title": "Content Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "minExp|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "senior"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167089709",
+    "company": "Ubisoft",
+    "title": "Player Experience Interactions Specialist",
+    "inRawPayload": true
+   },
+   {
+    "id": "6000000001545330",
+    "company": "Swiggy",
+    "title": "HOD - FnB Content",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "requiredSkills|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Risk Management, Communication, Collaboration"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Leadership, Collaboration"
+   }
+  ],
+  "missing": [
+   {
+    "id": "6000000001662443",
+    "company": "Swiggy",
+    "title": "Partner Success Manager",
+    "inRawPayload": false
+   },
+   {
+    "id": "6000000001658477",
+    "company": "Swiggy",
+    "title": "Lead - Warehouse",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Project Management, Interpersonal Skills, Emotional Intelligence"
+   },
+   {
+    "id": "744000164864269",
+    "company": "Freshworks",
+    "value": "Communication"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167427269",
+    "company": "Freshworks",
+    "title": "Senior Manager - Advisory Account Management (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167600439",
+    "company": "Wise",
+    "value": "1750000"
+   },
+   {
+    "id": "744000167118999",
+    "company": "Wise",
+    "value": "2150000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "salaryMax|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167600439",
+    "company": "Wise",
+    "value": "2125000"
+   },
+   {
+    "id": "744000167118999",
+    "company": "Wise",
+    "value": "2950000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "salaryCurrency|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167600439",
+    "company": "Wise",
+    "value": "INR"
+   },
+   {
+    "id": "744000167118999",
+    "company": "Wise",
+    "value": "INR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "payPeriod|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167600439",
+    "company": "Wise",
+    "value": "YEARLY"
+   },
+   {
+    "id": "744000167118999",
+    "company": "Wise",
+    "value": "YEARLY"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "education|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000163994059",
+    "company": "Freshworks",
+    "value": "Information Technology"
+   },
+   {
+    "id": "744000167584599",
+    "company": "Ubisoft",
+    "value": "Ubisoft"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "postingDate|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "[number]T16:10:51.213Z"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "[number]T13:55:51.558Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "updatedDate|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": true
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Certified ScrumMaster"
+   },
+   {
+    "id": "744000167427269",
+    "company": "Freshworks",
+    "value": "Certified ScrumMaster"
+   }
+  ],
+  "missing": [
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000164960599",
+    "company": "Freshworks",
+    "title": "Lead - Business Systems Services",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "Mid-Senior Level"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "Mid-Senior Level"
+   }
+  ],
+  "missing": []
+ },
+ "sourceSkills|smartrecruiters": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "title": "Lead - Business Analyst",
+    "inRawPayload": false
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "title": "Manager - Inside Sales (North America)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|smartrecruiters": {
+  "populated": [
+   {
+    "id": "744000167468489",
+    "company": "Freshworks",
+    "value": "present"
+   },
+   {
+    "id": "744000167436040",
+    "company": "Freshworks",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "personio"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "personio"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "2940504"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "2848999"
+   }
+  ],
+  "missing": []
+ },
+ "company|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "Teamative"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "Teamative"
+   }
+  ],
+  "missing": []
+ },
+ "title|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "SAP CO Consultant (m/w/d)"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "SAP Consultant HCM with German"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "https://teamative.jobs.personio.de/job/2940504"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "https://teamative.jobs.personio.de/job/2848999"
+   }
+  ],
+  "missing": []
+ },
+ "description|personio": {
+  "populated": [
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "about teamative teamative provides consulting, development, and delive"
+   },
+   {
+    "id": "2871654",
+    "company": "Openprovider",
+    "value": "About the company Openprovider is an ICANN-accredited domain registrar"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "location|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "DE - remote"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "DE - remote"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "eligible"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "DE - remote"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "DE - remote | remote (EU)"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "part_time"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "contract"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2084650",
+    "company": "Evora IT Solutions",
+    "title": "Senior SAP CX Consultant* - Sales & Marketing Automation (B2",
+    "inRawPayload": true
+   },
+   {
+    "id": "656305",
+    "company": "financial.com",
+    "title": "Working Student (m/f/d) Corporate Development - remote",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "minExp|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "2"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "2"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2821527",
+    "company": "AstorMueller",
+    "title": "D2C Business Analyst (f/m/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2692118",
+    "company": "Evora IT Solutions",
+    "title": "(Senior) ServiceNow Technical Consultant*",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "5"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "5"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2821527",
+    "company": "AstorMueller",
+    "title": "D2C Business Analyst (f/m/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2685638",
+    "company": "Cuculus",
+    "title": "Sales Head – India (AMISP & Smart Metering Solutions) (m/f/d",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "junior"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "junior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2515618",
+    "company": "Evora IT Solutions",
+    "title": "SAP Berater* für Asset Management & Serviceprozesse",
+    "inRawPayload": true
+   },
+   {
+    "id": "2604798",
+    "company": "Evora IT Solutions",
+    "title": "SAP Berater* für SD mit Fokus auf Serviceprozesse und SAP CX",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "requiredSkills|personio": {
+  "populated": [
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "SAP, DevOps, Time Management"
+   },
+   {
+    "id": "2871654",
+    "company": "Openprovider",
+    "value": "Jira, Agile, Collaboration, Attention to Detail"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "1582291",
+    "company": "TradeTracker.com",
+    "title": "Sales Consultant",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|personio": {
+  "populated": [
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "Communication, Collaboration"
+   },
+   {
+    "id": "2871654",
+    "company": "Openprovider",
+    "value": "Communication, Stakeholder Management"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2805110",
+    "company": "AstorMueller",
+    "title": "Meta Ads Specialist (f/m/d)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|personio": {
+  "populated": [
+   {
+    "id": "1794477",
+    "company": "TradeTracker.com",
+    "value": "30000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|personio": {
+  "populated": [
+   {
+    "id": "1794477",
+    "company": "TradeTracker.com",
+    "value": "50000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|personio": {
+  "populated": [
+   {
+    "id": "1794477",
+    "company": "TradeTracker.com",
+    "value": "USD"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|personio": {
+  "populated": [
+   {
+    "id": "1794477",
+    "company": "TradeTracker.com",
+    "value": "yearly"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "Business Development"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "SAP"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1287698",
+    "company": "TradeTracker.com",
+    "title": "Senior PHP Software Engineer - Laravel Specialist",
+    "inRawPayload": false
+   },
+   {
+    "id": "2692118",
+    "company": "Evora IT Solutions",
+    "title": "(Senior) ServiceNow Technical Consultant*",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "[number]T10:16:58.000Z"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "[number]T13:31:20.000Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "visa|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|personio": {
+  "populated": [
+   {
+    "id": "2805110",
+    "company": "AstorMueller",
+    "value": "CPA"
+   },
+   {
+    "id": "2692118",
+    "company": "Evora IT Solutions",
+    "value": "Certified ScrumMaster, ITIL"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|personio": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "title": "SAP CO Consultant (m/w/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "title": "SAP Consultant HCM with German",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "experienced"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "experienced"
+   }
+  ],
+  "missing": []
+ },
+ "sourceSkills|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "sap, sap-co, controlling, consulting, beratung"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "SAP HCM, S/4HANA"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2821527",
+    "company": "AstorMueller",
+    "title": "D2C Business Analyst (f/m/d)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2936066",
+    "company": "Cuculus",
+    "title": "Project Operations Lead (Energy & Utilities)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|personio": {
+  "populated": [
+   {
+    "id": "2940504",
+    "company": "Teamative",
+    "value": "present"
+   },
+   {
+    "id": "2848999",
+    "company": "Teamative",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "teamtailor"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "teamtailor"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "d9eacf2d-2cc8-43a8-8627-5bac83797690"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "05b77100-13b3-4c26-afc2-b337caf93086"
+   }
+  ],
+  "missing": []
+ },
+ "company|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "BearingPoint India"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "BearingPoint India"
+   }
+  ],
+  "missing": []
+ },
+ "title|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "SAP Transformation PMO Consultant"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "SAP Agile Delivery Lead / Scrum Master"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "https://bearingpointindia.teamtailor.com/jobs/8860115-sap-transformati"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "https://bearingpointindia.teamtailor.com/jobs/8860060-sap-agile-delive"
+   }
+  ],
+  "missing": []
+ },
+ "description|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "Our Consulting team at BearingPoint is dedicated to optimizing client "
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "Our Consulting team at BearingPoint is dedicated to optimizing client "
+   }
+  ],
+  "missing": []
+ },
+ "location|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "Bengaluru, IN"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "Bengaluru, IN"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "eligible"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "Bengaluru, Bengaluru, IN"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "Bengaluru, Bengaluru, IN"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "full_time"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "full_time"
+   }
+  ],
+  "missing": []
+ },
+ "minExp|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "junior"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "senior"
+   }
+  ],
+  "missing": []
+ },
+ "requiredSkills|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "Azure, Excel, Salesforce, SAP, Project Management, Leadership, Attenti"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "Azure, Excel, Jira, Salesforce, SAP, DevOps, Agile, Scrum, Communicati"
+   }
+  ],
+  "missing": []
+ },
+ "preferredSkills|teamtailor": {
+  "populated": [
+   {
+    "id": "b373dd13-a468-4494-8133-95a18ee6bd60",
+    "company": "BearingPoint India",
+    "value": "Node.js"
+   },
+   {
+    "id": "bfe78d98-243d-4f5d-8ce1-14615b38a300",
+    "company": "BearingPoint India",
+    "value": "AWS, GCP, CI/CD"
+   }
+  ],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "[number]T10:06:55.000Z"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "[number]T09:59:27.000Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": true
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "updatedDate|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": true
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|teamtailor": {
+  "populated": [
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "Certified ScrumMaster"
+   },
+   {
+    "id": "bf5b22e6-9326-45fc-90ab-2d88a85c6b83",
+    "company": "BearingPoint India",
+    "value": "Certified Kubernetes Administrator"
+   }
+  ],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "239b3bf7-c2d3-48e4-ba80-aa11eadfb3c7",
+    "company": "BearingPoint India",
+    "title": "SAP S/4HANA Finance Consultant - FI Integration & Reconcilia",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|teamtailor": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "title": "SAP Transformation PMO Consultant",
+    "inRawPayload": false
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "title": "SAP Agile Delivery Lead / Scrum Master",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|teamtailor": {
+  "populated": [
+   {
+    "id": "d9eacf2d-2cc8-43a8-8627-5bac83797690",
+    "company": "BearingPoint India",
+    "value": "present"
+   },
+   {
+    "id": "05b77100-13b3-4c26-afc2-b337caf93086",
+    "company": "BearingPoint India",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "breezyhr"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "breezyhr"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "a9c64eb069e4"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "73fd578f506e"
+   }
+  ],
+  "missing": []
+ },
+ "company|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "Ruvixx"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "Ruvixx"
+   }
+  ],
+  "missing": []
+ },
+ "title|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "APAC - Engagement Specialist Serving India"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "BRA - Anti Piracy Engagement Specialist"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "https://ruvixx.breezy.hr/p/a9c64eb069e4-apac-engagement-specialist-ser"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "https://ruvixx.breezy.hr/p/73fd578f506e-bra-anti-piracy-engagement-spe"
+   }
+  ],
+  "missing": []
+ },
+ "description|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "location|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "Delhi, IN, Remote"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "Sao Paulo, BR, Remote"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "eligible"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "Delhi, IN"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "Sao Paulo, BR"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "remote"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "remote"
+   }
+  ],
+  "missing": []
+ },
+ "employmentType|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "contract"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "contract"
+   }
+  ],
+  "missing": []
+ },
+ "minExp|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "Anti Piracy"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "Anti Piracy"
+   }
+  ],
+  "missing": []
+ },
+ "postingDate|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "[number]T17:23:57.344Z"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "[number]T19:47:02.413Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": true
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|breezyhr": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "title": "APAC - Engagement Specialist Serving India",
+    "inRawPayload": false
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "title": "BRA - Anti Piracy Engagement Specialist",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|breezyhr": {
+  "populated": [
+   {
+    "id": "a9c64eb069e4",
+    "company": "Ruvixx",
+    "value": "present"
+   },
+   {
+    "id": "73fd578f506e",
+    "company": "Ruvixx",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "recruitee"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "recruitee"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "2872652"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "2871685"
+   }
+  ],
+  "missing": []
+ },
+ "company|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "CLANX"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "CLANX"
+   }
+  ],
+  "missing": []
+ },
+ "title|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Senior AI Engineer (LLM Inference & Fine-Tuning)"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Senior Data Scientist (Voice) - Gurugram"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "https://jobs.clanx.ai/o/senior-ai-engineer-llm-inference-fine-tuning/c"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "https://jobs.clanx.ai/o/senior-data-scientist-voice-ggn/c/new"
+   }
+  ],
+  "missing": []
+ },
+ "description|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Applied AI Engineer with 3+ years of experience in core machine learni"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Build and train India's next-generation speech models. Own speech data"
+   }
+  ],
+  "missing": []
+ },
+ "location|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "., India"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Gurgaon (Gurugram), India"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "eligible"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": true
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "allLocations|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Mahārāshtra, India"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Gurgaon (Gurugram), Haryāna, India"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "remote"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "onsite"
+   }
+  ],
+  "missing": []
+ },
+ "employmentType|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "full_time"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "full_time"
+   }
+  ],
+  "missing": []
+ },
+ "minExp|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "senior"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2566903",
+    "company": "Framestore",
+    "title": "Lighting Supervisor",
+    "inRawPayload": true
+   },
+   {
+    "id": "1100670",
+    "company": "Framestore",
+    "title": "Imaging Support Engineer",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "requiredSkills|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Python, PostgreSQL, AWS, Azure, GCP, Docker, Kubernetes, CI/CD, Machin"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Machine Learning, PyTorch"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2844706",
+    "company": "CLANX",
+    "title": "Technical Recruiter Intern - Remote",
+    "inRawPayload": false
+   },
+   {
+    "id": "2844704",
+    "company": "CLANX",
+    "title": "Social Media Intern (Instagram) - Remote",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Communication"
+   },
+   {
+    "id": "2859703",
+    "company": "CLANX",
+    "value": "Leadership"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871681",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|recruitee": {
+  "populated": [
+   {
+    "id": "2748825",
+    "company": "CLANX",
+    "value": "1500000"
+   },
+   {
+    "id": "2564637",
+    "company": "CLANX",
+    "value": "1600000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|recruitee": {
+  "populated": [
+   {
+    "id": "2748825",
+    "company": "CLANX",
+    "value": "2500000"
+   },
+   {
+    "id": "2564637",
+    "company": "CLANX",
+    "value": "3000000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|recruitee": {
+  "populated": [
+   {
+    "id": "2748825",
+    "company": "CLANX",
+    "value": "INR"
+   },
+   {
+    "id": "2564637",
+    "company": "CLANX",
+    "value": "INR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|recruitee": {
+  "populated": [
+   {
+    "id": "2748825",
+    "company": "CLANX",
+    "value": "year"
+   },
+   {
+    "id": "2564637",
+    "company": "CLANX",
+    "value": "year"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "bachelor_degree"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "bachelor_degree"
+   }
+  ],
+  "missing": []
+ },
+ "department|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "Engineering"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "Engineering"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2713250",
+    "company": "Deerns",
+    "title": "Lead Ventilation Systems Expert – Semiconductor Facilities D",
+    "inRawPayload": false
+   },
+   {
+    "id": "2704741",
+    "company": "Deerns",
+    "title": "Lead Water Systems Engineer – Semiconductor Facilities",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "[number]T12:17:10.000Z"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "[number]T07:22:47.000Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": true
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "countryStateCity|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": true
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|recruitee": {
+  "populated": [
+   {
+    "id": "2709960",
+    "company": "DeepHealth",
+    "value": "CFA"
+   },
+   {
+    "id": "2604958",
+    "company": "Deerns",
+    "value": "ITIL"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": false
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "mid_level"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "mid_level"
+   }
+  ],
+  "missing": []
+ },
+ "sourceSkills|recruitee": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+    "inRawPayload": true
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "title": "Senior Data Scientist (Voice) - Gurugram",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "rawPayload|recruitee": {
+  "populated": [
+   {
+    "id": "2872652",
+    "company": "CLANX",
+    "value": "present"
+   },
+   {
+    "id": "2871685",
+    "company": "CLANX",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "manatal"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "manatal"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "fd276935-99be-43cb-a368-e94651c37aa8"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "478b3670-22c3-48e2-9aac-67e3ee560c64"
+   }
+  ],
+  "missing": []
+ },
+ "company|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "AssetIntel"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "AssetIntel"
+   }
+  ],
+  "missing": []
+ },
+ "title|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "Senior React Native Engineer (Remote - India)"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "Senior Frontend Engineer (React) (Remote - India)"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "description|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "*** THIS JOB IS ONLY AVAILABLE TO INDIVIDUALS LIVING IN INDIA. NO RECR"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "*** THIS JOB IS ONLY AVAILABLE TO INDIVIDUALS LIVING IN INDIA . NO REC"
+   }
+  ],
+  "missing": []
+ },
+ "location|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "Bengaluru, India"
+   },
+   {
+    "id": "54652c39-4ee8-476d-b20b-f25d485d1586",
+    "company": "Cloud Counselage",
+    "value": "Mumbai, India"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "indiaDecision|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "eligible"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": true
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "allLocations|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "Bengaluru, Karnataka, India"
+   },
+   {
+    "id": "54652c39-4ee8-476d-b20b-f25d485d1586",
+    "company": "Cloud Counselage",
+    "value": "Mumbai, Maharashtra, India"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "workMode|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "minExp|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "senior"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "senior"
+   }
+  ],
+  "missing": []
+ },
+ "requiredSkills|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "JavaScript, TypeScript, React, REST API, React Native, Android, iOS, D"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "JavaScript, HTML, CSS, React, Data Structures and Algorithms, Agile, C"
+   }
+  ],
+  "missing": [
+   {
+    "id": "5208a647-01d9-424f-aff0-5fcf5869791a",
+    "company": "Cloud Counselage",
+    "title": "Technical Recruiter",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "Communication"
+   },
+   {
+    "id": "cbdbd018-e4fd-4a61-9c0b-65a69214d033",
+    "company": "AssetIntel",
+    "value": "Azure, Docker, CI/CD"
+   }
+  ],
+  "missing": [
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "215b1f7d-196d-48ab-a3d6-af7d144e0642",
+    "company": "AssetIntel",
+    "title": "Senior Backend Engineer (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "8000"
+   },
+   {
+    "id": "ba3282e7-0492-4c33-a7eb-f3223a7ce046",
+    "company": "Cloud Counselage",
+    "value": "2000000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "10000"
+   },
+   {
+    "id": "ba3282e7-0492-4c33-a7eb-f3223a7ce046",
+    "company": "Cloud Counselage",
+    "value": "2500000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "INR"
+   },
+   {
+    "id": "ba3282e7-0492-4c33-a7eb-f3223a7ce046",
+    "company": "Cloud Counselage",
+    "value": "INR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|manatal": {
+  "populated": [
+   {
+    "id": "7b13fbe2-f311-4c93-8c70-23e1c8d2f7e3",
+    "company": "Cloud Counselage",
+    "value": "month"
+   },
+   {
+    "id": "ba3282e7-0492-4c33-a7eb-f3223a7ce046",
+    "company": "Cloud Counselage",
+    "value": "year"
+   }
+  ],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "deadline|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "visa|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|manatal": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "title": "Senior React Native Engineer (Remote - India)",
+    "inRawPayload": false
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "title": "Senior Frontend Engineer (React) (Remote - India)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|manatal": {
+  "populated": [
+   {
+    "id": "fd276935-99be-43cb-a368-e94651c37aa8",
+    "company": "AssetIntel",
+    "value": "present"
+   },
+   {
+    "id": "478b3670-22c3-48e2-9aac-67e3ee560c64",
+    "company": "AssetIntel",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "oracle"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "oracle"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "4873"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "4402"
+   }
+  ],
+  "missing": []
+ },
+ "company|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Verisk"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Verisk"
+   }
+  ],
+  "missing": []
+ },
+ "title|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Cloud Data Engineer"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Sr Business Analyst - Life Insurance"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExpe"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExpe"
+   }
+  ],
+  "missing": []
+ },
+ "description|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "We are looking for a Cloud Data Engineer, who will be responsible for "
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "We are looking for a proactive and results-oriented Senior Business An"
+   }
+  ],
+  "missing": [
+   {
+    "id": "13617",
+    "company": "NMIMS",
+    "title": "Laboratory Assistant (Pharmacy)",
+    "inRawPayload": true
+   },
+   {
+    "id": "14397",
+    "company": "NMIMS",
+    "title": "Associate Student Counsel",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "location|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Gurugram, Haryana, India, Hybrid"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Hyderabad, Telangana, India, Hybrid"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "eligible"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Gurugram, Haryana, India"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Hyderabad, Telangana, India"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "hybrid"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "hybrid"
+   }
+  ],
+  "missing": [
+   {
+    "id": "2434139",
+    "company": "Cummins",
+    "title": "Electronic Systems Technical Specialist - Software",
+    "inRawPayload": true
+   },
+   {
+    "id": "2435186",
+    "company": "Cummins",
+    "title": "Production Associate - Level II",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "employmentType|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "full_time"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "full_time"
+   }
+  ],
+  "missing": [
+   {
+    "id": "15482",
+    "company": "NMIMS",
+    "title": "Social Media Manager",
+    "inRawPayload": true
+   },
+   {
+    "id": "15485",
+    "company": "NMIMS",
+    "title": "PR Executive",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "minExp|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "junior"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "5097",
+    "company": "Verisk",
+    "title": "Talent Sourcing & TA Operations Specialist (Contract 12 Mont",
+    "inRawPayload": false
+   },
+   {
+    "id": "2434139",
+    "company": "Cummins",
+    "title": "Electronic Systems Technical Specialist - Software",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Python, SQL, Snowflake, Redshift, AWS, CI/CD, GitHub, Pandas, Power BI"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "SQL, Power BI, Tableau, Excel, Jira, Data Analysis, Agile, Scrum, Comm"
+   }
+  ],
+  "missing": [
+   {
+    "id": "5097",
+    "company": "Verisk",
+    "title": "Talent Sourcing & TA Operations Specialist (Contract 12 Mont",
+    "inRawPayload": false
+   },
+   {
+    "id": "2437641",
+    "company": "Cummins",
+    "title": "Factory Medical officer",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|oracle": {
+  "populated": [
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Business Analysis"
+   },
+   {
+    "id": "4676",
+    "company": "Verisk",
+    "value": "Communication, Attention to Detail, Multitasking"
+   }
+  ],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4288",
+    "company": "Verisk",
+    "title": "Sr. Software Engineer",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|oracle": {
+  "populated": [
+   {
+    "id": "15499",
+    "company": "NMIMS",
+    "value": "Master's Degree"
+   },
+   {
+    "id": "15501",
+    "company": "NMIMS",
+    "value": "Master's Degree"
+   }
+  ],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "Data Science and Business Intelligence"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "Technical Product Development"
+   }
+  ],
+  "missing": [
+   {
+    "id": "4288",
+    "company": "Verisk",
+    "title": "Sr. Software Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "11309",
+    "company": "NMIMS",
+    "title": "Associate Student Counsel",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "[number]T10:53:58.000Z"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "[number]T10:26:56.000Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": true
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": true
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "updatedDate|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": true
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|oracle": {
+  "populated": [
+   {
+    "id": "2441666",
+    "company": "Cummins",
+    "value": "CISSP, CEH"
+   },
+   {
+    "id": "2443660",
+    "company": "Cummins",
+    "value": "Six Sigma"
+   }
+  ],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|oracle": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "title": "Cloud Data Engineer",
+    "inRawPayload": false
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "title": "Sr Business Analyst - Life Insurance",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|oracle": {
+  "populated": [
+   {
+    "id": "4873",
+    "company": "Verisk",
+    "value": "present"
+   },
+   {
+    "id": "4402",
+    "company": "Verisk",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "rippling"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "rippling"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "8701b2e3-947e-421c-b05a-f11215c662a9"
+   }
+  ],
+  "missing": []
+ },
+ "company|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Rippling"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Rippling"
+   }
+  ],
+  "missing": []
+ },
+ "title|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Account Executive - New Logo Sales, NAMER (ESB)"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Account Executive, NLS ESB, Global Products - NAMER"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "https://ats.rippling.com/rippling/jobs/a1d75550-0c0d-43dd-acd1-1358f2d"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "https://ats.rippling.com/rippling/jobs/8701b2e3-947e-421c-b05a-f11215c"
+   }
+  ],
+  "missing": []
+ },
+ "description|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "About the Company About Rippling Rippling gives businesses one place t"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "About the Company About Rippling Rippling gives businesses one place t"
+   }
+  ],
+  "missing": []
+ },
+ "location|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Bangalore, India"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Bangalore, India"
+   }
+  ],
+  "missing": []
+ },
+ "indiaDecision|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "eligible"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Bangalore, India"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Bangalore, India"
+   }
+  ],
+  "missing": []
+ },
+ "workMode|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "full_time"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "full_time"
+   }
+  ],
+  "missing": []
+ },
+ "minExp|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "junior"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "junior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "1f25da36-6d6b-4ef2-ba29-0af095481bda",
+    "company": "Rippling",
+    "title": "India Sales Leader - Global Payroll",
+    "inRawPayload": false
+   },
+   {
+    "id": "2e23c94e-7322-491f-b3d2-f720e3911a8d",
+    "company": "Rippling",
+    "title": "SMB Outbound SDR - Canada",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Salesforce, Communication"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Salesforce, Communication"
+   }
+  ],
+  "missing": []
+ },
+ "preferredSkills|rippling": {
+  "populated": [
+   {
+    "id": "961214b1-1249-46ea-9f91-2082c6459d7c",
+    "company": "Rippling",
+    "value": "REST API"
+   },
+   {
+    "id": "20c829d7-9a6d-46ef-8901-18bbd2974258",
+    "company": "Rippling",
+    "value": "Attention to Detail"
+   }
+  ],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "ESB - Sales"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Global Cloud - Sales - NLS"
+   }
+  ],
+  "missing": []
+ },
+ "postingDate|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "[number]T18:33:08.764Z"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "[number]T19:12:28.887Z"
+   }
+  ],
+  "missing": []
+ },
+ "deadline|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "visa|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "Certified ScrumMaster"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "Certified ScrumMaster"
+   }
+  ],
+  "missing": [
+   {
+    "id": "e759f0c1-7e02-48f9-af5a-8db79cd45636",
+    "company": "Rippling",
+    "title": "Account Manager",
+    "inRawPayload": false
+   },
+   {
+    "id": "4242dd62-acb8-4533-b4f5-e390079e6344",
+    "company": "Rippling",
+    "title": "Benefits Operations Associate",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|rippling": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "title": "Account Executive - New Logo Sales, NAMER (ESB)",
+    "inRawPayload": false
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "title": "Account Executive, NLS ESB, Global Products - NAMER",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|rippling": {
+  "populated": [
+   {
+    "id": "a1d75550-0c0d-43dd-acd1-1358f2d3b7b2",
+    "company": "Rippling",
+    "value": "present"
+   },
+   {
+    "id": "8701b2e3-947e-421c-b05a-f11215c662a9",
+    "company": "Rippling",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ },
+ "provider|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "keka"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "keka"
+   }
+  ],
+  "missing": []
+ },
+ "sourceJobId|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "100408"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "100388"
+   }
+  ],
+  "missing": []
+ },
+ "company|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "21K School"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "21K School"
+   }
+  ],
+  "missing": []
+ },
+ "title|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Home Room Facilitator - British Curriculum"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Vice President-Sales & Admissions"
+   }
+  ],
+  "missing": []
+ },
+ "applyUrl|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "https://21kschool.keka.com/careers/jobdetails/100408"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "https://21kschool.keka.com/careers/jobdetails/100388"
+   }
+  ],
+  "missing": []
+ },
+ "description|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Job Description & Person Specification Role: Home Room Facilitator - B"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Job Title: Vice President-Sales & Admissions Location : Onsite – Benga"
+   }
+  ],
+  "missing": [
+   {
+    "id": "105354",
+    "company": "AdSparkx Media",
+    "title": "Business Development",
+    "inRawPayload": true
+   },
+   {
+    "id": "129260",
+    "company": "Advait Energy Transitions",
+    "title": "Assistant Manager / Manager – Procurement (BESS)",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "location|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Bengaluru, KA, India"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Bengaluru, KA, India"
+   }
+  ],
+  "missing": [
+   {
+    "id": "143774",
+    "company": "Adit",
+    "title": "Finance Executive - Remote",
+    "inRawPayload": false
+   },
+   {
+    "id": "141311",
+    "company": "Adit",
+    "title": "AI Product Manager - Remote",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "indiaDecision|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "eligible"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "eligible"
+   }
+  ],
+  "missing": []
+ },
+ "firstSeen|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "lastSeen|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "status|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "allLocations|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Bengaluru, KA, India"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Bengaluru, KA, India"
+   }
+  ],
+  "missing": [
+   {
+    "id": "143774",
+    "company": "Adit",
+    "title": "Finance Executive - Remote",
+    "inRawPayload": false
+   },
+   {
+    "id": "141311",
+    "company": "Adit",
+    "title": "AI Product Manager - Remote",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "workMode|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "employmentType|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": true
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "minExp|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "2"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "8"
+   }
+  ],
+  "missing": [
+   {
+    "id": "99125",
+    "company": "21K School",
+    "title": "Revenue Operations Manager",
+    "inRawPayload": false
+   },
+   {
+    "id": "169462",
+    "company": "abCoffee",
+    "title": "Training Lead",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "maxExp|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "5"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "15"
+   }
+  ],
+  "missing": [
+   {
+    "id": "99125",
+    "company": "21K School",
+    "title": "Revenue Operations Manager",
+    "inRawPayload": false
+   },
+   {
+    "id": "98597",
+    "company": "21K School",
+    "title": "Lead-Branding & Communications",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "experienceLevel|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "junior"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "senior"
+   }
+  ],
+  "missing": [
+   {
+    "id": "14004",
+    "company": "CleanMax",
+    "title": "Bikaner Project",
+    "inRawPayload": false
+   },
+   {
+    "id": "148795",
+    "company": "CLIRNet",
+    "title": "Medical Writer",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requiredSkills|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Communication, Collaboration"
+   },
+   {
+    "id": "100179",
+    "company": "21K School",
+    "value": "Communication"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   },
+   {
+    "id": "98594",
+    "company": "21K School",
+    "title": "Business Head – Short-Duration Programs (Online and Offline)",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "preferredSkills|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Adaptability, Presentation Skills"
+   },
+   {
+    "id": "99125",
+    "company": "21K School",
+    "value": "SQL, Power BI, Tableau, Excel, Salesforce, Data Analysis, Attention to"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   },
+   {
+    "id": "100179",
+    "company": "21K School",
+    "title": "Sales Counsellors",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMin|keka": {
+  "populated": [
+   {
+    "id": "96474",
+    "company": "21K School",
+    "value": "900000"
+   },
+   {
+    "id": "93804",
+    "company": "21K School",
+    "value": "400000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryMax|keka": {
+  "populated": [
+   {
+    "id": "98525",
+    "company": "21K School",
+    "value": "1000000"
+   },
+   {
+    "id": "96474",
+    "company": "21K School",
+    "value": "1200000"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "salaryCurrency|keka": {
+  "populated": [
+   {
+    "id": "98525",
+    "company": "21K School",
+    "value": "INR"
+   },
+   {
+    "id": "96474",
+    "company": "21K School",
+    "value": "INR"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "payPeriod|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "education|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "department|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "Academic"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Sales and admission"
+   }
+  ],
+  "missing": [
+   {
+    "id": "91847",
+    "company": "Discover Dollar",
+    "title": "Analytics/AI Engineer Intern",
+    "inRawPayload": false
+   },
+   {
+    "id": "99414",
+    "company": "Lifesight",
+    "title": "Associate Director Modelling",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "postingDate|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "[number]T09:37:40.340Z"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "[number]T08:10:34.347Z"
+   }
+  ],
+  "missing": [
+   {
+    "id": "94770",
+    "company": "Kidzonia",
+    "title": "Teacher",
+    "inRawPayload": true
+   },
+   {
+    "id": "150328",
+    "company": "StayVista",
+    "title": "Executive - Facility Management Services",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "deadline|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "requisitionId|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "updatedDate|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "countryStateCity|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": true
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": true
+   }
+  ]
+ },
+ "visa|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "language|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "certifications|keka": {
+  "populated": [
+   {
+    "id": "167188",
+    "company": "8 Views",
+    "value": "CPA"
+   },
+   {
+    "id": "164422",
+    "company": "8 Views",
+    "value": "CPA"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "benefits|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "compensationDetail|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "seniority|keka": {
+  "populated": [],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "title": "Vice President-Sales & Admissions",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "sourceSkills|keka": {
+  "populated": [
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "Go-To-Market Strategy, Revenue Growth & Forecasting, sales & admission"
+   },
+   {
+    "id": "99125",
+    "company": "21K School",
+    "value": "CRM, CRM (LeadSquared, Salesforce, Zoho), HubSpot, Xlookup, Vlookup, M"
+   }
+  ],
+  "missing": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "title": "Home Room Facilitator - British Curriculum",
+    "inRawPayload": false
+   },
+   {
+    "id": "100179",
+    "company": "21K School",
+    "title": "Sales Counsellors",
+    "inRawPayload": false
+   }
+  ]
+ },
+ "rawPayload|keka": {
+  "populated": [
+   {
+    "id": "100408",
+    "company": "21K School",
+    "value": "present"
+   },
+   {
+    "id": "100388",
+    "company": "21K School",
+    "value": "present"
+   }
+  ],
+  "missing": []
+ }
+}
