@@ -2,13 +2,13 @@
 
 Date: 20 December 2026. Follows `2026-12-20-field-coverage-audit.md`.
 
-Code: branch `fix/india-filter`, commit `32d0570`, pushed to the code repository. **Not merged.**
+Code: branch `fix/india-filter`, commit `ffbdea1`, pushed to the code repository. **Not merged.**
 
 ## Summary
 
 * The filter now uses the country the job board states, not only the location text.
-* On the saved jobs, listed jobs went from **20,612 to 19,760**: 916 removed, 64 added.
-* **356 of the removed jobs need a human check** (see below).
+* On the saved jobs, listed jobs went from **20,612 to 19,764**: 912 removed, 64 added.
+* A narrow exception for postings that explicitly allow India or worldwide restores 4 jobs.
 * Database tests could not run, so this is not ready to merge.
 
 ## What changed
@@ -18,6 +18,7 @@ Code: branch `fix/india-filter`, commit `32d0570`, pushed to the code repository
 3. Remote locations naming "U.S.", a US state, or "West Coast" / "East Coast" are rejected.
 4. More Indian cities and states are recognised.
 5. SmartRecruiters and Oracle pass the country to the check that decides whether to fetch job details.
+6. Exception (added later the same day): a remote job filed under another country stays listed if a sentence about the role or its candidates names India or says worldwide. Any stated country, region or timezone limit wins. Limits in the location or title are never overridden.
 
 A title that names a foreign country still wins over "APAC". For example, "Compliance Officer, Japan" with location "APAC - Remote" stays removed.
 
@@ -27,7 +28,7 @@ Both runs use the same saved collection of 19 December (IST). No new requests we
 
 | Provider | Removed | Added |
 |---|---|---|
-| ashby | 404 | 0 |
+| ashby | 400 | 0 |
 | smartrecruiters | 248 | 0 |
 | greenhouse | 105 | 0 |
 | lever | 75 | 16 |
@@ -35,18 +36,38 @@ Both runs use the same saved collection of 19 December (IST). No new requests we
 | recruitee | 13 | 0 |
 | breezyhr | 1 | 0 |
 | keka | 0 | 48 |
-| **Total** | **916** | **64** |
+| **Total** | **912** | **64** |
 
 | | Jobs |
 |---|---|
 | Listed before | 20,612 |
-| Listed after | 19,760 |
+| Listed after | 19,764 |
 
 Of the Lever jobs that the source placed in India and that were rejected before, one is still rejected: a "Future Opportunities" posting, which is not a real job.
 
-## Needs a decision
+## Review of the removed "Remote" jobs
 
-356 removed jobs have the location "Remote" only, with a country other than India from the source. The new rule treats them as limited to that country. Some companies may only be naming their head office, so some of these may be open to people in India. No person has checked them. To review: in `changes.csv`, take rows marked "now removed" whose location is "Remote".
+356 removed jobs had the location "Remote" only, with a country other than India from the source. Their descriptions were sorted by keyword search and passages were spot-read; not every posting was read in full.
+
+| What the posting says | Jobs |
+|---|---|
+| Limited to a country | 170 |
+| US pay, 401k or US working hours, no stated limit | 105 |
+| Nothing either way | 53 |
+| Some wording suggesting it may be open | 28 |
+
+Most of the 28 rest on general wording, which does not count as permission. For example, ElevenLabs puts "We prioritize your talent, not your location" on postings that elsewhere limit the role to the US or Europe.
+
+## Restored jobs
+
+The exception restores exactly these 4 jobs and changes no other decision. Each was read for a conflicting limit.
+
+| Company | Job | What the posting says |
+|---|---|---|
+| ElevenLabs | Developer Experience Engineer | "This role is remote and can be executed globally." |
+| ElevenLabs | Full-Stack Engineer - Creative Agents | "This role is remote and can be executed globally." |
+| ElevenLabs | Full-Stack Engineer - Ads Engine | "...from anywhere between the US East Coast and India, with the ability to operate in European timezones required." |
+| ElevenLabs | Android Engineer - Creative App | "...from anywhere, with the ability to operate in GMT to GMT+4 timezones preferred." India is GMT+5:30, so this is a preference it does not meet. |
 
 ## Limitations
 
@@ -60,8 +81,8 @@ Of the Lever jobs that the source placed in India and that were rejected before,
 | Suite | Result |
 |---|---|
 | Type check | passed |
-| Filter, normalisation and connector tests | 125 of 125 passed |
-| All `ats` tests | 244 passed, 32 could not run |
+| Filter, normalisation and connector tests | 130 of 130 passed |
+| All `ats` tests | 249 passed, 32 could not run |
 | `api` | 2 passed, 17 failed: database unreachable |
 | `database` | 1 passed, 1 failed: database unreachable |
 
@@ -70,8 +91,10 @@ The tests that did not run need the development database. They include the compa
 ## Before merging
 
 1. Restore access to the development database and run the tests above.
-2. Check a sample of the 356 jobs.
+2. A person should check a sample of the removed jobs, especially the 105 judged on pay or hours and the 53 that say nothing.
 
 ## Evidence
 
-In `2026-12-20-india-filter-evidence/`: `changes.csv` (every added and removed job) and the two comparison scripts.
+In `2026-12-20-india-filter-evidence/`: `changes.csv` (changes before the exception), `restored.csv` (the 4 restored jobs) and the two comparison scripts.
+
+The exception reads the description, which SmartRecruiters and Oracle do not have when deciding whether to fetch a job. So it cannot restore their jobs.

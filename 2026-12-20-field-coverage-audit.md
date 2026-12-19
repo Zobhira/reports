@@ -164,6 +164,10 @@ No evidence is saved with the decision. Rebuilding it for eligible jobs:
 * **Likely wrongly rejected:** 18 jobs whose source country is India. 17 are Lever jobs (Paytm) in cities missing from our list, such as Patna, Guntur, Surat, Ludhiana, Vellore, Patiala and Sonipat. The 18th is a general "Open Application".
 * The source country is not proof either way. Every such case is listed in `eligibility-review.csv` for checking.
 
+### Update: fix built, not merged
+
+The findings above describe the released code. A fix is on branch `fix/india-filter` (commit `ffbdea1`). On the same saved jobs it takes listed jobs from 20,612 to 19,764 (912 removed, 64 added), including 4 restored by a narrow exception for postings that explicitly allow India or worldwide. 50 database tests have not run, and the removals have not been checked by a person. Details: `2026-12-20-india-filter-fix.md`.
+
 ## Parsing and normalisation problems
 
 | Problem | Jobs affected |
