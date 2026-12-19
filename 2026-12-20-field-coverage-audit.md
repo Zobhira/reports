@@ -166,7 +166,7 @@ No evidence is saved with the decision. Rebuilding it for eligible jobs:
 
 ### Update: fix built, not merged
 
-The findings above describe the released code. A fix is on branch `fix/india-filter` (commit `ffbdea1`). On the same saved jobs it takes listed jobs from 20,612 to 19,764 (912 removed, 64 added), including 4 restored by a narrow exception for postings that explicitly allow India or worldwide. 50 database tests have not run, and the removals have not been checked by a person. Details: `2026-12-20-india-filter-fix.md`.
+The findings above describe the released code. A fix is on branch `fix/india-filter` (commit `ffbdea1`). On the same saved jobs it takes listed jobs from 20,612 to 19,764 (912 removed, 64 added), including 4 restored by a narrow exception for postings that explicitly allow India or worldwide. All tests pass, but the removals have not been checked by a person. Details: `2026-12-20-india-filter-fix.md`.
 
 ## Parsing and normalisation problems
 

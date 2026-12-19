@@ -9,7 +9,7 @@ Code: branch `fix/india-filter`, commit `ffbdea1`, pushed to the code repository
 * The filter now uses the country the job board states, not only the location text.
 * On the saved jobs, listed jobs went from **20,612 to 19,764**: 912 removed, 64 added.
 * A narrow exception for postings that explicitly allow India or worldwide restores 4 jobs.
-* Database tests could not run, so this is not ready to merge.
+* All tests pass. The removed jobs have not been checked by a person, so it is not merged.
 
 ## What changed
 
@@ -78,20 +78,18 @@ The exception restores exactly these 4 jobs and changes no other decision. Each 
 
 ## Tests
 
+Run on commit `ffbdea1` once the development database was reachable again.
+
 | Suite | Result |
 |---|---|
 | Type check | passed |
-| Filter, normalisation and connector tests | 130 of 130 passed |
-| All `ats` tests | 249 passed, 32 could not run |
-| `api` | 2 passed, 17 failed: database unreachable |
-| `database` | 1 passed, 1 failed: database unreachable |
-
-The tests that did not run need the development database. They include the company discovery tests, which use this filter.
+| `ats` | 281 of 281 passed |
+| `api` | 19 of 19 passed |
+| `database` | 2 of 2 passed |
 
 ## Before merging
 
-1. Restore access to the development database and run the tests above.
-2. A person should check a sample of the removed jobs, especially the 105 judged on pay or hours and the 53 that say nothing.
+A person should check a sample of the removed jobs, especially the 105 judged on pay or hours and the 53 that say nothing about location.
 
 ## Evidence
 
