@@ -1,0 +1,8 @@
+{
+  "codeCommit": "b5a4019", "jobs": 19605,
+  "levels": { "senior": 9762, "junior": 3586, "unclear": 2795, "fresher": 1691, "mid": 1386, "internship": 385 },
+  "sourceMinYears": 2935, "sourceMaxYears": 2203, "textRequiredApprox": 10878, "minimumFromEither": 11850,
+  "seniorDespiteStating5OrLess": 2473, "fresherButRequiresOneYear": 770, "statedZeroMinimum": 530, "unclearWithShortDescription": 1522,
+  "sample": { "size": 120, "stated": 77, "matches": 43, "contradicts": 28, "sourceTextDisagree": 5, "missed": 1, "guessNoYears": 20, "correctlyUnclear": 23, "judgedBy": "AI, not human-verified" },
+  "minimumRuleOnSample": { "postings": 68, "largest": 65, "first": 63, "smallest": 56, "independentTest": false }
+}

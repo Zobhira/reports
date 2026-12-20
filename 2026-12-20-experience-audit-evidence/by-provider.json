@@ -1,0 +1,122 @@
+[
+ {
+  "provider": "oracle",
+  "jobs": 7982,
+  "sourceYears": 0,
+  "textRequired": 38.6,
+  "anyNumber": 38.6,
+  "unclear": 25.9,
+  "senior": 56,
+  "internFresher": 5
+ },
+ {
+  "provider": "smartrecruiters",
+  "jobs": 4552,
+  "sourceYears": 0,
+  "textRequired": 66.2,
+  "anyNumber": 66.2,
+  "unclear": 4,
+  "senior": 51.8,
+  "internFresher": 10.6
+ },
+ {
+  "provider": "keka",
+  "jobs": 3336,
+  "sourceYears": 87.1,
+  "textRequired": 66.5,
+  "anyNumber": 95.4,
+  "unclear": 1,
+  "senior": 19.9,
+  "internFresher": 28.7
+ },
+ {
+  "provider": "greenhouse",
+  "jobs": 1509,
+  "sourceYears": 0,
+  "textRequired": 65.9,
+  "anyNumber": 65.9,
+  "unclear": 19.2,
+  "senior": 63.3,
+  "internFresher": 4
+ },
+ {
+  "provider": "lever",
+  "jobs": 1480,
+  "sourceYears": 0,
+  "textRequired": 72.6,
+  "anyNumber": 72.6,
+  "unclear": 8.4,
+  "senior": 63.5,
+  "internFresher": 7.6
+ },
+ {
+  "provider": "recruitee",
+  "jobs": 345,
+  "sourceYears": 0,
+  "textRequired": 59.7,
+  "anyNumber": 59.7,
+  "unclear": 20.3,
+  "senior": 39.7,
+  "internFresher": 10.4
+ },
+ {
+  "provider": "ashby",
+  "jobs": 224,
+  "sourceYears": 0,
+  "textRequired": 67.4,
+  "anyNumber": 67.4,
+  "unclear": 9.8,
+  "senior": 57.6,
+  "internFresher": 4.9
+ },
+ {
+  "provider": "rippling",
+  "jobs": 88,
+  "sourceYears": 0,
+  "textRequired": 81.8,
+  "anyNumber": 81.8,
+  "unclear": 2.3,
+  "senior": 76.1,
+  "internFresher": 6.8
+ },
+ {
+  "provider": "personio",
+  "jobs": 31,
+  "sourceYears": 100,
+  "textRequired": 74.2,
+  "anyNumber": 100,
+  "unclear": 0,
+  "senior": 25.8,
+  "internFresher": 9.7
+ },
+ {
+  "provider": "manatal",
+  "jobs": 31,
+  "sourceYears": 0,
+  "textRequired": 64.5,
+  "anyNumber": 64.5,
+  "unclear": 0,
+  "senior": 48.4,
+  "internFresher": 25.8
+ },
+ {
+  "provider": "teamtailor",
+  "jobs": 23,
+  "sourceYears": 0,
+  "textRequired": 95.7,
+  "anyNumber": 95.7,
+  "unclear": 0,
+  "senior": 73.9,
+  "internFresher": 0
+ },
+ {
+  "provider": "breezyhr",
+  "jobs": 4,
+  "sourceYears": 0,
+  "textRequired": 0,
+  "anyNumber": 0,
+  "unclear": 100,
+  "senior": 0,
+  "internFresher": 0
+ }
+]

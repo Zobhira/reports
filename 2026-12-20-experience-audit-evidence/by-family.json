@@ -1,0 +1,172 @@
+[
+ {
+  "family": "Other or unclear",
+  "jobs": 4130,
+  "sourceYears": 11.3,
+  "textRequired": 48.6,
+  "anyNumber": 52.4,
+  "unclear": 16.1,
+  "senior": 53.4,
+  "internFresher": 9
+ },
+ {
+  "family": "Software and data",
+  "jobs": 3694,
+  "sourceYears": 11.8,
+  "textRequired": 71.3,
+  "anyNumber": 73.9,
+  "unclear": 11.1,
+  "senior": 55.4,
+  "internFresher": 4.7
+ },
+ {
+  "family": "Product, project and analysis",
+  "jobs": 1828,
+  "sourceYears": 12.6,
+  "textRequired": 60.2,
+  "anyNumber": 64.4,
+  "unclear": 12.5,
+  "senior": 52.5,
+  "internFresher": 7.6
+ },
+ {
+  "family": "Sales and business development",
+  "jobs": 1410,
+  "sourceYears": 29.1,
+  "textRequired": 60.6,
+  "anyNumber": 70.6,
+  "unclear": 6,
+  "senior": 51.9,
+  "internFresher": 16.7
+ },
+ {
+  "family": "Finance and accounting",
+  "jobs": 1400,
+  "sourceYears": 8.4,
+  "textRequired": 56.6,
+  "anyNumber": 58.8,
+  "unclear": 13.9,
+  "senior": 58.8,
+  "internFresher": 9.7
+ },
+ {
+  "family": "Core engineering and manufacturing",
+  "jobs": 1229,
+  "sourceYears": 14.2,
+  "textRequired": 56.6,
+  "anyNumber": 60.6,
+  "unclear": 18.7,
+  "senior": 32.7,
+  "internFresher": 9.5
+ },
+ {
+  "family": "Operations and supply chain",
+  "jobs": 1021,
+  "sourceYears": 23.2,
+  "textRequired": 51.6,
+  "anyNumber": 62.5,
+  "unclear": 14.2,
+  "senior": 38.1,
+  "internFresher": 19.6
+ },
+ {
+  "family": "Healthcare",
+  "jobs": 1019,
+  "sourceYears": 7.8,
+  "textRequired": 11.9,
+  "anyNumber": 13.8,
+  "unclear": 49.8,
+  "senior": 31.9,
+  "internFresher": 7.3
+ },
+ {
+  "family": "Administration",
+  "jobs": 954,
+  "sourceYears": 12.2,
+  "textRequired": 53.1,
+  "anyNumber": 56.5,
+  "unclear": 4.4,
+  "senior": 73.8,
+  "internFresher": 6.7
+ },
+ {
+  "family": "IT and security",
+  "jobs": 509,
+  "sourceYears": 12.6,
+  "textRequired": 69.4,
+  "anyNumber": 73.9,
+  "unclear": 8.8,
+  "senior": 49.5,
+  "internFresher": 9.4
+ },
+ {
+  "family": "Hospitality and retail",
+  "jobs": 489,
+  "sourceYears": 12.7,
+  "textRequired": 37.4,
+  "anyNumber": 43.4,
+  "unclear": 14.9,
+  "senior": 35.8,
+  "internFresher": 20.7
+ },
+ {
+  "family": "Marketing and content",
+  "jobs": 452,
+  "sourceYears": 44.5,
+  "textRequired": 61.7,
+  "anyNumber": 77.2,
+  "unclear": 3.3,
+  "senior": 40.5,
+  "internFresher": 25.4
+ },
+ {
+  "family": "HR and recruiting",
+  "jobs": 422,
+  "sourceYears": 19.2,
+  "textRequired": 56.2,
+  "anyNumber": 62.8,
+  "unclear": 9,
+  "senior": 46.4,
+  "internFresher": 17.3
+ },
+ {
+  "family": "Design and creative",
+  "jobs": 387,
+  "sourceYears": 25.3,
+  "textRequired": 66.7,
+  "anyNumber": 74.9,
+  "unclear": 4.4,
+  "senior": 43.9,
+  "internFresher": 15.5
+ },
+ {
+  "family": "Customer support and success",
+  "jobs": 330,
+  "sourceYears": 12.7,
+  "textRequired": 43.6,
+  "anyNumber": 50.9,
+  "unclear": 16.7,
+  "senior": 35.8,
+  "internFresher": 21.5
+ },
+ {
+  "family": "Education",
+  "jobs": 215,
+  "sourceYears": 47.4,
+  "textRequired": 51.2,
+  "anyNumber": 72.6,
+  "unclear": 19.1,
+  "senior": 6,
+  "internFresher": 39.5
+ },
+ {
+  "family": "Legal and compliance",
+  "jobs": 116,
+  "sourceYears": 15.5,
+  "textRequired": 68.1,
+  "anyNumber": 70.7,
+  "unclear": 6.9,
+  "senior": 57.8,
+  "internFresher": 8.6
+ }
+]
