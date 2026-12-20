@@ -1,0 +1,48 @@
+{
+ "codeCommit": "89b057f6880f3e17a11fdf70f87b9aa16c9808d3",
+ "baseline": "61671425fb481747ff7232f669da6671cfe2b096",
+ "jobs": 19605,
+ "matches": {
+  "before": 80555,
+  "after": 104724
+ },
+ "added": 24170,
+ "removed": 1,
+ "changedJobs": 10983,
+ "requirementChanges": {
+  "unspecified>preferred": 29,
+  "unspecified>required": 58,
+  "preferred>required": 15
+ },
+ "requirementOfAdded": {
+  "unspecified": 18392,
+  "preferred": 2217,
+  "required": 3561
+ },
+ "matchesByKindAfter": {
+  "soft": 33528,
+  "technical": 57260,
+  "certification": 1341,
+  "professional": 10665,
+  "language": 1930
+ },
+ "anySkillPct": {
+  "before": 76.1,
+  "after": 79
+ },
+ "nonSoftPct": {
+  "before": 56.2,
+  "after": 69,
+  "withoutEnglish": 67.2
+ },
+ "msPerJob": {
+  "before": 1,
+  "after": 1.27,
+  "note": "one machine, every 5th job"
+ },
+ "review": {
+  "sampled": 438,
+  "judgedWrong": 13,
+  "by": "AI, not human-verified"
+ }
+}

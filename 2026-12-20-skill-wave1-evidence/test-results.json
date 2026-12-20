@@ -1,0 +1,8 @@
+{
+ "commit": "89b057f6880f3e17a11fdf70f87b9aa16c9808d3",
+ "typecheck": "pass (admin, api, ats, database)",
+ "ats": "332/332",
+ "database": "2/2",
+ "api": "20/20",
+ "adminPageViewedInBrowser": false
+}
