@@ -59,6 +59,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 - Three Oracle boards (JPMorgan, Oracle, DTCC) stay **incomplete** by decision: Oracle counts 1–3 postings it never returns. Their jobs never close; do not change this without the owner's approval.
 - Manatal jobs have no apply link by decision: the provider exposes none; no HTML scraping, no guessed URLs (see `2026-12-21-apply-links.md`). Workable links are fixed and merged.
+- Data quality audit of the 843 stored jobs (read only; see `2026-12-21-data-quality-audit.md`): main findings are Manatal links (decided), leadership/"Senior" titles graded by years alone, thin skill coverage outside software (Keka 3.3 skills a job), and 59 jobs with unclear level. Stored jobs match live providers 843/843. Awaiting the owner to choose what, if anything, to fix.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.
