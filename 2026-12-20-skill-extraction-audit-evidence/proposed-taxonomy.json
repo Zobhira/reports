@@ -1,0 +1,39 @@
+{
+  "note": "Proposal only. Nothing here is used by the application.",
+  "skill_record": {
+    "id": "stable slug, never reused",
+    "name": "canonical display name",
+    "type": "tool | technical_skill | domain_knowledge | certification | spoken_language | soft_skill",
+    "family": "one of the families below",
+    "parent": "optional broader skill id",
+    "status": "candidate | active | deprecated",
+    "external_ref": "optional id in a public taxonomy such as ESCO or O*NET",
+    "aliases": [{ "text": "surface form", "case_sensitive": false, "needs_nearby": [], "not_when_nearby": [] }]
+  },
+  "extracted_record": {
+    "skill_id": "",
+    "requirement": "required | preferred | unspecified",
+    "source": "description | title | employer_list",
+    "evidence": "short text around the match",
+    "taxonomy_version": ""
+  },
+  "families": {
+    "software-data-it": ["languages", "frameworks", "databases", "cloud-devops", "data-ai", "testing", "security-networking", "enterprise-platforms"],
+    "engineering-manufacturing": ["design-tools", "electrical-automation", "quality-lean", "safety"],
+    "finance-accounting": ["accounting", "tax-compliance", "fp-and-a", "finance-systems"],
+    "sales-marketing": ["sales", "crm-tools", "digital-marketing", "content-brand"],
+    "people-hr": ["recruiting", "hr-operations"],
+    "operations-supply-chain": ["procurement", "logistics", "inventory"],
+    "customer-support": ["service", "support-tools"],
+    "healthcare": ["clinical", "nursing", "diagnostics", "medical-coding"],
+    "design-media": ["ui-ux", "graphics-video"],
+    "hospitality-retail": ["front-office", "food-and-beverage", "housekeeping", "retail"],
+    "education-legal": ["teaching", "counselling", "legal"],
+    "cross-functional": ["office-tools", "project-management", "spoken-languages", "soft-skills"]
+  },
+  "examples": [
+    { "id": "express-js", "name": "Express.js", "type": "tool", "family": "software-data-it", "aliases": [{ "text": "Express.js" }, { "text": "Express", "case_sensitive": true, "needs_nearby": ["Node", "JavaScript", "React", "MongoDB"] }] },
+    { "id": "unity-engine", "name": "Unity", "type": "tool", "family": "software-data-it", "aliases": [{ "text": "Unity", "case_sensitive": true, "needs_nearby": ["game", "C#", "3D", "VR"], "not_when_nearby": ["Unity Catalog"] }] },
+    { "id": "accounts-payable", "name": "Accounts payable", "type": "domain_knowledge", "family": "finance-accounting", "aliases": [{ "text": "accounts payable" }, { "text": "AP", "case_sensitive": true, "needs_nearby": ["invoice", "vendor", "AR", "reconciliation"] }] }
+  ]
+}

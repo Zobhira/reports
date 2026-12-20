@@ -1,0 +1,23 @@
+{
+ "publicJobs": 19605,
+ "dictionaryTerms": 159,
+ "termsWithAliases": 26,
+ "termsByType": {
+  "technology": 94,
+  "hardSkill": 25,
+  "softSkill": 20,
+  "certification": 20
+ },
+ "termsNeverMatched": [],
+ "jobsSayingPreferredQualifications": 1462,
+ "ofThoseWithAnyOptionalSkill": 277,
+ "jobsWithEncodedMarkup": 0,
+ "sourceSkills": {
+  "jobs": 708,
+  "mentions": 3752,
+  "inDictionary": 502,
+  "distinctUnmatched": 1661,
+  "namedInText": 1613,
+  "namedInTextAndExtracted": 350
+ }
+}
