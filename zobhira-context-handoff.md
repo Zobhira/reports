@@ -58,7 +58,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 ## Open issues
 
 - Three Oracle boards (JPMorgan, Oracle, DTCC) stay **incomplete** by decision: Oracle counts 1–3 postings it never returns. Their jobs never close; do not change this without the owner's approval.
-- Manatal jobs have no apply link. Workable's link is available but discarded by the connector.
+- Manatal jobs have no apply link: the provider exposes none (see `2026-12-21-apply-links.md`). Workable link fix is on local branch `fix/apply-links`, not pushed or merged.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.
