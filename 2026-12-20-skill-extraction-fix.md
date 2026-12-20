@@ -61,7 +61,7 @@ Before, every match was "required" or "optional". Now about three in four are "u
 |---|---|---|
 | Removed matches | 115 | 110 correctly removed, 1 wrongly removed ("(Py)Spark"), 4 not judged (no excerpt) |
 | Added matches | 30 | 30 plausible |
-| "required" labels | 30 | all had a visible cue; 2 were on a wrongly matched skill |
+| "required" labels | 30 | all had a visible cue; 1 was on a wrongly matched skill ("Electronics & Communication") |
 | "preferred" labels | 30 | all had a visible cue |
 
 A visible cue does not prove the label is right. Samples are small.
