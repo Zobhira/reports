@@ -1,0 +1,27 @@
+{
+ "baselineCommit": "c2ba747f208ce0e3b99821065c6e1579eb17e1bc",
+ "jobs": 19605,
+ "procurementJobs": {
+  "before": 678,
+  "after": 654
+ },
+ "removed": 26,
+ "added": 2,
+ "labelChanges": 3,
+ "otherSkillsChanged": 0,
+ "jobsWithBuyingTitle": 101,
+ "keptOnlyBecauseOfTitle": 0,
+ "remainingSample": {
+  "size": 30,
+  "correct": 24,
+  "wrong": 5,
+  "ambiguous": 1,
+  "by": "AI, not human-verified"
+ },
+ "tests": {
+  "ats": "345/345",
+  "database": "2/2",
+  "api": "20/20",
+  "typecheck": "pass"
+ }
+}
