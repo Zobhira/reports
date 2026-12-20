@@ -1,0 +1,16 @@
+✔ a dry run reports what would be written and writes nothing
+✔ requirements are stored exactly as extracted, several per job
+✔ a conflict keeps the field and the description as separate evidence
+✔ processing the same input again changes nothing
+✔ a changed description or field replaces the old values
+✔ a missing description does not erase what was read from it
+✔ Workday jobs are not stored, and reading an unknown job finds nothing
+✔ the database rejects values outside the allowed ones
+✔ backfill is a dry run by default, resumable, and only takes matching companies
+✔ deleting a company removes its stored experience
+✔ the down script removes only the two new tables
+✔ the extractor version matches the extraction it produces
+ats 385/385
+database 2/2
+api 20/20
+typecheck passes

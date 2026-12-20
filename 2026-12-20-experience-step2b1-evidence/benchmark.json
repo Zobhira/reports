@@ -1,0 +1,28 @@
+{
+ "companies": 51,
+ "jobs": 2235,
+ "headerRows": 2235,
+ "requirementRows": 2329,
+ "extractMs": 1173,
+ "hashMs": 63,
+ "firstWriteMs": 51197,
+ "secondRunMs": 17007,
+ "largestCompanyJobs": 480,
+ "readLargestMs": 364,
+ "extractLargestMs": 232,
+ "databaseRoundTripMs": 99,
+ "tables": [
+  {
+   "name": "job_experience",
+   "bytes": 491520,
+   "indexes": 131072
+  },
+  {
+   "name": "job_experience_requirements",
+   "bytes": 647168,
+   "indexes": 155648
+  }
+ ],
+ "bytesPerJob": 509,
+ "estimatedMbFor19605": 9.5
+}
