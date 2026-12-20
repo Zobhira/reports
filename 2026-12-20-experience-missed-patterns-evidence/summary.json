@@ -1,0 +1,35 @@
+{
+ "jobs": 19605,
+ "recordsBefore": 20140,
+ "recordsAfter": 20193,
+ "anyBefore": 13170,
+ "anyAfter": 13195,
+ "conflictBefore": 698,
+ "conflictAfter": 701,
+ "changedJobs": 97,
+ "levelChanged": 44,
+ "moves": {
+  "senior>junior": 13,
+  "senior>mid": 10,
+  "junior>senior": 5,
+  "fresher>mid": 1,
+  "unclear>junior": 4,
+  "mid>junior": 3,
+  "junior>mid": 2,
+  "unclear>senior": 1,
+  "senior>unclear": 5
+ },
+ "textYearsChanged": 84,
+ "textNewlyRead": 42,
+ "textLost": 5,
+ "textRaised": 9,
+ "textLowered": 28,
+ "jobsGainingRecords": 89,
+ "jobsLosingRecords": 41,
+ "msPerJob": {
+  "oldLevel": 0.415,
+  "newLevel": 0.563,
+  "oldExtract": 0.405,
+  "newExtract": 0.566
+ }
+}
