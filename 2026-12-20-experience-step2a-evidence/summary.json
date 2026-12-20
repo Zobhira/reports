@@ -1,0 +1,187 @@
+{
+ "jobs": 19605,
+ "step1": {
+  "matchedJobs": 19605,
+  "levelChanged": 1,
+  "textReadingChanged": 0
+ },
+ "coverage": {
+  "any": "13170 (67.2%)",
+  "atsField": "2965 (15.1%)",
+  "description": "12476 (63.6%)",
+  "both": "2271 (11.6%)",
+  "withMin": "13150 (67.1%)",
+  "withMax": "7449 (38.0%)",
+  "maxOnly": 20,
+  "anyRequired": 10139,
+  "onlyUnspecified": 2070,
+  "onlyPreferred": 244,
+  "multipleDescription": 3433,
+  "none": 6435,
+  "noneShortText": 2773,
+  "noneButTextSaysYears": 3662
+ },
+ "records": 20140,
+ "byKind": {
+  "description required": 13107,
+  "description unspecified": 3580,
+  "description preferred": 466,
+  "ats_field unspecified": 2987
+ },
+ "conflictJobs": 698,
+ "conflicts": {
+  "minimum": 530,
+  "maximum": 296,
+  "minimum, another sentence agrees": 52,
+  "maximum, another sentence agrees": 15
+ },
+ "unreadFieldValues": {
+  "Internship": 1,
+  "Open": 1,
+  "2 - 5 / 8-10": 1,
+  "5–7 Years (minimum 3 years in MEDITECH)": 1,
+  "7–8 Years (minimum 4 years in AR/VR)": 1,
+  "Lucknow": 1,
+  "-": 1
+ },
+ "byProvider": {
+  "greenhouse": {
+   "jobs": 1509,
+   "anyRequirement": 1112,
+   "atsField": 33,
+   "min": 1111,
+   "max": 285,
+   "conflictJobs": 19
+  },
+  "lever": {
+   "jobs": 1480,
+   "anyRequirement": 1221,
+   "atsField": 0,
+   "min": 1219,
+   "max": 551,
+   "conflictJobs": 0
+  },
+  "ashby": {
+   "jobs": 224,
+   "anyRequirement": 182,
+   "atsField": 0,
+   "min": 182,
+   "max": 70,
+   "conflictJobs": 0
+  },
+  "smartrecruiters": {
+   "jobs": 4552,
+   "anyRequirement": 3397,
+   "atsField": 0,
+   "min": 3396,
+   "max": 1873,
+   "conflictJobs": 0
+  },
+  "teamtailor": {
+   "jobs": 23,
+   "anyRequirement": 22,
+   "atsField": 0,
+   "min": 22,
+   "max": 1,
+   "conflictJobs": 0
+  },
+  "recruitee": {
+   "jobs": 345,
+   "anyRequirement": 224,
+   "atsField": 0,
+   "min": 224,
+   "max": 109,
+   "conflictJobs": 0
+  },
+  "personio": {
+   "jobs": 31,
+   "anyRequirement": 31,
+   "atsField": 31,
+   "min": 29,
+   "max": 31,
+   "conflictJobs": 13
+  },
+  "breezyhr": {
+   "jobs": 4,
+   "anyRequirement": 0,
+   "atsField": 0,
+   "min": 0,
+   "max": 0,
+   "conflictJobs": 0
+  },
+  "manatal": {
+   "jobs": 31,
+   "anyRequirement": 24,
+   "atsField": 0,
+   "min": 24,
+   "max": 11,
+   "conflictJobs": 0
+  },
+  "oracle": {
+   "jobs": 7982,
+   "anyRequirement": 3619,
+   "atsField": 0,
+   "min": 3606,
+   "max": 1835,
+   "conflictJobs": 0
+  },
+  "rippling": {
+   "jobs": 88,
+   "anyRequirement": 85,
+   "atsField": 0,
+   "min": 85,
+   "max": 22,
+   "conflictJobs": 0
+  },
+  "keka": {
+   "jobs": 3336,
+   "anyRequirement": 3253,
+   "atsField": 2901,
+   "min": 3252,
+   "max": 2661,
+   "conflictJobs": 666
+  }
+ },
+ "performance": {
+  "extractMsPerJob": 0.41,
+  "levelMsPerJob": 0.35,
+  "companies": 484,
+  "largest": [
+   {
+    "jobs": 2430,
+    "provider": "oracle",
+    "extractMs": 6,
+    "levelMs": 19,
+    "skillMs": 26
+   },
+   {
+    "jobs": 1865,
+    "provider": "oracle",
+    "extractMs": 426,
+    "levelMs": 320,
+    "skillMs": 1833
+   },
+   {
+    "jobs": 800,
+    "provider": "smartrecruiters",
+    "extractMs": 224,
+    "levelMs": 147,
+    "skillMs": 926
+   },
+   {
+    "jobs": 646,
+    "provider": "smartrecruiters",
+    "extractMs": 249,
+    "levelMs": 249,
+    "skillMs": 1335
+   },
+   {
+    "jobs": 480,
+    "provider": "oracle",
+    "extractMs": 330,
+    "levelMs": 214,
+    "skillMs": 1110
+   }
+  ]
+ }
+}
