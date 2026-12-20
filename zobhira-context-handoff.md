@@ -29,8 +29,8 @@ Plan for hosting: frontends on Cloudflare or Vercel, backend and `postgres:18` o
 |---|---|---|
 | 1 | Jobs schema and experience persistence (`71d6386`) | Provisionally approved |
 | 2 | Manual collector (`71f1167`) | Approved |
-| 3 | Completeness and closing simulation (`aef2c11`) | **Done, waiting for approval** |
-| 4 | Controlled daily trial | Not started |
+| 3 | Completeness and closing simulation (`aef2c11`) | Approved |
+| 4 | Controlled daily trial | **Plan written, waiting for approval. Nothing built or run** |
 | 5 | Production: back up, migrate, schedule on the VPS | Not started |
 | 6 | API reads stored jobs behind `JOBS_SOURCE=live\|db` | Not started |
 
@@ -75,4 +75,10 @@ npm run collect -w @zobhira/ats -- --company 12,34     # dry run
 
 ## Next step
 
-Wait for the owner's approval of Phase 3. Phase 4 would be a controlled daily trial with manual runs into a development database, measuring changes, false "would close" results, time, size and failures. It needs a decision on which database to use, because writing to Neon is not approved.
+Wait for approval of `2026-12-21-phase4-trial-plan.md`. Then, in order: build the local-only guard, settings, report additions, summary and backup scripts; install native PostgreSQL 18 on the laptop; apply the migration to that database only; run the 7-day manual trial on 65 companies.
+
+Still not approved: running any collection for the trial, applying a migration, writing to Neon or production, enabling closing, scheduling, push or merge.
+
+Open questions for the owner: native PostgreSQL or Docker; who checks "would close" jobs; sample size and length.
+
+Also found: Manatal, Workable and Comeet jobs carry no apply link, which conflicts with the direct-apply requirement.
