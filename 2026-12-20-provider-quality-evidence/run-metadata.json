@@ -1,0 +1,36 @@
+{
+ "codeCommit": "e368612",
+ "excluded": "workday",
+ "historical": {
+  "startedAt": "2026-12-18T23:24:18.840Z",
+  "durationSec": 4681,
+  "peakRssMB": 569,
+  "companies": 830,
+  "note": "includes Workday companies in startedAt, duration and company count; Workday is filtered out of every metric"
+ },
+ "fresh": {
+  "firstPass": {
+   "startedAt": "2026-12-20T00:15:03.626Z",
+   "durationSec": 1230,
+   "peakRssMB": 329,
+   "companies": 738
+  },
+  "retryOfTimeouts": {
+   "startedAt": "2026-12-20T00:36:38.528Z",
+   "durationSec": 114,
+   "peakRssMB": 407,
+   "companies": 171
+  },
+  "secondRetryOfLargeBoards": {
+   "startedAt": "2026-12-20T00:41:15.439Z",
+   "durationSec": 22,
+   "peakRssMB": 340,
+   "companies": 6
+  }
+ },
+ "settings": {
+  "companiesAtOnce": 8,
+  "perProvider": 2,
+  "requestTimeoutMs": 10000
+ }
+}
