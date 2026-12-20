@@ -57,7 +57,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Open issues
 
-- Oracle boards short by one or two jobs are unexplained.
+- Three Oracle boards stay incomplete because Oracle counts 1–3 postings it never returns (not a connector loss; see `2026-12-21-oracle-shortfall.md`). Fix is on branch `fix/oracle-shortfall`, not merged.
 - Manatal jobs have no apply link. Workable's link is available but discarded by the connector.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
