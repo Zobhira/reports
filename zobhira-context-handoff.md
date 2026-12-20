@@ -28,11 +28,11 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 
 | Branch | State |
 |---|---|
-| `main` (`a97c7c2`) | Pushed. Includes jobs schema, manual collector, completeness checks and closing simulation. The API still fetches jobs live |
-| `feat/job-storage-phase1` | Merged |
+| `main` (`c353593`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix. The API still fetches jobs live |
+| `feat/job-storage-phase1`, `fix/oracle-shortfall` | Merged |
 | `feat/experience-step2b1` | Superseded; never merge |
 
-Merge report: `2026-12-21-job-storage-merge.md`.
+Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`.
 
 ## Database state
 
@@ -41,7 +41,7 @@ The Neon development database has the migration `20261221000000_jobs` applied an
 ## Verified results
 
 - 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests on `main`: ATS 430, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
+- Tests on `main`: ATS 436, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
 - Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
 
 ## How to run
@@ -57,7 +57,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Open issues
 
-- Three Oracle boards stay incomplete because Oracle counts 1–3 postings it never returns (not a connector loss; see `2026-12-21-oracle-shortfall.md`). Fix is on branch `fix/oracle-shortfall`, not merged.
+- Three Oracle boards (JPMorgan, Oracle, DTCC) stay **incomplete** by decision: Oracle counts 1–3 postings it never returns. Their jobs never close; do not change this without the owner's approval.
 - Manatal jobs have no apply link. Workable's link is available but discarded by the connector.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
@@ -73,4 +73,4 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Next step
 
-The merge is done. **Wait for the owner's next instructions.**
+Both merges are done. **Wait for the owner's next instructions.**

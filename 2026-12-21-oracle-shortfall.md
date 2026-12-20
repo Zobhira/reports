@@ -1,6 +1,6 @@
 # Oracle boards short by 1–3 jobs
 
-2026-12-21. Branch `fix/oracle-shortfall`, from `main` (`a97c7c2`). **Not merged or pushed.**
+2026-12-21. Branch `fix/oracle-shortfall`, from `main` (`a97c7c2`). **Merged into `main` and pushed. Final commit: `c353593ea5f4a018368fbdf3a20c012eeba61d6a`.**
 
 ## Finding
 
@@ -47,6 +47,12 @@ DTCC and Verisk written twice. 88 jobs stored; the second run changed nothing; t
 
 Typecheck passed. ATS 436 of 436, database 2, API 20. Six new ones cover short pages, a withheld posting (reported as such, not as a paging cut), exact windows, a smaller enforced page size, an empty page before the total, and the incomplete verdict.
 
-## Decision for you
+## Merge
 
-Treat a board as complete when every position was requested, nothing failed, and Oracle's own count exceeds what it returns by at most a few? That would unblock the three largest boards, and costs a risk that a posting leaving the list for a while is counted as gone. I suggest not yet.
+- Merge commit `c353593` (fix commit `0d7e866`); the remote `main` matches it.
+- On `main`: typecheck passed; ATS 436 of 436, database 2, API 20.
+- **Boards with withheld postings stay incomplete** (JPMorgan, Oracle, DTCC). Closing is not enabled for them or anyone.
+
+## Decision (made)
+
+Keep these boards incomplete. Treating them as complete would risk closing a job that is only hidden for a while.
