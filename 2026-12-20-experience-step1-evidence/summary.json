@@ -1,0 +1,281 @@
+{
+ "base": "b5a4019",
+ "jobs": 19605,
+ "before": {
+  "junior": 3586,
+  "unclear": 2795,
+  "senior": 9762,
+  "internship": 385,
+  "mid": 1386,
+  "fresher": 1691
+ },
+ "after": {
+  "mid": 3143,
+  "unclear": 2836,
+  "senior": 7492,
+  "junior": 5094,
+  "internship": 246,
+  "fresher": 794
+ },
+ "changed": 5127,
+ "moves": {
+  "junior>mid": 322,
+  "senior>mid": 1464,
+  "senior>unclear": 22,
+  "senior>junior": 1313,
+  "fresher>mid": 58,
+  "fresher>junior": 983,
+  "unclear>junior": 25,
+  "junior>senior": 422,
+  "mid>unclear": 10,
+  "mid>senior": 66,
+  "junior>unclear": 45,
+  "senior>fresher": 64,
+  "internship>fresher": 130,
+  "junior>fresher": 40,
+  "fresher>senior": 99,
+  "unclear>fresher": 17,
+  "mid>fresher": 6,
+  "mid>junior": 10,
+  "unclear>mid": 4,
+  "fresher>unclear": 14,
+  "internship>mid": 1,
+  "unclear>senior": 4,
+  "internship>junior": 6,
+  "internship>senior": 2
+ },
+ "earlyCareerBefore": 7048,
+ "earlyCareerAfter": 9277,
+ "seniorToEarly": 2841,
+ "earlyToSenior": 589,
+ "conflicts": 567,
+ "byProvider": {
+  "greenhouse": {
+   "jobs": 1509,
+   "changed": 340,
+   "before": {
+    "junior": 138,
+    "unclear": 289,
+    "senior": 955,
+    "mid": 67,
+    "fresher": 48,
+    "internship": 12
+   },
+   "after": {
+    "mid": 252,
+    "unclear": 290,
+    "senior": 693,
+    "junior": 238,
+    "fresher": 24,
+    "internship": 12
+   }
+  },
+  "lever": {
+   "jobs": 1480,
+   "changed": 446,
+   "before": {
+    "junior": 184,
+    "senior": 940,
+    "internship": 35,
+    "mid": 119,
+    "fresher": 77,
+    "unclear": 125
+   },
+   "after": {
+    "junior": 316,
+    "senior": 605,
+    "unclear": 131,
+    "internship": 34,
+    "mid": 366,
+    "fresher": 28
+   }
+  },
+  "ashby": {
+   "jobs": 224,
+   "changed": 53,
+   "before": {
+    "junior": 43,
+    "senior": 129,
+    "fresher": 10,
+    "unclear": 22,
+    "mid": 19,
+    "internship": 1
+   },
+   "after": {
+    "junior": 58,
+    "senior": 92,
+    "mid": 48,
+    "unclear": 22,
+    "fresher": 3,
+    "internship": 1
+   }
+  },
+  "smartrecruiters": {
+   "jobs": 4552,
+   "changed": 1731,
+   "before": {
+    "senior": 2360,
+    "unclear": 180,
+    "junior": 1334,
+    "mid": 196,
+    "fresher": 424,
+    "internship": 58
+   },
+   "after": {
+    "senior": 2002,
+    "junior": 1275,
+    "mid": 829,
+    "fresher": 225,
+    "internship": 32,
+    "unclear": 189
+   }
+  },
+  "teamtailor": {
+   "jobs": 23,
+   "changed": 8,
+   "before": {
+    "junior": 2,
+    "senior": 17,
+    "mid": 4
+   },
+   "after": {
+    "junior": 2,
+    "mid": 11,
+    "senior": 10
+   }
+  },
+  "recruitee": {
+   "jobs": 345,
+   "changed": 124,
+   "before": {
+    "junior": 74,
+    "senior": 137,
+    "mid": 28,
+    "internship": 7,
+    "fresher": 29,
+    "unclear": 70
+   },
+   "after": {
+    "junior": 106,
+    "senior": 80,
+    "mid": 61,
+    "internship": 4,
+    "fresher": 19,
+    "unclear": 75
+   }
+  },
+  "personio": {
+   "jobs": 31,
+   "changed": 1,
+   "before": {
+    "junior": 11,
+    "senior": 8,
+    "internship": 2,
+    "mid": 9,
+    "fresher": 1
+   },
+   "after": {
+    "junior": 12,
+    "senior": 8,
+    "internship": 2,
+    "mid": 9
+   }
+  },
+  "breezyhr": {
+   "jobs": 4,
+   "changed": 0,
+   "before": {
+    "unclear": 4
+   },
+   "after": {
+    "unclear": 4
+   }
+  },
+  "manatal": {
+   "jobs": 31,
+   "changed": 9,
+   "before": {
+    "senior": 15,
+    "junior": 7,
+    "internship": 5,
+    "mid": 1,
+    "fresher": 3
+   },
+   "after": {
+    "senior": 9,
+    "mid": 7,
+    "junior": 10,
+    "internship": 5
+   }
+  },
+  "oracle": {
+   "jobs": 7982,
+   "changed": 1622,
+   "before": {
+    "junior": 680,
+    "senior": 4471,
+    "mid": 359,
+    "unclear": 2071,
+    "fresher": 304,
+    "internship": 97
+   },
+   "after": {
+    "junior": 1275,
+    "senior": 3426,
+    "mid": 919,
+    "unclear": 2092,
+    "fresher": 249,
+    "internship": 21
+   }
+  },
+  "rippling": {
+   "jobs": 88,
+   "changed": 26,
+   "before": {
+    "junior": 10,
+    "senior": 67,
+    "fresher": 6,
+    "mid": 3,
+    "unclear": 2
+   },
+   "after": {
+    "junior": 22,
+    "mid": 15,
+    "senior": 49,
+    "unclear": 2
+   }
+  },
+  "keka": {
+   "jobs": 3336,
+   "changed": 767,
+   "before": {
+    "junior": 1103,
+    "senior": 663,
+    "fresher": 789,
+    "mid": 581,
+    "internship": 168,
+    "unclear": 32
+   },
+   "after": {
+    "junior": 1780,
+    "senior": 518,
+    "fresher": 246,
+    "mid": 626,
+    "internship": 135,
+    "unclear": 31
+   }
+  }
+ },
+ "auditSample": {
+  "postings": 69,
+  "matchedBefore": 36,
+  "matchedAfter": 64,
+  "newErrors": 0,
+  "independent": false
+ },
+ "msPerJob": {
+  "before": 0.1,
+  "after": 1.2,
+  "approximate": true
+ }
+}
