@@ -1,6 +1,6 @@
 # Zobhira: context handoff
 
-Last updated 2026-12-21, after the Neon test. Read this first in a fresh conversation.
+Last updated 2026-12-21, after merging job storage into `main`. Read this first in a fresh conversation.
 
 ## Product
 
@@ -28,18 +28,20 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 
 | Branch | State |
 |---|---|
-| `main` (`523b6a0`) | Live behaviour: jobs fetched on each request, none stored |
-| `feat/job-storage-phase1` (`aef2c11`) | Jobs schema, manual collector, completeness and closing simulation. **Local only: not pushed, not merged** |
-| `feat/experience-step2b1` (`35108c9`) | Pushed. Superseded; do not merge |
+| `main` (`a97c7c2`) | Pushed. Includes jobs schema, manual collector, completeness checks and closing simulation. The API still fetches jobs live |
+| `feat/job-storage-phase1` | Merged |
+| `feat/experience-step2b1` | Superseded; never merge |
+
+Merge report: `2026-12-21-job-storage-merge.md`.
 
 ## Database state
 
-The Neon development database has the migration `20261221000000_jobs` applied and holds 754 jobs from 5 companies (2 collection runs). **The migration must not be edited any more**; make changes in a new one.
+The Neon development database has the migration `20261221000000_jobs` applied and holds 755 jobs from 5 companies. **Do not edit that migration**; make changes in a new one.
 
 ## Verified results
 
 - 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests: ATS 428, database 2, API 20; typecheck passes; 43 storage tests also pass on Neon.
+- Tests on `main`: ATS 430, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
 - Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
 
 ## How to run
@@ -55,7 +57,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Open issues
 
-- `main` reads only the first 20 Manatal jobs; fixed on the branch.
+- Oracle boards short by one or two jobs are unexplained.
 - Manatal jobs have no apply link. Workable's link is available but discarded by the connector.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
@@ -65,10 +67,10 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Rules that still apply
 
-- Do not push or merge without approval. Keep the review API off in production; the API has no sign-in.
+- Do not push or merge without approval. No scheduling, deployment or unrelated features. Keep the review API off in production; the API has no sign-in.
 - Do not get around rate limits or disguise the crawler. Do not guess missing values.
 - Explain things in plain language.
 
 ## Next step
 
-Waiting for approval to merge `feat/job-storage-phase1` into `main` and push.
+The merge is done. **Wait for the owner's next instructions.**
