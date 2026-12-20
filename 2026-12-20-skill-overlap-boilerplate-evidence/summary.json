@@ -1,0 +1,33 @@
+{
+ "codeCommit": "61671425fb481747ff7232f669da6671cfe2b096",
+ "baseline": "a6228ccea9c79d176d47395731423e90cfc48652",
+ "jobs": 19605,
+ "matches": {
+  "before": 82422,
+  "after": 80555
+ },
+ "anySkillPct": {
+  "before": 76.4,
+  "after": 76.1
+ },
+ "nonSoftPct": {
+  "before": 56.7,
+  "after": 56.2
+ },
+ "changedJobs": 1587,
+ "removed": 1915,
+ "added": 48,
+ "requirementChanges": {
+  "preferred>unspecified": 2,
+  "unspecified>required": 3,
+  "unspecified>preferred": 56
+ },
+ "jobsThatLostEveryNonSoftSkill": 91,
+ "textSkippedPct": 12.4,
+ "jobsWithOver60PctSkipped": 263,
+ "msPerJob": {
+  "before": 0.8,
+  "after": 0.97,
+  "note": "one machine, every 5th job"
+ }
+}
