@@ -28,11 +28,11 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 
 | Branch | State |
 |---|---|
-| `main` (`c353593`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix. The API still fetches jobs live |
-| `feat/job-storage-phase1`, `fix/oracle-shortfall` | Merged |
+| `main` (`e48e2cc`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix. The API still fetches jobs live |
+| `feat/job-storage-phase1`, `fix/oracle-shortfall`, `fix/apply-links` | Merged |
 | `feat/experience-step2b1` | Superseded; never merge |
 
-Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`.
+Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`, `2026-12-21-apply-links.md`.
 
 ## Database state
 
@@ -41,7 +41,7 @@ The Neon development database has the migration `20261221000000_jobs` applied an
 ## Verified results
 
 - 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests on `main`: ATS 436, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
+- Tests on `main`: ATS 441, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
 - Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
 
 ## How to run
@@ -58,7 +58,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 ## Open issues
 
 - Three Oracle boards (JPMorgan, Oracle, DTCC) stay **incomplete** by decision: Oracle counts 1–3 postings it never returns. Their jobs never close; do not change this without the owner's approval.
-- Manatal jobs have no apply link: the provider exposes none (see `2026-12-21-apply-links.md`). Workable link fix is on local branch `fix/apply-links`, not pushed or merged.
+- Manatal jobs have no apply link by decision: the provider exposes none; no HTML scraping, no guessed URLs (see `2026-12-21-apply-links.md`). Workable links are fixed and merged.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.

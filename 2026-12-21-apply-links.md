@@ -38,3 +38,9 @@ So Manatal jobs keep an empty apply link, and a test now pins that. Options if y
 
 - Manatal, Cloud Counselage on the development database, dry run: 493 fetched, 493 unchanged, 0 new, 0 updated. Stored jobs before and after: 843 and 843, none changed.
 - Typecheck passed. ATS 441 of 441, database 2, API 20. Five new tests cover link order, invalid links, merged places, shortcode ids and the Manatal pin.
+
+## Merge
+
+- Merge commit `e48e2cc`; the remote `main` matches it, and the merged tree is identical to the tested branch.
+- On `main`: typecheck passed; ATS 441 of 441, database 2, API 20.
+- **Manatal apply links stay empty** by decision: no HTML scraping and no guessed addresses.
