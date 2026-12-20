@@ -1,0 +1,21 @@
+{
+ "baselineCommit": "89b057f6880f3e17a11fdf70f87b9aa16c9808d3",
+ "codeState": "local commit on fix/skill-extraction, not pushed",
+ "jobs": 19605,
+ "removed": 258,
+ "added": 0,
+ "removedByReason": {
+  "degree": 173,
+  "teamOrProduct": 85
+ },
+ "labelChanges": 193,
+ "englishNowRequired": 151,
+ "englishNowPreferred": 19,
+ "removedWhereTitleSuggestsSkill": 12,
+ "tests": {
+  "ats": "339/339",
+  "database": "2/2",
+  "api": "20/20",
+  "typecheck": "pass"
+ }
+}
