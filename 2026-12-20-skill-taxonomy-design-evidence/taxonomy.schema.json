@@ -1,0 +1,195 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Zobhira skill taxonomy (draft)",
+ "$defs": {
+  "alias": {
+   "type": "object",
+   "required": [
+    "text"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "caseSensitive": {
+     "type": "boolean"
+    },
+    "needsNearby": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rejectBefore": {
+     "type": "string"
+    },
+    "rejectAfter": {
+     "type": "string"
+    }
+   }
+  },
+  "skill": {
+   "type": "object",
+   "required": [
+    "id",
+    "name",
+    "type",
+    "legacyCategory",
+    "family",
+    "group",
+    "status"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "tool",
+      "technical_skill",
+      "domain_knowledge",
+      "certification",
+      "spoken_language",
+      "soft_skill"
+     ]
+    },
+    "legacyCategory": {
+     "enum": [
+      "technology",
+      "hardSkill",
+      "softSkill",
+      "certification"
+     ]
+    },
+    "family": {
+     "type": "string"
+    },
+    "group": {
+     "type": "string"
+    },
+    "status": {
+     "enum": [
+      "candidate",
+      "proposed",
+      "live",
+      "deprecated"
+     ]
+    },
+    "broader": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "related": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "alsoCounts": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "replacedBy": {
+     "type": "string"
+    },
+    "aliases": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/alias"
+     }
+    },
+    "needsNearby": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rule": {
+     "type": "string",
+     "description": "name of a code rule, for cases patterns cannot express"
+    },
+    "externalRef": {
+     "type": "string"
+    }
+   }
+  },
+  "extracted": {
+   "type": "object",
+   "required": [
+    "term",
+    "category",
+    "requirement"
+   ],
+   "properties": {
+    "term": {
+     "type": "string"
+    },
+    "category": {
+     "type": "string"
+    },
+    "requirement": {
+     "enum": [
+      "required",
+      "preferred",
+      "unspecified"
+     ]
+    },
+    "id": {
+     "type": "string"
+    },
+    "evidence": {
+     "type": "object",
+     "properties": {
+      "source": {
+       "enum": [
+        "description",
+        "title",
+        "employer_list"
+       ]
+      },
+      "cue": {
+       "enum": [
+        "heading",
+        "label",
+        "sentence",
+        "none"
+       ]
+      },
+      "cueText": {
+       "type": "string"
+      },
+      "snippet": {
+       "type": "string",
+       "maxLength": 160
+      },
+      "taxonomyVersion": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "type": "object",
+ "properties": {
+  "version": {
+   "type": "string"
+  },
+  "skills": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/skill"
+   }
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "note": "Illustrations only.",
+ "skills": [
+  {
+   "id": "python",
+   "name": "Python",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "aliases": [],
+   "needsNearby": [
+    "ios",
+    "objective-?c",
+    "kotlin",
+    "xcode",
+    "swiftui",
+    "uikit",
+    "android",
+    "flutter",
+    "react native",
+    "mobile",
+    "programming"
+   ]
+  },
+  {
+   "id": "express-js",
+   "name": "Express.js",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "aliases": [
+    {
+     "text": "Express",
+     "caseSensitive": true,
+     "needsNearby": [
+      "node",
+      "react",
+      "mongo",
+      "javascript",
+      "typescript"
+     ],
+     "rejectBefore": "(american|financial)\\s+$"
+    }
+   ]
+  },
+  {
+   "id": "sql-server",
+   "name": "SQL Server",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "proposed",
+   "broader": "sql",
+   "alsoCounts": [
+    "sql"
+   ],
+   "aliases": [
+    {
+     "text": "MSSQL"
+    }
+   ]
+  },
+  {
+   "id": "accounts-payable",
+   "name": "Accounts Payable",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "account payable",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  }
+ ],
+ "extracted": [
+  {
+   "input": "<h3>Requirements</h3><ul><li>Accounts payable</li></ul>",
+   "output": {
+    "term": "Accounts Payable",
+    "category": "hardSkill",
+    "requirement": "required",
+    "id": "accounts-payable",
+    "evidence": {
+     "source": "description",
+     "cue": "heading",
+     "cueText": "Requirements",
+     "snippet": "Accounts payable"
+    }
+   }
+  },
+  {
+   "input": "<p>Docker is a plus.</p>",
+   "output": {
+    "term": "Docker",
+    "category": "technology",
+    "requirement": "preferred",
+    "id": "docker",
+    "evidence": {
+     "source": "description",
+     "cue": "sentence",
+     "cueText": "is a plus",
+     "snippet": "Docker is a plus."
+    }
+   }
+  },
+  {
+   "input": "<p>We use Python.</p>",
+   "output": {
+    "term": "Python",
+    "category": "technology",
+    "requirement": "unspecified",
+    "id": "python",
+    "evidence": {
+     "source": "description",
+     "cue": "none",
+     "snippet": "We use Python."
+    }
+   }
+  }
+ ]
+}

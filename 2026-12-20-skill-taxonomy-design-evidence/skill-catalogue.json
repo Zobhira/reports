@@ -1,0 +1,5325 @@
+{
+ "note": "Design draft. Not loaded by the application.",
+ "skills": [
+  {
+   "id": "python",
+   "name": "Python",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "javascript",
+   "name": "JavaScript",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "csharp",
+   "name": "C#",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Golang",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "php",
+   "name": "PHP",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "scala",
+   "name": "Scala",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "r",
+   "name": "R",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "c",
+   "name": "C",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "perl",
+   "name": "Perl",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "matlab",
+   "name": "MATLAB",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "html",
+   "name": "HTML",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "css",
+   "name": "CSS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "programming-languages",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "react",
+   "name": "React",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ReactJS",
+     "caseSensitive": false
+    },
+    {
+     "text": "React.js",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "angular",
+   "name": "Angular",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "vue-js",
+   "name": "Vue.js",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Vue",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "node-js",
+   "name": "Node.js",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "NodeJS",
+     "caseSensitive": false
+    },
+    {
+     "text": "Node JS",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "django",
+   "name": "Django",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "spring-boot",
+   "name": "Spring Boot",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Spring",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "dotnet",
+   "name": ".NET",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "express-js",
+   "name": "Express.js",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Express",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "next-js",
+   "name": "Next.js",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "NextJS",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ruby-on-rails",
+   "name": "Ruby on Rails",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Rails",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "jquery",
+   "name": "jQuery",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "bootstrap",
+   "name": "Bootstrap",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "tailwind-css",
+   "name": "Tailwind CSS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Tailwind",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "graphql",
+   "name": "GraphQL",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "rest-api",
+   "name": "REST API",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "REST",
+     "caseSensitive": false
+    },
+    {
+     "text": "RESTful",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "webpack",
+   "name": "Webpack",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "vite",
+   "name": "Vite",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "react-native",
+   "name": "React Native",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "unity",
+   "name": "Unity",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "unreal-engine",
+   "name": "Unreal Engine",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Postgres",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "mongodb",
+   "name": "MongoDB",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "oracle-database",
+   "name": "Oracle Database",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Oracle DB",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "cassandra",
+   "name": "Cassandra",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "dynamodb",
+   "name": "DynamoDB",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "elasticsearch",
+   "name": "Elasticsearch",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "snowflake",
+   "name": "Snowflake",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "bigquery",
+   "name": "BigQuery",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "redshift",
+   "name": "Redshift",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Amazon Web Services",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "azure",
+   "name": "Azure",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Microsoft Azure",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "gcp",
+   "name": "GCP",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Google Cloud Platform",
+     "caseSensitive": false
+    },
+    {
+     "text": "Google Cloud",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "K8s",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "jenkins",
+   "name": "Jenkins",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ci-cd",
+   "name": "CI/CD",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CICD",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "gitlab",
+   "name": "GitLab",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ansible",
+   "name": "Ansible",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "linux",
+   "name": "Linux",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "nginx",
+   "name": "Nginx",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "firebase",
+   "name": "Firebase",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "supabase",
+   "name": "Supabase",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "kafka",
+   "name": "Kafka",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Apache Kafka",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "rabbitmq",
+   "name": "RabbitMQ",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "machine-learning",
+   "name": "Machine Learning",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ML",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "deep-learning",
+   "name": "Deep Learning",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "pandas",
+   "name": "Pandas",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "power-bi",
+   "name": "Power BI",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "excel",
+   "name": "Excel",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Microsoft Excel",
+     "caseSensitive": false
+    },
+    {
+     "text": "MS Excel",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "apache-spark",
+   "name": "Apache Spark",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Spark",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hadoop",
+   "name": "Hadoop",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "scikit-learn",
+   "name": "Scikit-learn",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "sklearn",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "airflow",
+   "name": "Airflow",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Apache Airflow",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "jira",
+   "name": "Jira",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "ui-ux",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "salesforce",
+   "name": "Salesforce",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "sap",
+   "name": "SAP",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "testing",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "testing",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "android",
+   "name": "Android",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ios",
+   "name": "iOS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "mobile-and-games",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "data-analysis",
+   "name": "Data Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "data-structures-and-algorithms",
+   "name": "Data Structures and Algorithms",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "engineering-practice",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "data structures",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "financial-modeling",
+   "name": "Financial Modeling",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "statistical-analysis",
+   "name": "Statistical Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "project-management",
+   "name": "Project Management",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "project-and-process",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "business-analysis",
+   "name": "Business Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "project-and-process",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "technical-writing",
+   "name": "Technical Writing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "project-and-process",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "api-design",
+   "name": "API Design",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "engineering-practice",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "system-design",
+   "name": "System Design",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "engineering-practice",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "software-testing",
+   "name": "Software Testing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "testing",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Quality Assurance",
+     "caseSensitive": false
+    },
+    {
+     "text": "QA",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "devops",
+   "name": "DevOps",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "networking",
+   "name": "Networking",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "cybersecurity",
+   "name": "Cybersecurity",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "cloud-computing",
+   "name": "Cloud Computing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "data-visualization",
+   "name": "Data Visualization",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "a-b-testing",
+   "name": "A/B Testing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "analytics",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "seo",
+   "name": "SEO",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "digital",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "digital-marketing",
+   "name": "Digital Marketing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "digital",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "agile",
+   "name": "Agile",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "project-and-process",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "scrum",
+   "name": "Scrum",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "project-and-process",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "database-design",
+   "name": "Database Design",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "databases",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "object-oriented-programming",
+   "name": "Object-Oriented Programming",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "engineering-practice",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "OOP",
+     "caseSensitive": false
+    },
+    {
+     "text": "object oriented programming",
+     "caseSensitive": false
+    },
+    {
+     "text": "object-oriented",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "automation-testing",
+   "name": "Automation Testing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "testing",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "performance-optimization",
+   "name": "Performance Optimization",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "engineering-practice",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "risk-management",
+   "name": "Risk Management",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "communication",
+   "name": "Communication",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "teamwork",
+   "name": "Teamwork",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "team player",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "leadership",
+   "name": "Leadership",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "problem-solving",
+   "name": "Problem Solving",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "problem-solving",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "time-management",
+   "name": "Time Management",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "adaptability",
+   "name": "Adaptability",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "critical-thinking",
+   "name": "Critical Thinking",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "collaboration",
+   "name": "Collaboration",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "attention-to-detail",
+   "name": "Attention to Detail",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "detail-oriented",
+     "caseSensitive": false
+    },
+    {
+     "text": "detail oriented",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "analytical-skills",
+   "name": "Analytical Skills",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "interpersonal-skills",
+   "name": "Interpersonal Skills",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "presentation-skills",
+   "name": "Presentation Skills",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "creativity",
+   "name": "Creativity",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "conflict-resolution",
+   "name": "Conflict Resolution",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "decision-making",
+   "name": "Decision Making",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "emotional-intelligence",
+   "name": "Emotional Intelligence",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "negotiation",
+   "name": "Negotiation",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "work-ethic",
+   "name": "Work Ethic",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "multitasking",
+   "name": "Multitasking",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "stakeholder-management",
+   "name": "Stakeholder Management",
+   "type": "soft_skill",
+   "legacyCategory": "softSkill",
+   "family": "cross-functional",
+   "group": "soft-skills",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "aws-certified-solutions-architect",
+   "name": "AWS Certified Solutions Architect",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "aws-certified-developer",
+   "name": "AWS Certified Developer",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "microsoft-certified-azure-fundamentals",
+   "name": "Microsoft Certified: Azure Fundamentals",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Azure Fundamentals",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "google-cloud-professional-certification",
+   "name": "Google Cloud Professional Certification",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GCP Certified",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "pmp",
+   "name": "PMP",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "cross-functional",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Project Management Professional",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "cfa",
+   "name": "CFA",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "finance",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Chartered Financial Analyst",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "cpa",
+   "name": "CPA",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "finance",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Certified Public Accountant",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "six-sigma",
+   "name": "Six Sigma",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "cross-functional",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "certified-scrummaster",
+   "name": "Certified ScrumMaster",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "cross-functional",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CSM",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "itil",
+   "name": "ITIL",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "cissp",
+   "name": "CISSP",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "comptia-a-plus",
+   "name": "CompTIA A+",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "comptia-security-plus",
+   "name": "CompTIA Security+",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "salesforce-certified-administrator",
+   "name": "Salesforce Certified Administrator",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "oracle-certified-professional",
+   "name": "Oracle Certified Professional",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ccna",
+   "name": "CCNA",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Cisco Certified Network Associate",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "ceh",
+   "name": "CEH",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Certified Ethical Hacker",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "prince2",
+   "name": "PRINCE2",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "cross-functional",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "certified-kubernetes-administrator",
+   "name": "Certified Kubernetes Administrator",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CKA",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "togaf",
+   "name": "TOGAF",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "software",
+   "group": "certifications",
+   "status": "live",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "microservices",
+   "name": "Microservices",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "micro-services",
+     "caseSensitive": false
+    },
+    {
+     "text": "microservice",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hibernate",
+   "name": "Hibernate",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": [
+    "java"
+   ]
+  },
+  {
+   "id": "asp-net",
+   "name": "ASP.NET",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "frameworks",
+   "status": "proposed",
+   "broader": "dotnet",
+   "aliases": [
+    {
+     "text": "asp.net core",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "playwright",
+   "name": "Playwright",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "testing",
+   "status": "proposed",
+   "broader": "automation-testing",
+   "aliases": [],
+   "needsNearby": [
+    "test"
+   ]
+  },
+  {
+   "id": "cypress",
+   "name": "Cypress",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "testing",
+   "status": "proposed",
+   "broader": "automation-testing",
+   "aliases": [],
+   "needsNearby": [
+    "test"
+   ]
+  },
+  {
+   "id": "manual-testing",
+   "name": "Manual Testing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "testing",
+   "status": "proposed",
+   "broader": "software-testing",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "junit",
+   "name": "JUnit",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "testing",
+   "status": "proposed",
+   "broader": "software-testing",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "azure-devops",
+   "name": "Azure DevOps",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "proposed",
+   "broader": "devops",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "grafana",
+   "name": "Grafana",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "splunk",
+   "name": "Splunk",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "site-reliability-engineering",
+   "name": "Site Reliability Engineering",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "cloud-and-devops",
+   "status": "proposed",
+   "broader": "devops",
+   "aliases": [
+    {
+     "text": "SRE",
+     "caseSensitive": true
+    },
+    {
+     "text": "site reliability",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "firewalls",
+   "name": "Firewalls",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": "networking",
+   "aliases": [
+    {
+     "text": "firewall",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "active-directory",
+   "name": "Active Directory",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "vmware",
+   "name": "VMware",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "identity-and-access-management",
+   "name": "Identity and Access Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": "cybersecurity",
+   "aliases": [
+    {
+     "text": "IAM",
+     "caseSensitive": true
+    },
+    {
+     "text": "identity and access management",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "access"
+   ]
+  },
+  {
+   "id": "penetration-testing",
+   "name": "Penetration Testing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": "cybersecurity",
+   "aliases": [
+    {
+     "text": "pentesting",
+     "caseSensitive": false
+    },
+    {
+     "text": "VAPT",
+     "caseSensitive": true
+    },
+    {
+     "text": "penetration test",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "siem",
+   "name": "SIEM",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "security-and-networking",
+   "status": "proposed",
+   "broader": "cybersecurity",
+   "aliases": [
+    {
+     "text": "SIEM",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "embedded-systems",
+   "name": "Embedded Systems",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "embedded",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "embedded software",
+     "caseSensitive": false
+    },
+    {
+     "text": "embedded system",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "rtos",
+   "name": "RTOS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "software",
+   "group": "embedded",
+   "status": "proposed",
+   "broader": "embedded-systems",
+   "aliases": [
+    {
+     "text": "RTOS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "verilog-and-vhdl",
+   "name": "Verilog and VHDL",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "software",
+   "group": "embedded",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "verilog",
+     "caseSensitive": false
+    },
+    {
+     "text": "vhdl",
+     "caseSensitive": false
+    },
+    {
+     "text": "systemverilog",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "sql-server",
+   "name": "SQL Server",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "databases",
+   "status": "proposed",
+   "broader": "sql",
+   "aliases": [
+    {
+     "text": "ms sql",
+     "caseSensitive": false
+    },
+    {
+     "text": "mssql",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "nosql",
+   "name": "NoSQL",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "databases",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "no-sql",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "dbt",
+   "name": "dbt",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "dbt",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "etl",
+   "name": "ETL",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ETL",
+     "caseSensitive": true
+    },
+    {
+     "text": "ELT",
+     "caseSensitive": true
+    },
+    {
+     "text": "data pipelines",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "data-warehousing",
+   "name": "Data Warehousing",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "data warehouse",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "data-governance",
+   "name": "Data Governance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "data-engineering",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "looker",
+   "name": "Looker",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "analytics",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Looker",
+     "caseSensitive": true
+    },
+    {
+     "text": "looker studio",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "spss",
+   "name": "SPSS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "data",
+   "group": "analytics",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "SPSS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "mis-reporting",
+   "name": "MIS Reporting",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "data",
+   "group": "analytics",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "mis reports",
+     "caseSensitive": false
+    },
+    {
+     "text": "MIS report",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "report"
+   ]
+  },
+  {
+   "id": "generative-ai",
+   "name": "Generative AI",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "machine-learning",
+   "aliases": [
+    {
+     "text": "gen ai",
+     "caseSensitive": false
+    },
+    {
+     "text": "genai",
+     "caseSensitive": false
+    },
+    {
+     "text": "gen-ai",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "large-language-models",
+   "name": "Large Language Models",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "generative-ai",
+   "aliases": [
+    {
+     "text": "LLM",
+     "caseSensitive": true
+    },
+    {
+     "text": "LLMs",
+     "caseSensitive": true
+    },
+    {
+     "text": "large language model",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "retrieval-augmented-generation",
+   "name": "Retrieval-Augmented Generation",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "large-language-models",
+   "aliases": [
+    {
+     "text": "RAG",
+     "caseSensitive": true
+    },
+    {
+     "text": "retrieval augmented generation",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "llm",
+    "retriev",
+    "vector"
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI Agents",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "generative-ai",
+   "aliases": [
+    {
+     "text": "agentic ai",
+     "caseSensitive": false
+    },
+    {
+     "text": "agentic workflows",
+     "caseSensitive": false
+    },
+    {
+     "text": "ai agent",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "prompt-engineering",
+   "name": "Prompt Engineering",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "generative-ai",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "langchain",
+   "name": "LangChain",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "ai",
+   "group": "generative-ai",
+   "status": "proposed",
+   "broader": "large-language-models",
+   "aliases": [
+    {
+     "text": "langgraph",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "natural-language-processing",
+   "name": "Natural Language Processing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "proposed",
+   "broader": "machine-learning",
+   "aliases": [
+    {
+     "text": "NLP",
+     "caseSensitive": true
+    },
+    {
+     "text": "natural language processing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "computer-vision",
+   "name": "Computer Vision",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "proposed",
+   "broader": "machine-learning",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "ai",
+   "group": "machine-learning",
+   "status": "proposed",
+   "broader": "machine-learning",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "servicenow",
+   "name": "ServiceNow",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "sharepoint",
+   "name": "SharePoint",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "power-automate",
+   "name": "Power Automate",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "sap-s-4hana",
+   "name": "SAP S/4HANA",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": "sap",
+   "aliases": [
+    {
+     "text": "s4 hana",
+     "caseSensitive": false
+    },
+    {
+     "text": "s/4 hana",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "sap-abap",
+   "name": "SAP ABAP",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": "sap",
+   "aliases": [
+    {
+     "text": "ABAP",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "netsuite",
+   "name": "NetSuite",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "oracle-fusion",
+   "name": "Oracle Fusion",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "enterprise-platforms",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "oracle cloud erp",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "microsoft-office",
+   "name": "Microsoft Office",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "office",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ms office",
+     "caseSensitive": false
+    },
+    {
+     "text": "office 365",
+     "caseSensitive": false
+    },
+    {
+     "text": "microsoft 365",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "powerpoint",
+   "name": "PowerPoint",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "office",
+   "status": "proposed",
+   "broader": "microsoft-office",
+   "aliases": [
+    {
+     "text": "ms powerpoint",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "google-sheets",
+   "name": "Google Sheets",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "business-systems",
+   "group": "office",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "google workspace",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "business-development",
+   "name": "Business Development",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "lead-generation",
+   "name": "Lead Generation",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "lead-generation",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "cold-calling",
+   "name": "Cold Calling",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "cold call",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "inside-sales",
+   "name": "Inside Sales",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "field-sales",
+   "name": "Field Sales",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "b2b-sales",
+   "name": "B2B Sales",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "b2b selling",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "b2c-sales",
+   "name": "B2C Sales",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "channel-sales",
+   "name": "Channel Sales",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "channel partner management",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "key-account-management",
+   "name": "Key Account Management",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": "account-management",
+   "aliases": [
+    {
+     "text": "key accounts",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "account-management",
+   "name": "Account Management",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Account Management",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "solution-selling",
+   "name": "Solution Selling",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "consultative selling",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "pre-sales",
+   "name": "Pre-Sales",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "sales",
+   "group": "selling",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "presales",
+     "caseSensitive": false
+    },
+    {
+     "text": "pre sales",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "crm",
+   "name": "CRM",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "sales",
+   "group": "tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CRM",
+     "caseSensitive": true
+    },
+    {
+     "text": "customer relationship management",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hubspot",
+   "name": "HubSpot",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "sales",
+   "group": "tools",
+   "status": "proposed",
+   "broader": "crm",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "zoho-crm",
+   "name": "Zoho CRM",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "sales",
+   "group": "tools",
+   "status": "proposed",
+   "broader": "crm",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "performance-marketing",
+   "name": "Performance Marketing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": "digital-marketing",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "social-media-marketing",
+   "name": "Social Media Marketing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": "digital-marketing",
+   "aliases": [
+    {
+     "text": "social media management",
+     "caseSensitive": false
+    },
+    {
+     "text": "social media strategy",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "email-marketing",
+   "name": "Email Marketing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": "digital-marketing",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "google-ads",
+   "name": "Google Ads",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": "performance-marketing",
+   "aliases": [
+    {
+     "text": "google adwords",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "meta-ads",
+   "name": "Meta Ads",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": "performance-marketing",
+   "aliases": [
+    {
+     "text": "facebook ads",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "google-analytics",
+   "name": "Google Analytics",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "marketing",
+   "group": "digital",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GA4",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "content-writing",
+   "name": "Content Writing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "content creation",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "copywriting",
+   "name": "Copywriting",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": "content-writing",
+   "aliases": [
+    {
+     "text": "copy writing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "brand-management",
+   "name": "Brand Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "market-research",
+   "name": "Market Research",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "product-marketing",
+   "name": "Product Marketing",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "event-management",
+   "name": "Event Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "marketing",
+   "group": "content-and-brand",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "talent-acquisition",
+   "name": "Talent Acquisition",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "recruiting",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "recruitment",
+     "caseSensitive": false
+    },
+    {
+     "text": "recruiting",
+     "caseSensitive": false
+    },
+    {
+     "text": "end-to-end hiring",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "sourcing",
+    "candidate",
+    "hiring"
+   ]
+  },
+  {
+   "id": "candidate-sourcing",
+   "name": "Candidate Sourcing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "recruiting",
+   "status": "proposed",
+   "broader": "talent-acquisition",
+   "aliases": [
+    {
+     "text": "sourcing candidates",
+     "caseSensitive": false
+    },
+    {
+     "text": "talent sourcing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "payroll",
+   "name": "Payroll",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Payroll",
+     "caseSensitive": true
+    },
+    {
+     "text": "payroll processing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "process",
+    "salary",
+    "statutory",
+    "hr"
+   ]
+  },
+  {
+   "id": "employee-engagement",
+   "name": "Employee Engagement",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "employee-relations",
+   "name": "Employee Relations",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "performance-management-system",
+   "name": "Performance Management System",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "PMS",
+     "caseSensitive": true
+    },
+    {
+     "text": "performance appraisal",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "appraisal",
+    "employee"
+   ]
+  },
+  {
+   "id": "learning-and-development",
+   "name": "Learning and Development",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "L&D",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hris",
+   "name": "HRIS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "HRIS",
+     "caseSensitive": true
+    },
+    {
+     "text": "HRMS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "statutory-compliance",
+   "name": "Statutory Compliance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hr",
+   "group": "operations",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "labour law",
+     "caseSensitive": false
+    },
+    {
+     "text": "labor law",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "accounting",
+   "name": "Accounting",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "book keeping",
+     "caseSensitive": false
+    },
+    {
+     "text": "bookkeeping",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "accounts-payable",
+   "name": "Accounts Payable",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "account payable",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "accounts-receivable",
+   "name": "Accounts Receivable",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "account receivable",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "reconciliation",
+   "name": "Reconciliation",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "reconciliations",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "account",
+    "bank",
+    "ledger",
+    "financial",
+    "payment"
+   ]
+  },
+  {
+   "id": "record-to-report",
+   "name": "Record to Report",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "R2R",
+     "caseSensitive": true
+    },
+    {
+     "text": "RTR",
+     "caseSensitive": true
+    },
+    {
+     "text": "record to report",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "ledger",
+    "close",
+    "account",
+    "journal"
+   ]
+  },
+  {
+   "id": "general-ledger",
+   "name": "General Ledger",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "ifrs",
+   "name": "IFRS",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [
+    {
+     "text": "IFRS",
+     "caseSensitive": true
+    },
+    {
+     "text": "ind as",
+     "caseSensitive": false
+    },
+    {
+     "text": "Ind AS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "us-gaap",
+   "name": "US GAAP",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "accounting",
+   "status": "proposed",
+   "broader": "accounting",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "gst",
+   "name": "GST",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "tax-and-audit",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GST",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "tds",
+   "name": "TDS",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "tax-and-audit",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "TDS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "tax",
+    "gst",
+    "tally",
+    "account"
+   ]
+  },
+  {
+   "id": "taxation",
+   "name": "Taxation",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "tax-and-audit",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "direct tax",
+     "caseSensitive": false
+    },
+    {
+     "text": "indirect tax",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "internal-audit",
+   "name": "Internal Audit",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "tax-and-audit",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "statutory audit",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "sox-compliance",
+   "name": "SOX Compliance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "tax-and-audit",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "SOX",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "financial-analysis",
+   "name": "Financial Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "financial-planning-and-analysis",
+   "name": "Financial Planning and Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": "financial-analysis",
+   "aliases": [
+    {
+     "text": "FP&A",
+     "caseSensitive": true
+    },
+    {
+     "text": "financial planning and analysis",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "budgeting",
+   "name": "Budgeting",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "forecasting",
+   "name": "Forecasting",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": [
+    "financ",
+    "budget",
+    "revenue",
+    "sales",
+    "demand"
+   ]
+  },
+  {
+   "id": "kyc-and-aml",
+   "name": "KYC and AML",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "KYC",
+     "caseSensitive": true
+    },
+    {
+     "text": "AML",
+     "caseSensitive": true
+    },
+    {
+     "text": "anti-money laundering",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "underwriting",
+   "name": "Underwriting",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "finance",
+   "group": "analysis",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "tally",
+   "name": "Tally",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "finance",
+   "group": "systems",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Tally",
+     "caseSensitive": true
+    },
+    {
+     "text": "tally erp",
+     "caseSensitive": false
+    },
+    {
+     "text": "tally prime",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "erp",
+    "account",
+    "gst",
+    "prime"
+   ]
+  },
+  {
+   "id": "chartered-accountant",
+   "name": "Chartered Accountant",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "finance",
+   "group": "certifications",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "chartered accountancy",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "supply-chain-management",
+   "name": "Supply Chain Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "supply chain",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "management",
+    "planning",
+    "logistics",
+    "procurement"
+   ]
+  },
+  {
+   "id": "procurement",
+   "name": "Procurement",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": "supply-chain-management",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "logistics",
+   "name": "Logistics",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": "supply-chain-management",
+   "aliases": [],
+   "needsNearby": [
+    "warehouse",
+    "supply",
+    "transport",
+    "shipment"
+   ]
+  },
+  {
+   "id": "inventory-management",
+   "name": "Inventory Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": "supply-chain-management",
+   "aliases": [
+    {
+     "text": "inventory control",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "warehouse-management",
+   "name": "Warehouse Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": "supply-chain-management",
+   "aliases": [
+    {
+     "text": "warehousing operations",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "vendor-management",
+   "name": "Vendor Management",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "supply-chain",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "root-cause-analysis",
+   "name": "Root Cause Analysis",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "process",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "root-cause analysis",
+     "caseSensitive": false
+    },
+    {
+     "text": "RCA",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "process-improvement",
+   "name": "Process Improvement",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "process",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "continuous improvement",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "lean-manufacturing",
+   "name": "Lean Manufacturing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "process",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "lean principles",
+     "caseSensitive": false
+    },
+    {
+     "text": "lean methodology",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "kaizen",
+   "name": "Kaizen",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "process",
+   "status": "proposed",
+   "broader": "lean-manufacturing",
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "data-entry",
+   "name": "Data Entry",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "operations",
+   "group": "process",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "customer-service",
+   "name": "Customer Service",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "customer-support",
+   "group": "service",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "customer support",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "customer-success",
+   "name": "Customer Success",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "customer-support",
+   "group": "service",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "bpo-voice-process",
+   "name": "BPO Voice Process",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "customer-support",
+   "group": "service",
+   "status": "proposed",
+   "broader": "customer-service",
+   "aliases": [
+    {
+     "text": "voice process",
+     "caseSensitive": false
+    },
+    {
+     "text": "international voice",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "zendesk",
+   "name": "Zendesk",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "customer-support",
+   "group": "tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "freshdesk",
+   "name": "Freshdesk",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "customer-support",
+   "group": "tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "autocad",
+   "name": "AutoCAD",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "auto cad",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "solidworks",
+   "name": "SolidWorks",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "solid works",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "catia",
+   "name": "CATIA",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CATIA",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "revit",
+   "name": "Revit",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "staad-pro",
+   "name": "STAAD Pro",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "staad.pro",
+     "caseSensitive": false
+    },
+    {
+     "text": "STAAD",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "creo",
+   "name": "Creo",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "design-tools",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Creo",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "plc-programming",
+   "name": "PLC Programming",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "electrical-and-automation",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "PLC",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "scada",
+    "automation",
+    "hmi",
+    "control",
+    "vfd"
+   ]
+  },
+  {
+   "id": "scada",
+   "name": "SCADA",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "engineering",
+   "group": "electrical-and-automation",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "SCADA",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hvac",
+   "name": "HVAC",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "electrical-and-automation",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "HVAC",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "quality-control",
+   "name": "Quality Control",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "quality-and-safety",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "QA/QC",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "environment-health-and-safety",
+   "name": "Environment Health and Safety",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "quality-and-safety",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "EHS",
+     "caseSensitive": true
+    },
+    {
+     "text": "HSE",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "iso-9001",
+   "name": "ISO 9001",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "quality-and-safety",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "iso9001",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "gmp",
+   "name": "GMP",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "quality-and-safety",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GMP",
+     "caseSensitive": true
+    },
+    {
+     "text": "good manufacturing practice",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "preventive-maintenance",
+   "name": "Preventive Maintenance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "engineering",
+   "group": "quality-and-safety",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "patient-care",
+   "name": "Patient Care",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "nursing-qualification",
+   "name": "Nursing Qualification",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GNM",
+     "caseSensitive": true
+    },
+    {
+     "text": "b.sc nursing",
+     "caseSensitive": false
+    },
+    {
+     "text": "bsc nursing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "mbbs",
+   "name": "MBBS",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "MBBS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "bls-and-acls",
+   "name": "BLS and ACLS",
+   "type": "certification",
+   "legacyCategory": "certification",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "BLS",
+     "caseSensitive": true
+    },
+    {
+     "text": "ACLS",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "life support",
+    "nurs",
+    "icu",
+    "certif"
+   ]
+  },
+  {
+   "id": "dialysis-care",
+   "name": "Dialysis Care",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "dialysis",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "critical-care",
+   "name": "Critical Care",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "clinical",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ICU",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "nurs",
+    "patient"
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "name": "Pharmacy",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "b.pharm",
+     "caseSensitive": false
+    },
+    {
+     "text": "d.pharm",
+     "caseSensitive": false
+    },
+    {
+     "text": "B.Pharm",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "radiography",
+   "name": "Radiography",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "radiology",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "physiotherapy",
+   "name": "Physiotherapy",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "medical-coding",
+   "name": "Medical Coding",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "CPC",
+     "caseSensitive": true
+    },
+    {
+     "text": "icd-10",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "medical",
+    "coding",
+    "icd"
+   ]
+  },
+  {
+   "id": "medical-billing",
+   "name": "Medical Billing",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "revenue cycle management",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "clinical-research",
+   "name": "Clinical Research",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "clinical trials",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "pharmacovigilance",
+   "name": "Pharmacovigilance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "hipaa",
+   "name": "HIPAA",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "healthcare",
+   "group": "allied",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "HIPAA",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "ui-ux-design",
+   "name": "UI/UX Design",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "design",
+   "group": "ui-ux",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "ui/ux",
+     "caseSensitive": false
+    },
+    {
+     "text": "ux/ui",
+     "caseSensitive": false
+    },
+    {
+     "text": "user experience design",
+     "caseSensitive": false
+    },
+    {
+     "text": "ux design",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "wireframing-and-prototyping",
+   "name": "Wireframing and Prototyping",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "design",
+   "group": "ui-ux",
+   "status": "proposed",
+   "broader": "ui-ux-design",
+   "aliases": [
+    {
+     "text": "wireframes",
+     "caseSensitive": false
+    },
+    {
+     "text": "wireframing",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "adobe-photoshop",
+   "name": "Adobe Photoshop",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "photoshop",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "adobe-illustrator",
+   "name": "Adobe Illustrator",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Illustrator",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "photoshop",
+    "adobe",
+    "figma",
+    "design"
+   ]
+  },
+  {
+   "id": "premiere-pro",
+   "name": "Premiere Pro",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "after-effects",
+   "name": "After Effects",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "After Effects",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Canva",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "video-editing",
+   "name": "Video Editing",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "design",
+   "group": "graphics-and-video",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "front-office-operations",
+   "name": "Front Office Operations",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "front-and-guest",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "front desk",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": [
+    "hotel",
+    "guest",
+    "reception",
+    "check-in"
+   ]
+  },
+  {
+   "id": "guest-relations",
+   "name": "Guest Relations",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "front-and-guest",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "guest service",
+     "caseSensitive": false
+    },
+    {
+     "text": "guest experience",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "opera-pms",
+   "name": "Opera PMS",
+   "type": "tool",
+   "legacyCategory": "technology",
+   "family": "hospitality",
+   "group": "front-and-guest",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Opera PMS",
+     "caseSensitive": true
+    },
+    {
+     "text": "opera property management",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "housekeeping",
+   "name": "Housekeeping",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "rooms-and-food",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "food-safety",
+   "name": "Food Safety",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "rooms-and-food",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "HACCP",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "food-and-beverage-service",
+   "name": "Food and Beverage Service",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "rooms-and-food",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "f&b service",
+     "caseSensitive": false
+    },
+    {
+     "text": "food & beverage service",
+     "caseSensitive": false
+    },
+    {
+     "text": "food and beverage operations",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "culinary-skills",
+   "name": "Culinary Skills",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "rooms-and-food",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "culinary",
+     "caseSensitive": false
+    },
+    {
+     "text": "cooking techniques",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "mixology",
+   "name": "Mixology",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "rooms-and-food",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "bartending",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "visual-merchandising",
+   "name": "Visual Merchandising",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "retail",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "retail-operations",
+   "name": "Retail Operations",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "hospitality",
+   "group": "retail",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "store operations",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "curriculum-development",
+   "name": "Curriculum Development",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "education",
+   "group": "teaching",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "curriculum design",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "lesson-planning",
+   "name": "Lesson Planning",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "education",
+   "group": "teaching",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "lesson plan",
+     "caseSensitive": false
+    },
+    {
+     "text": "lesson plans",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "student-counselling",
+   "name": "Student Counselling",
+   "type": "technical_skill",
+   "legacyCategory": "hardSkill",
+   "family": "education",
+   "group": "teaching",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "academic counselling",
+     "caseSensitive": false
+    },
+    {
+     "text": "student counseling",
+     "caseSensitive": false
+    },
+    {
+     "text": "academic counseling",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "contract-drafting",
+   "name": "Contract Drafting",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "legal",
+   "group": "legal-and-compliance",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "drafting contracts",
+     "caseSensitive": false
+    },
+    {
+     "text": "contract review",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "litigation",
+   "name": "Litigation",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "legal",
+   "group": "legal-and-compliance",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "data-privacy",
+   "name": "Data Privacy",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "legal",
+   "group": "legal-and-compliance",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "GDPR",
+     "caseSensitive": true
+    },
+    {
+     "text": "data protection",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "regulatory-compliance",
+   "name": "Regulatory Compliance",
+   "type": "domain_knowledge",
+   "legacyCategory": "hardSkill",
+   "family": "legal",
+   "group": "legal-and-compliance",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [],
+   "needsNearby": []
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "type": "spoken_language",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "languages",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "fluent in english",
+     "caseSensitive": false
+    },
+    {
+     "text": "english communication",
+     "caseSensitive": false
+    },
+    {
+     "text": "spoken english",
+     "caseSensitive": false
+    },
+    {
+     "text": "written english",
+     "caseSensitive": false
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "hindi",
+   "name": "Hindi",
+   "type": "spoken_language",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "languages",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Hindi",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": []
+  },
+  {
+   "id": "japanese",
+   "name": "Japanese",
+   "type": "spoken_language",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "languages",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "Japanese",
+     "caseSensitive": true
+    },
+    {
+     "text": "JLPT",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "language",
+    "fluen",
+    "jlpt",
+    "speak"
+   ]
+  },
+  {
+   "id": "german",
+   "name": "German",
+   "type": "spoken_language",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "languages",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "German",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "language",
+    "fluen",
+    "speak"
+   ]
+  },
+  {
+   "id": "french",
+   "name": "French",
+   "type": "spoken_language",
+   "legacyCategory": "hardSkill",
+   "family": "cross-functional",
+   "group": "languages",
+   "status": "proposed",
+   "broader": null,
+   "aliases": [
+    {
+     "text": "French",
+     "caseSensitive": true
+    }
+   ],
+   "needsNearby": [
+    "language",
+    "fluen",
+    "speak"
+   ]
+  }
+ ]
+}
