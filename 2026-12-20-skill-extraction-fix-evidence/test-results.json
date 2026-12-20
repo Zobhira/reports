@@ -1,0 +1,5 @@
+{
+ "commit": "a6228cc (local branch fix/skill-extraction in the code repository, not pushed or merged)",
+ "typecheck": "pass (admin, api, ats, database)",
+ "tests": { "ats": "315/315", "database": "2/2", "api": "20/20" }
+}
