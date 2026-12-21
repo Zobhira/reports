@@ -1,6 +1,6 @@
 # Dashboard counts open the Jobs page with filters
 
-2026-12-21. Branch `feat/dashboard-links`, built on main `61d2e5a`. **Local only: not pushed or merged.** Admin app only; no API, extraction, schema, collection, scheduling or deployment change.
+2026-12-21. Branch `feat/dashboard-links`, built on main `61d2e5a`. **Approved, pushed and merged:** merge commit **`1cd06590f3769cb9310578b3706f77ec984f8c86`** is the remote main (local and remote verified equal). Before merging, on the branch: ATS 483, database 2, API 36 tests, typecheck and the admin build all passed. Admin app only; no API, extraction, schema, collection, scheduling or deployment change.
 
 ## What changed
 
@@ -34,6 +34,23 @@ Reuse: `StatTile` and `BarRow` (the shared Dashboard components) take an optiona
 - No page errors or console errors (apart from the favicon request). Verified "unclear + fresher + no description = 0" against the API: 94 unclear fresher jobs, none carry the marker.
 - **Tests:** ATS 483, database 2, API 36 pass; **typecheck and admin build pass** (build output removed). The servers I started were stopped. Nothing was written to the database.
 
-## For your decision
+## Open issue: Neon list-query latency (observed, not yet investigated)
 
-Push and merge `feat/dashboard-links`?
+While testing this change, the stored jobs list endpoint was slow on the Neon development database, while it had been fast earlier the same day:
+
+| When | Call | Time |
+|---|---|---|
+| Earlier (Jobs page and runs/registry tests) | `/admin/stored-jobs?limit=50` | about 0.5 s |
+| Earlier | `/admin/stored-jobs/summary` | about 2.3 s |
+| During this test | `/admin/stored-jobs?limit=50&eligibility=unclear` | 5.7 s |
+| During this test | `/admin/stored-jobs?limit=50`, three repeats | 9.1, 7.2, 7.5 s (one earlier call 18 s) |
+| After a 45 s pause | same, three repeats | 4.6, 8.9, 5.9 s |
+| During this test | `/companies?limit=1` (same database, simple query) | 0.6 s |
+
+What I checked: the only node processes running were the API and admin servers I had started, so nothing of mine was loading the database. The slow calls returned correct data (200), so this is time, not errors. Earlier in the day Neon also had intermittent "can't reach database server" episodes, cause undetermined.
+
+Not established (hypotheses only, to test later): the list endpoint runs a count of all matching rows on every request next to the page query; the Neon free-tier compute may be starting up or throttled after idle periods; network distance; the table is larger than earlier in the day (it is not: 24,404 jobs both times). Suggested later steps, when you want them: time the page query and the count separately, check Neon's own query statistics, and compare a few times of day. No change was made.
+
+## Next (not started)
+
+Waiting for your instructions.
