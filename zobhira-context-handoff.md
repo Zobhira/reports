@@ -28,7 +28,7 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 
 | Branch | State |
 |---|---|
-| `main` (`d36765b`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix and the timeout retry and stored source countries. The API still fetches jobs live |
+| `main` (`4432043`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix and the timeout retry and stored source countries. The API still fetches jobs live |
 | `feat/job-storage-phase1`, `fix/oracle-shortfall`, `fix/apply-links`, `fix/collection-retry`, `fix/eligibility-evidence` | Merged |
 | `feat/experience-step2b1` | Superseded; never merge |
 
@@ -41,7 +41,7 @@ The Neon development database has the migration `20261221000000_jobs` applied an
 ## Verified results
 
 - 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests on `main`: ATS 460, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
+- Tests on `main`: ATS 475, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
 - Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
 
 ## How to run
@@ -64,9 +64,9 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 - Timeout retry merged: temporary timeouts and dropped connections are retried at most twice in the shared HTTP client (see `2026-12-21-collection-retry-merge.md`); permanent errors are not retried. The HighLevel timeout in that run is resolved.
 - Source countries are now stored (`jobs.countries`, migration `20261221120000_job_countries`, applied to the development database, NOT yet to any production database). Verdicts reproduce from stored fields for all 2,394 jobs; no eligibility changes (see `2026-12-21-eligibility-evidence-merge.md`). The development database holds 2,394 jobs from 33 companies; migrations applied: baseline, jobs, job_countries.
 - Full manual collection of all 738 active non-Workday companies into the development database, run twice (see `2026-12-21-full-collection.md` and the per-company CSV): 24,341 jobs from 623 companies (20,188 eligible, 4,153 unclear), 275 MB, 31.8 and 29.4 min. Repeat created 0 and changed no eligibility. No critical issue. 14 companies return 404 (stale boards, not removed). 3 Oracle boards stay incomplete. Closing, deletion, scheduling and the public API untouched. Assumed storage limit 500 MB (the real limit is not known); about 225 MB headroom remains.
-- Stale boards: **merged**, remote main = `d36765b1633202659ca772e4249c25e4dc537230` (branch `fix/stale-registry-boards`; see `2026-12-21-stale-registry-boards.md`). Of the 14 companies with 404s: 5 moved to new Ashby boards (Cribl mapping not independently confirmed; Verge Genomics renamed Verge Labs), 9 disabled with the reason kept (incl. Instabase, whose feed is unreadable). Tempo Energy and Tempo.io stay separate. Neon: 24,377 jobs, 275.6 MB, no failing active companies. Applied to the development database only; production still needs `npm run registry:correct -w @zobhira/ats -- --write`. Tests ATS 460, database 2, API 20.
+- Stale boards: **merged**, remote main = `d36765b1633202659ca772e4249c25e4dc537230` (branch `fix/stale-registry-boards`; see `2026-12-21-stale-registry-boards.md`). Of the 14 companies with 404s: 5 moved to new Ashby boards (Cribl mapping not independently confirmed; Verge Genomics renamed Verge Labs), 9 disabled with the reason kept (incl. Instabase, whose feed is unreadable). Tempo Energy and Tempo.io stay separate. Neon: 24,377 jobs, 275.6 MB, no failing active companies. Applied to the development database only; production still needs `npm run registry:correct -w @zobhira/ats -- --write`. Tests ATS 475, database 2, API 20.
 - Oracle missing descriptions (read-only audit, `2026-12-21-oracle-missing-descriptions.md`): 2,526 Oracle jobs (30%; 2,373 of them Aster DM Healthcare) have no description because the employer left the fields empty; every public Oracle resource, detail variant and child resource returns them empty, confirmed by a live re-check of 34 jobs. Only identical company boilerplate is filled (not usable). Nothing is lost by the connector. Options A to F listed in the report; no code or data changed; awaiting approval.
-- NO_DESCRIPTION_FROM_SOURCE marker (Option B; branch `feat/no-description-marker`, `b46557f`, local only; see `2026-12-21-no-description-marker.md`): new column `jobs.quality_flags` + migration `20261221180000_job_quality_flags` (NOT applied to Neon or production, awaiting approval), rule in `normalize/quality.ts`, set at collection and by `npm run quality:backfill`. Read-only run on Neon: 2,730 of 24,377 jobs would be marked (Oracle 2,584, Aster 2,410). Tests ATS 475, database 2, API 20.
+- NO_DESCRIPTION_FROM_SOURCE marker (Option B): **merged**, remote main = `443204307255339d1010f2a651b3750b1eadb200` (see `2026-12-21-no-description-marker.md`). Column `jobs.quality_flags` + migration `20261221180000_job_quality_flags` **applied to Neon dev, NOT production**; backfill run on Neon (2,730 of 24,377 marked: Oracle 2,584, Aster 2,410), repeat 0 changes, every other field fingerprint-identical. Neon now 24,391 jobs, 263 MB. Production needs the migration plus `npm run quality:backfill -w @zobhira/ats -- --write`. Tests ATS 475, database 2, API 20.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.

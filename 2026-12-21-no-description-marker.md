@@ -1,4 +1,4 @@
-# NO_DESCRIPTION_FROM_SOURCE quality marker (Option B)
+# NO_DESCRIPTION_FROM_SOURCE quality marker (Option B): merged
 
 2026-12-21. Branch `feat/no-description-marker`, commit `b46557f`, **local only: not pushed, not merged, and the migration is not applied to Neon.** No Aster title parsing, scraping, scheduling or deployment.
 
@@ -49,9 +49,18 @@ Because the migration is not applied, I ran the exact rule over the stored title
 
 ATS 475 (new: the rule, 6 job-store cases, 2 backfill cases), database 2, API 20; typecheck passes. New cases cover: empty, placeholder and title-only bodies; boilerplate stays in raw only; collecting again changes nothing; gain and loss of the marker; quiet fix of a stored job (nothing else changes, not counted as an update); a dry run writes nothing; backfill dry run, write, and repeat.
 
-## Before it can be used
+## Applied on Neon (approved) and verified
 
-1. **Approve push and merge** of `b46557f`.
-2. **Apply the migration to Neon** (needs your approval; I have not). Until it is applied, anything on this branch that reads jobs from Neon (collection, audit tools) fails with "column quality_flags does not exist". Main is unaffected.
-3. Then run the backfill once (dry run first), and later collections keep it current.
-4. The production database needs the same migration and backfill before the new code runs there.
+1. **Migration `20261221180000_job_quality_flags` applied** to the development database.
+2. **Backfill:** dry run said 24,377 jobs, 2,730 would be marked (identical to the earlier read-only run); `--write` marked 2,730; a second `--write` changed 0. Oracle 2,584 (Aster 2,410), Keka 85, SmartRecruiters 53, Breezy 5, Lever 3. Of the 2,730, 2,722 are eligible and 8 unclear. No job has more than one marker.
+3. **Nothing else changed:** I fingerprinted every job (eligibility, skills, experience level, content and fingerprints, timestamps, and all 24,529 experience-requirement rows) before and after the backfill. All five fingerprints and the requirements fingerprint are **identical**; only the marker column differs. `updated_at` was not touched.
+4. **Collection keeps it stable:** collecting five companies with marked jobs (eClerx, DP World, Vertiv, Turno, Dr. B. Lal) gave 0 updated and 780 unchanged, and left the existing markers as they were. It also created 14 new jobs those employers had posted since the last run (one new job carries the marker, so 2,731 of 24,391 jobs are marked now). That collection was an extra check I ran; the new jobs are ordinary new postings.
+5. **Tests on the branch before merging:** ATS 475, database 2, API 20; typecheck passes.
+6. **Neon size:** 263 MB.
+
+A Neon connection problem (“Can’t reach database server”) interrupted the run for a while: the first dry run and a read-only snapshot hung. I stopped those two read-only processes and retried; once the connection was back, everything ran in about a minute each. Cause not determined (a pause or limit on the free tier, or a network issue).
+
+## Still to do
+
+- **Production database:** needs the same migration, then `npm run quality:backfill -w @zobhira/ats -- --write`, before the new code runs there. Not done; no deployment.
+- Admin Dashboard reports can now count and filter on the marker (query above).
