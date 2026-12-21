@@ -1,7 +1,7 @@
 # Job Quality Gate, stage 1: pure functions, tests and read-only dry run
 
 Date: 2026-12-22
-Code: branch `feat/quality-gate-stage1`, commit `9f8cc17`, on top of main `bc3467a`. **Committed locally only. Not pushed, not merged.**
+Code: branch `feat/quality-gate-stage1`, commit `9f8cc17`. **Approved by the owner for Stage 1 only, pushed and merged into main as `d3ce9b494a43bfae645afd91e3ace6613da6f1cd` (local = remote).** See section 9.
 Scope kept: no migration, no database row written, no public visibility change, no closing, no UI, no collection.
 
 ## 1. What was built
@@ -160,3 +160,9 @@ Not unit tested: the dry-run command itself (it is a reporting wrapper; its outp
 ## 8. Not done
 
 No push, no merge, no migration, no database write, no UI, no scheduling, no closing, no collection. The comparison scripts are scratch files on this machine and not part of the commit.
+
+## 9. Approval and merge
+
+Owner decisions on this stage: visible-text description length is kept; the 15% meaningful-content threshold is kept; **the meaningful-content check is provisional**. It is not to be used to delete jobs or for any automatic closing, and nothing in the code does either (the gate only reports a reason; no function in this stage writes to the database). Stage 2, a `job_quality` table, public visibility changes and other features were not started.
+
+Checks on branch `feat/quality-gate-stage1` (`9f8cc17`) before merging, rerun: ATS 545 pass, API 46 pass, database 2 pass, typecheck exit 0. The branch was one commit on top of main `bc3467a`, so it merged without conflict. Merge commit `d3ce9b4` (no fast-forward, like earlier merges). The merged tree hash `ba16bb6` equals the tested branch tree, so the results above apply to main. Pushed main and the branch; `git ls-remote` main equals local main: `d3ce9b494a43bfae645afd91e3ace6613da6f1cd`.
