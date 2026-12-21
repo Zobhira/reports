@@ -32,7 +32,7 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 | `feat/job-storage-phase1`, `fix/oracle-shortfall`, `fix/apply-links`, `fix/collection-retry`, `fix/eligibility-evidence` | Merged |
 | `feat/experience-step2b1` | Superseded; never merge |
 
-Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`, `2026-12-21-apply-links.md`, `2026-12-21-collection-retry-merge.md`, `2026-12-21-eligibility-evidence-merge.md`.
+Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`, `2026-12-21-apply-links.md`, `2026-12-21-collection-retry-merge.md`, `2026-12-21-eligibility-evidence-merge.md`. Collection report: `2026-12-21-full-collection.md`.
 
 ## Database state
 
@@ -63,6 +63,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 - Thirty-company controlled collection into the development database (see `2026-12-21-thirty-company-collection.md`): 843 -> 2,394 jobs (33 companies), 3 runs of 55/42/44 s, third run wrote nothing (idempotent), no critical issue. One transient timeout (HighLevel) recovered next run. Database 19.3 -> 50.0 MB (about 20 KB a job). Closing still off; no code changed.
 - Timeout retry merged: temporary timeouts and dropped connections are retried at most twice in the shared HTTP client (see `2026-12-21-collection-retry-merge.md`); permanent errors are not retried. The HighLevel timeout in that run is resolved.
 - Source countries are now stored (`jobs.countries`, migration `20261221120000_job_countries`, applied to the development database, NOT yet to any production database). Verdicts reproduce from stored fields for all 2,394 jobs; no eligibility changes (see `2026-12-21-eligibility-evidence-merge.md`). The development database holds 2,394 jobs from 33 companies; migrations applied: baseline, jobs, job_countries.
+- Full manual collection of all 738 active non-Workday companies into the development database, run twice (see `2026-12-21-full-collection.md` and the per-company CSV): 24,341 jobs from 623 companies (20,188 eligible, 4,153 unclear), 275 MB, 31.8 and 29.4 min. Repeat created 0 and changed no eligibility. No critical issue. 14 companies return 404 (stale boards, not removed). 3 Oracle boards stay incomplete. Closing, deletion, scheduling and the public API untouched. Assumed storage limit 500 MB (the real limit is not known); about 225 MB headroom remains.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.
