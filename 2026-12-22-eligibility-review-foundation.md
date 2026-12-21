@@ -1,6 +1,6 @@
 # Eligibility Review foundation
 
-2026-12-22. Branch `feat/eligibility-review` (commit `23719c8`), built on main `142cf0d`. **Local only: not pushed or merged.** No collection logic, extraction, public endpoint or admin page changed. One additive migration, applied to the Neon development database only.
+2026-12-22. Branch `feat/eligibility-review` (commit `23719c8`), built on main `142cf0d`. **Approved, pushed and merged:** merge commit **`6d52e04f31057227958860d6abad5098193fd2f6`** is the remote main (local and remote verified equal). Before merging, the branch contents were checked (9 files: review code, the migration and tests; no public, collection or live-endpoint code touched) and ATS 484, database 2, API 44 tests, typecheck and the admin build all passed. Human decisions stay separate from automatic eligibility, public visibility is unchanged and no authentication was added. No collection logic, extraction, public endpoint or admin page changed. One additive migration, applied to the Neon development database only.
 
 ## What was built
 
@@ -37,6 +37,6 @@
 - The production database does not have this migration (nor the earlier ones; unchanged open item).
 - No admin page yet: the API is the foundation only.
 
-## For your decision
+## Next (not started)
 
-Push and merge `feat/eligibility-review` (`23719c8`)? Not started, awaiting approval: a review page in the Admin Panel, and the override policy (when, if ever, a decision should change what the public sees).
+Waiting for your instructions. Not started: the Review UI, the override policy, authentication.
