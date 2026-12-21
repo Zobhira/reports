@@ -1,10 +1,10 @@
-# The 14 companies that returned 404 in both full collection runs
+# The 14 companies that returned 404 in both full collection runs: merged
 
-2026-12-21. Branch `fix/stale-registry-boards`, commit `3e69acf`, **local only, not pushed or merged**. Extraction rules, job closing and stored jobs are untouched. Workday stays excluded.
+2026-12-21. **Merged into main and pushed.** Branch `fix/stale-registry-boards` (`3e69acf`, `3ff9c2f`); merge commit **`d36765b1633202659ca772e4249c25e4dc537230`**, which is the remote main. Extraction rules, job closing and stored jobs are untouched. Workday stays excluded.
 
 ## Result in one line
 
-Each of the 14 was checked against the company's careers page and the provider's public job-board API. **Five had moved to a new Ashby board** and now collect (36 jobs). **Eight have no board we can read** and are switched off. **One (Instabase) is left as it was** for your decision.
+Each of the 14 was checked against the company's careers page and the provider's public job-board API. **Five had moved to a new Ashby board** and now collect (36 jobs). **Eight have no board we can read** and are switched off. **One (Instabase) is now disabled too** (approved adjustment).
 
 ## What I found
 
@@ -12,9 +12,9 @@ Each of the 14 was checked against the company's careers page and the provider's
 |---|---|---|---|
 | Amplitude | Greenhouse | Careers page links to its Ashby board (49 jobs) | Moved to Ashby |
 | Apollo.io | Greenhouse | Careers page links to its Ashby board (29 jobs) | Moved to Ashby |
-| Cribl | Greenhouse | Ashby board with 66 jobs, all 66 describing Cribl products. The careers page does not show the link, so this is the weakest of the five | Moved to Ashby |
+| Cribl | Greenhouse | Ashby board with 66 jobs, all 66 describing Cribl products. **Not independently confirmed: the official careers page does not link to this board** (also recorded in the code) | Moved to Ashby |
 | Tempo | Ashby `tempo` | Careers page at tempo.io links to Ashby `tempo-io` (11 jobs) | Token corrected |
-| Verge Genomics | Ashby `verge-genomics` | Website now redirects to vergelabs.com, whose careers page links to Ashby `verge-labs` (1 job, not open to India) | Token corrected |
+| Verge Genomics | Ashby `verge-genomics` | Website now redirects to vergelabs.com, whose careers page links to Ashby `verge-labs` (1 job, not open to India) | Token corrected, **renamed Verge Labs** (same id and history) |
 | Dispatch | Greenhouse | Same company is already collected from its Ashby board (entry 391) | Disabled (duplicate) |
 | Postman | Greenhouse | Careers page now uses Workday | Disabled (Workday excluded) |
 | Udemy | Greenhouse | The only board left, `udemybedi`, lists no jobs | Disabled |
@@ -23,7 +23,7 @@ Each of the 14 was checked against the company's careers page and the provider's
 | Finvest | Ashby | No board on any supported provider found | Disabled |
 | Solva | Ashby | Website is a parked domain | Disabled |
 | Valve | Personio | Lists jobs on its own site | Disabled |
-| **Instabase** | Greenhouse | The board exists publicly, but its job-feed address returns 404, so we cannot read it without scraping | **Left active, failing** |
+| Instabase | Greenhouse | The board exists publicly, but its job-feed address returns 404, so we cannot read it without scraping, which we do not do | Disabled (approved), record and history kept |
 
 How I checked: careers pages fetched with our crawler's identity, the provider job-board APIs (Ashby, Greenhouse, Lever, Workable, SmartRecruiters and others, one polite request each), and web searches for companies with no visible link. No scraping and no guessed URLs: a new address was used only if the company's own page linked to it or its jobs clearly named the company.
 
@@ -60,3 +60,14 @@ ATS 459 (5 new), database 2, API 20; typecheck passes. The new tests cover: a mo
 3. **Verge Genomics** is now Verge Labs with one job; keep the name as it is?
 4. **Production** registry: run the same correction there when you next deploy?
 5. Side finding: the Greenhouse entry named "Tempo" (collecting fine) is Tempo Energy, a different company from tempo.io. Both are named "Tempo" in the registry.
+
+## Final adjustments (approved) and merge
+
+1. **Instabase disabled**, record and run history kept, reason saved; no scraping.
+2. **Verge Genomics renamed Verge Labs**, same company id and history (slug now `ashby-verge-labs`).
+3. **Cribl** stays on Ashby; the code and this report state the careers-page link is not independently confirmed.
+4. **Tempo Energy (Greenhouse) and Tempo.io (Ashby) stay separate**; nothing changed on either name.
+
+Verified on Neon: all 14 corrections report "already done" on a second run; 9 companies are disabled in total, none failing among the active ones; 24,377 jobs, none changed (0 rewritten, 0 status, reason or level changes), all reproduce their stored verdict; nothing deleted; closing off. Tests: ATS 460, database 2, API 20; typecheck passes (run on the branch, whose files are identical to main after the merge, as main had no other new commits).
+
+Remote main is `d36765b`. Not done: the **production** registry still needs `npm run registry:correct -w @zobhira/ats -- --write`; no deployment or scheduling.

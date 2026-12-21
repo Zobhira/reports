@@ -28,7 +28,7 @@ The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day tria
 
 | Branch | State |
 |---|---|
-| `main` (`1084784`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix and the timeout retry and stored source countries. The API still fetches jobs live |
+| `main` (`d36765b`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix and the timeout retry and stored source countries. The API still fetches jobs live |
 | `feat/job-storage-phase1`, `fix/oracle-shortfall`, `fix/apply-links`, `fix/collection-retry`, `fix/eligibility-evidence` | Merged |
 | `feat/experience-step2b1` | Superseded; never merge |
 
@@ -41,7 +41,7 @@ The Neon development database has the migration `20261221000000_jobs` applied an
 ## Verified results
 
 - 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests on `main`: ATS 454, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
+- Tests on `main`: ATS 460, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
 - Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
 
 ## How to run
@@ -64,7 +64,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 - Timeout retry merged: temporary timeouts and dropped connections are retried at most twice in the shared HTTP client (see `2026-12-21-collection-retry-merge.md`); permanent errors are not retried. The HighLevel timeout in that run is resolved.
 - Source countries are now stored (`jobs.countries`, migration `20261221120000_job_countries`, applied to the development database, NOT yet to any production database). Verdicts reproduce from stored fields for all 2,394 jobs; no eligibility changes (see `2026-12-21-eligibility-evidence-merge.md`). The development database holds 2,394 jobs from 33 companies; migrations applied: baseline, jobs, job_countries.
 - Full manual collection of all 738 active non-Workday companies into the development database, run twice (see `2026-12-21-full-collection.md` and the per-company CSV): 24,341 jobs from 623 companies (20,188 eligible, 4,153 unclear), 275 MB, 31.8 and 29.4 min. Repeat created 0 and changed no eligibility. No critical issue. 14 companies return 404 (stale boards, not removed). 3 Oracle boards stay incomplete. Closing, deletion, scheduling and the public API untouched. Assumed storage limit 500 MB (the real limit is not known); about 225 MB headroom remains.
-- Stale boards (branch `fix/stale-registry-boards`, `3e69acf`, local only, awaiting approval to push/merge; see `2026-12-21-stale-registry-boards.md`): of the 14 companies that returned 404, 5 moved to new Ashby boards (36 jobs collected on Neon, repeat idempotent), 8 disabled with the reason kept, Instabase left failing (board exists but its feed is not readable). Neon now 24,377 jobs, 275.6 MB. The correction was applied to the development database only; production still needs `npm run registry:correct`.
+- Stale boards: **merged**, remote main = `d36765b1633202659ca772e4249c25e4dc537230` (branch `fix/stale-registry-boards`; see `2026-12-21-stale-registry-boards.md`). Of the 14 companies with 404s: 5 moved to new Ashby boards (Cribl mapping not independently confirmed; Verge Genomics renamed Verge Labs), 9 disabled with the reason kept (incl. Instabase, whose feed is unreadable). Tempo Energy and Tempo.io stay separate. Neon: 24,377 jobs, 275.6 MB, no failing active companies. Applied to the development database only; production still needs `npm run registry:correct -w @zobhira/ats -- --write`. Tests ATS 460, database 2, API 20.
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.
