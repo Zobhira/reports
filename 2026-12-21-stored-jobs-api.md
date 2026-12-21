@@ -1,6 +1,6 @@
 # Stored Jobs API, first version (read-only)
 
-2026-12-21. Branch `feat/stored-jobs-api`, commit `9b9e47b`, built on main `f77e43a`. **Local only: not pushed or merged.** No schema change, no scheduling or deployment, and the existing live endpoints are unchanged.
+2026-12-21. Branch `feat/stored-jobs-api`, commit `9b9e47b`, built on main `f77e43a`. **Approved, pushed and merged:** merge commit **`729ea517de927611509b05880e0a4de5afe9477b`** is the remote main (local and remote verified equal). Before merging, ATS 483, database 2, API 31 tests and typecheck all passed on the branch; the branch was level with main, so main has the same code. No schema change, no scheduling or deployment, and the existing live endpoints are unchanged.
 
 ## What was added
 
@@ -58,7 +58,6 @@ Nothing was written to the database.
 - The summary does five grouped queries; 2.3 s over Neon, faster on a local database. It can be cached later if needed.
 - The admin web app is unchanged and still uses the live endpoints. Switching its pages to these endpoints is the next step.
 
-## For your decision
+## Next (not started)
 
-1. Push and merge `feat/stored-jobs-api` (`9b9e47b`)?
-2. After that, which comes first: switch the admin Jobs and Dashboard pages to these endpoints, or add the collection-runs and registry-health endpoints?
+Waiting for your instructions. Candidates: switch the admin Jobs and Dashboard pages to these endpoints, or add collection-run and registry-health endpoints. The admin app is unchanged.
