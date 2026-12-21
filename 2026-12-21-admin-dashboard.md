@@ -1,6 +1,6 @@
 # Admin Dashboard, first version
 
-2026-12-21. Branch `feat/admin-dashboard`, built on main `fc1130c`. **Local only: not pushed or merged.** Admin app only: no change to extraction logic, the database schema, collection behaviour or any API; no scheduling or deployment.
+2026-12-21. Branch `feat/admin-dashboard`, built on main `fc1130c`. **Approved, pushed and merged:** merge commit **`61d2e5a8963c90f87137268c0842d66d9d59dd5d`** is the remote main (local and remote verified equal). Before merging, on the branch: ATS 483, database 2, API 36 tests, typecheck and the admin build all passed. Admin app only: no change to extraction logic, the database schema, collection behaviour or any API; no scheduling or deployment.
 
 ## What the Dashboard shows (all from the existing read-only admin APIs)
 
@@ -31,6 +31,6 @@ Existing Breadcrumbs, Table and Badge; the shared `jobMeta` labels and colours. 
 - "Closed jobs 0" is shown with "closing is not switched on", since closing is simulation only.
 - No time-series or trends: the data has only one day of collections.
 
-## For your decision
+## Next (not started)
 
-Push and merge `feat/admin-dashboard`?
+Waiting for your instructions.
