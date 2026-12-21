@@ -1,6 +1,6 @@
 # Admin Panel errors on main `6d52e04`: findings and fix
 
-2026-12-22. Branch `fix/admin-panel-errors` (commit `2296bbb`), built on main `6d52e04`. **Local only: not pushed or merged.** The admin security guard was not changed. The Eligibility Review UI was not started.
+2026-12-22. Branch `fix/admin-panel-errors` (commit `2296bbb`), built on main `6d52e04`. **Approved, pushed and merged:** merge commit **`a412f54ef2cce15668e1fa0fb29dbe89256724a0`** is the remote main (local and remote verified equal). Before merging: the branch changed 4 files only (the start-up note, its test, the panel message, the API entry point), the diff contained no settings values, passwords or keys, and ATS 484, database 2, API 46 tests, typecheck and the admin build all passed. No setting values from the local settings file appear in this report or in any commit. The admin security guard was not changed. The Eligibility Review UI was not started.
 
 ## What you saw (reproduced)
 
@@ -33,6 +33,6 @@ So nothing in the pages or the API code was broken: the switch was simply not on
 - Dashboard, Jobs, Collection runs, Registry health checked in Edge on real Neon data with the switch on: no error text, no page error, no failed requests (apart from the favicon).
 - **Tests:** ATS 484, database 2, API 46 (2 new) pass; typecheck passes; admin build passes (output removed). My test servers were stopped; the one on port 4000 is yours and is still running.
 
-## For your decision
+## Next (not started)
 
-Push and merge `fix/admin-panel-errors` (`2296bbb`)?
+Waiting for your instructions. The API on port 4000 still needs the restart described above.
