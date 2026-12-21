@@ -1,6 +1,6 @@
-# Fix: "Hajdú-Bihar" (Hungary) read as Bihar (India)
+# Fix: "Hajdú-Bihar" (Hungary) read as Bihar (India): merged
 
-2026-12-21. Branch `fix/foreign-region-names`, commit `6e1c964`, **local only: not pushed or merged.** Only the India place matching changed; no other eligibility rule, no scheduling, closing or API behaviour.
+2026-12-21. **Merged into main and pushed.** Branch `fix/foreign-region-names` (`6e1c964` the fix, `e006fb5` the re-judge command); merge commit **`f77e43a858dfff6e21fa58dcc9a3e9a4337f741e`**, which is the remote main. Only the India place matching changed; no other eligibility rule, no scheduling, closing or API behaviour.
 
 ## The bug
 
@@ -49,8 +49,17 @@ Legitimate jobs are untouched: Patna "Bihar" (Paytm) and "Bihar, in" (Miratech) 
 - Of the 44 Emerson jobs with "Hajdú" in the place: **37 are now ineligible; 5 correctly stay eligible** (their list also names Chandigarh, India, with Hungary, Romania and others); **2 keep the old wrong verdict** because Emerson no longer lists them (jobs 19085 and 19172, each missed once). A collection only re-judges jobs the employer still lists. With closing off they stay as they are; they would close later, or can be re-judged if you want a "re-derive stored verdicts" command (not built).
 - The earlier "44 Emerson jobs" figure was the number with Hajdú in the place; 39 of them were wrongly eligible, 5 were not.
 
-## For your decision
+## The two stale Emerson jobs (approved) and the merge
 
-1. Push and merge `fix/foreign-region-names` (`6e1c964`)?
-2. Re-judge the 2 stale Emerson jobs now (a small command), or leave them for closing?
-3. Production still needs a recollection of Emerson after this fix reaches it (nothing is on production yet).
+Jobs **19085** and **19172** are no longer listed by Emerson, so a collection could not re-judge them. A new small command does it from what is stored: `npm run rejudge -w @zobhira/ats -- --job 19085,19172` (dry run; `--write` applies). It takes explicit job ids only (at most 100), re-works the verdict from the stored title, place, countries and text, writes the old verdict to the history, updates the verdict, reason, evidence and the content fingerprint (so a later collection of the same job sees nothing new), and sets the update time. It does not close or delete anything and touches no other field.
+
+| Job | Before | After | History |
+|---|---|---|---|
+| 19085 (Debrecen, Budapest, hybrid) | eligible, in India (location) | ineligible, on-site abroad | old verdict kept |
+| 19172 (Debrecen, remote) | eligible, in India (location) | ineligible, restricted to places outside India | old verdict kept |
+
+On Neon: dry run first; then write; a repeat reports both as unchanged and writes no second history row. A fingerprint over every other job (verdict, fingerprints, update times) was **identical before and after**, history rows went from 37 to 39, eligible jobs from 20,182 to 20,180, and neither job is closed (each still shows one missed collection). With these two, all 39 wrongly eligible Hungary jobs are corrected.
+
+New tests (job store): re-judging changes verdict, reason and evidence and keeps the old verdict in history; a dry run writes nothing; a job already right and an unrelated job are untouched; an unknown id is reported; the repeat adds no history; and a later collection of the same job finds it unchanged. **Final tests: ATS 483, database 2, API 20; typecheck passes.**
+
+Production: nothing of this is on production. After it gets the fix, Emerson needs recollecting there, and the re-judge command is available for any stored job the employer no longer lists.
