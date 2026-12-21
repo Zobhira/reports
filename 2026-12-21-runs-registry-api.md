@@ -1,6 +1,6 @@
 # Collection runs and registry health API (read-only)
 
-2026-12-21. Branch `feat/runs-registry-api`, built on main `729ea51`. **Local only: not pushed or merged.** No change to collection logic, the database schema or any existing endpoint; no scheduling or deployment.
+2026-12-21. Branch `feat/runs-registry-api` (`9a9390e`), built on main `729ea51`. **Approved, pushed and merged:** merge commit **`04805318cda08b0cd54228b4c97a1fdba3299e92`** is the remote main (local and remote verified equal). Tests run on the branch before merging: ATS 483, database 2, API 36 passed; typecheck passed. No change to collection logic, the database schema or any existing endpoint; no scheduling or deployment.
 
 ## Endpoints
 
@@ -35,6 +35,6 @@ Run on a local copy of the API, queried, then stopped (my process). Nothing was 
 - The earlier full collection ran as many small runs, so there is no single run with all 738 companies; the summary and registry view give the whole picture.
 - Still waiting for the admin app to use these endpoints (not started).
 
-## For your decision
+## Next (not started)
 
-Push and merge `feat/runs-registry-api`?
+Waiting for your instructions.
