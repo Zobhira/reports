@@ -1,6 +1,6 @@
 # Zobhira: context handoff
 
-Last updated 2026-12-21, after merging job storage into `main`. Read this first in a fresh conversation.
+Last updated 2026-12-22, after merging Oracle listed skills (`main` = `64de042`). Read this first in a fresh conversation.
 
 ## Product
 
@@ -15,48 +15,60 @@ A job board for **interns to mid level (0–5 years)**, India-focused. Senior jo
 
 ## Current direction (owner's latest instruction)
 
-- Build and test the backend job collection pipeline only.
-- Use the existing **Neon** database for development and testing.
-- **Install no Docker, PostgreSQL or other infrastructure.**
-- No scheduling, deployment, VPS setup or production optimisation.
-- Merge only tested, working code into `main`, **after approval**.
-- Workday stays excluded. No additional tasks without approval.
-
-The earlier plan `2026-12-21-phase4-trial-plan.md` (local PostgreSQL, 7-day trial) is **superseded** as to setup.
+- Backend pipeline **plus local-only admin tooling** (Admin Panel and `/admin` API). Use the existing **Neon** development database.
+- **Install no Docker, PostgreSQL or other infrastructure.** No scheduling, deployment, VPS setup or production optimisation. No paid services.
+- Merge only tested, working code into `main`, **after the owner's approval**; after each merge wait for the next instruction and start no additional work.
+- Workday stays excluded. Do not scrape pages or guess URLs (Manatal apply links stay empty). Do not disguise the crawler or get around rate limits.
+- Admin endpoints are local development only (`ENABLE_ADMIN_ROUTES=true`, not production, this machine, not forwarded) and have no sign-in. The review API (`ENABLE_REVIEW_ROUTES`) likewise. Do not expose either publicly.
+- Human review decisions are kept apart from automatic eligibility and **do not change public visibility**; an override policy is not approved yet.
+- Never print or store connection strings, passwords or API keys in reports or logs.
 
 ## Code state
 
-| Branch | State |
-|---|---|
-| `main` (`f77e43a`) | Pushed. Includes jobs schema, manual collector, completeness checks, closing simulation and the Oracle paging fix and the Workable apply-link fix and the timeout retry and stored source countries. The API still fetches jobs live |
-| `feat/job-storage-phase1`, `fix/oracle-shortfall`, `fix/apply-links`, `fix/collection-retry`, `fix/eligibility-evidence` | Merged |
-| `feat/experience-step2b1` | Superseded; never merge |
+`main` = `64de042` (pushed, local = remote). Everything below is merged. Nothing is waiting except what is listed as unmerged.
 
-Merge reports: `2026-12-21-job-storage-merge.md`, `2026-12-21-oracle-shortfall.md`, `2026-12-21-apply-links.md`, `2026-12-21-collection-retry-merge.md`, `2026-12-21-eligibility-evidence-merge.md`. Collection report: `2026-12-21-full-collection.md`.
+| Area | State |
+|---|---|
+| Pipeline | Job storage, manual collector (dry run by default, `--write`), completeness checks, closing **simulation only**, Oracle paging fix, apply-link fixes, retry, stored countries, quality markers, `rejudge`, registry corrections |
+| Admin API (`/admin`, local only) | stored jobs, collection runs, registry health, eligibility review (the only endpoints that write, and only to the review tables) |
+| Admin Panel | Dashboard (counts link to Jobs), Jobs (+ detail), Collection runs (+ detail), Registry health, **Companies (legacy live view)**, Settings (stub) |
+| Eligibility review | Tables `job_review_decisions` and `job_review_history`, local API, merged |
+| Oracle | Detail request uses `expand=skills`; employer-listed skills stored in `jobs.listed_skills` apart from text skills, no requirement level; marker `TEASER_ONLY_DESCRIPTION` |
+
+**Unmerged:** `feat/admin-review-page` (`d068bf3`): the Eligibility Review page in the Admin Panel (built, browser-tested, awaiting approval to push and merge; report `2026-12-22-admin-review-page.md`). `feat/experience-step2b1` is superseded: never merge.
 
 ## Database state
 
-The Neon development database has the migration `20261221000000_jobs` applied and holds 755 jobs from 5 companies. **Do not edit that migration**; make changes in a new one.
+Neon **development** database only; the **production database has none of the migrations or data corrections** (jobs, countries, quality flags, review tables, listed skills, registry corrections, backfills, rejudge). Migrations applied on Neon: `20261221000000_jobs`, `20261221120000_job_countries`, `20261221180000_job_quality_flags`, `20261222100000_job_review_decisions`, `20261222120000_job_listed_skills`. Do not edit an applied migration; add a new one.
+
+Content: **24,404 stored jobs** (20,180 eligible, 4,185 unclear, 39 ineligible), 627 companies with jobs, 80 collection runs (all completed; 24 with failures). Registry 830 companies: 729 healthy, 0 failing, 92 never collected (all Workday, excluded), 9 disabled. Completeness: 395 complete, 13 incomplete, 330 unknown, 92 none. Quality markers: 2,731 `NO_DESCRIPTION_FROM_SOURCE`, 28 `TEASER_ONLY_DESCRIPTION` (backfill run 2026-12-22; a second run changes 0). Employer-listed skills are stored for only **6 jobs** (the test sample): the rest fill in at the next Oracle collection. Review tables are empty (test rows were removed).
 
 ## Verified results
 
-- 5-company test on Neon: 754 jobs, repeat run rewrote none, only eligible jobs public. Report: `2026-12-21-neon-smoke-test.md`.
-- Tests on `main`: ATS 483, database 2, API 20; typecheck passes. 43 storage tests also passed on Neon.
-- Completeness across 738 companies: 395 complete, 325 unknown, 4 incomplete, 14 not found. Report: `2026-12-21-completeness-closing-phase3.md`.
+- Tests on `main`: ATS 496, database 2, API 46 pass; `npm run typecheck` and the admin build pass. Admin app has no automated tests (checked by hand in a browser each time).
+- Oracle sample (24 live jobs, four tenants): eligibility, experience level, text skills and experience requirements identical to stored; only listed skills and markers changed. Detail calls median 408 ms plain vs 416 ms with skills; responses +18% (about 12.6 MB over a full Oracle run).
+- Reports are in this repository, one per feature, named `2026-12-2x-<topic>.md`; the per-feature lines below list the latest.
 
 ## How to run
 
 ```
-npm test                                            # throwaway in-memory Postgres, never Neon
+npm test                                  # throwaway in-memory Postgres, never Neon (run -w @zobhira/ats|database|api)
 npm run typecheck
+cd apps/admin && npx vite build           # then delete apps/admin/dist (not gitignored)
 npm run collect -w @zobhira/ats -- --company 12,34            # dry run
-npm run collect -w @zobhira/ats -- --company 12,34 --write    # writes to the database in .env
+npm run collect -w @zobhira/ats -- --company 12,34 --write    # writes to the Neon database in .env
+npm run quality:backfill -w @zobhira/ats [-- --write]         # sets quality markers only
+npm run rejudge -w @zobhira/ats -- --job 1,2 [--write]        # judges stored jobs again
 ```
-
-Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
+Admin Panel: set `ENABLE_ADMIN_ROUTES=true` in `apps/api/.env` (the API reads that file **only at start**, so restart it), start the API (port 4000) and `apps/admin` (port 5173). Closing is simulation only: nothing sets `closedAt`, nothing deletes.
 
 ## Open issues
 
+- **Neon list queries were slow at times** (4 to 9 s, once 18 s) and the database was unreachable for a stretch (that time, this machine's internet). Not investigated further.
+- **The API has no sign-in**, so admin and review routes are local only. Production needs a separate decision.
+- **Companies page** reads jobs live from employers' sites (legacy, slow); Settings is a stub.
+- **Employer-listed skills** are recruiter-entered and uneven (some are free text) and are not shown in the Admin Panel yet.
+- **Teaser-only descriptions** exist only where the Oracle detail is empty (28 jobs); 2,731 jobs have no usable description at all.
 - Three Oracle boards (JPMorgan, Oracle, DTCC) stay **incomplete** by decision: Oracle counts 1–3 postings it never returns. Their jobs never close; do not change this without the owner's approval.
 - Manatal jobs have no apply link by decision: the provider exposes none; no HTML scraping, no guessed URLs (see `2026-12-21-apply-links.md`). Workable links are fixed and merged.
 - Data quality audit of the 843 stored jobs (read only; see `2026-12-21-data-quality-audit.md`): main findings are Manatal links (decided), leadership/"Senior" titles graded by years alone, thin skill coverage outside software (Keka 3.3 skills a job), and 59 jobs with unclear level. Stored jobs match live providers 843/843. Awaiting the owner to choose what, if anything, to fix.
@@ -81,7 +93,7 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 - Admin Panel errors fix: **merged**, remote main = `a412f54ef2cce15668e1fa0fb29dbe89256724a0` (feature commit `2296bbb`; see `2026-12-22-admin-panel-errors.md`): root cause was the running API process having the admin guard closed (the admin switch not in its environment; the dev command reads its settings file only at start), so every /admin request was 404; code and Neon were fine. Fix: API start-up log line saying whether admin routes are on, clearer panel message; guard unchanged. To use the panel: set the admin switch in the local API settings file and restart the API. Tests ATS 484, database 2, API 46; typecheck and build pass.
 - Admin Eligibility Review page (branch `feat/admin-review-page`, `d068bf3`, local only, awaiting approval; see `2026-12-22-admin-review-page.md`): `/review` lists unclear jobs (internship, fresher, junior first) with filters (reason code, level, review state, title) kept in the URL, paging, an expandable row showing the automatic verdict and its evidence separately from the human decision, a form to record or revise Eligible/Ineligible with a reason, and decision history. Uses only the review APIs; automatic verdict and public visibility untouched. Browser-tested on Neon (4,185 unclear, 789 priority); test decisions removed afterwards. Tests ATS 484, database 2, API 46; typecheck and build pass. Open: override policy (whether a decision may ever change public visibility).
 - Oracle/Honeywell investigation (read-only, 2026-12-22, main `a412f54`; see `2026-12-22-oracle-honeywell-investigation.md`): the collector does fetch full per-job detail for Oracle. For Honeywell "Software Engr I" Pune 160453 Oracle itself returns no description, responsibilities or qualifications (also live today), so only the list teaser is stored (366 chars, template placeholders, not flagged); the other Pune job and both Bangalore jobs are complete. Real connector gap: Oracle returns a structured skills list only with `expand=all`, which the connector does not request (160453 has 4). Scope: 2,563 of 8,310 Oracle jobs have empty detail text (Honeywell 18 of 252). Options: flag teaser-only descriptions, then merge employer-listed skills; nothing changed, awaiting approval.
-- Oracle listed skills + teaser marker (branch `feat/oracle-listed-skills`, `1abb467` and `93b4827`, local only, awaiting approval; see `2026-12-22-oracle-listed-skills.md`): connector requests `expand=skills`; new `jobs.listed_skills` column (additive migration `20261222120000_job_listed_skills`, applied to the Neon dev database only) stores employer-listed skills with original name, source and normalised terms, apart from text skills and with no requirement level; new quality marker `TEASER_ONLY_DESCRIPTION` (28 jobs on Neon, not the 2,563 first estimated). Sample of 24 live jobs: eligibility, experience level, text skills identical to stored; only listed skills and markers changed on 10 written Honeywell jobs; perf median call time unchanged, responses +18% (about 12.6 MB over a full Oracle run). No full re-collection. Tests ATS 496, database 2, API 46; typecheck and build pass.
+- Oracle listed skills + teaser marker: **merged**, remote main = `64de042a6d656ba904168ab4940dad39e1d47ed4` (feature commits `1abb467`, `93b4827`; see `2026-12-22-oracle-listed-skills.md` and `2026-12-22-oracle-listed-skills-merge.md`): connector requests `expand=skills`; `jobs.listed_skills` (employer-listed skills: original name, source, id, section, normalised terms; no requirement level) apart from text skills; marker `TEASER_ONLY_DESCRIPTION` (28 jobs). Migration applied to the Neon dev database only. Quality backfill run on Neon: only quality markers changed (hash of every other column identical before and after), repeat run changes 0. **No full Oracle collection has been run.**
 - 325 companies cannot be verified complete, so their jobs would never close.
 - Jobs that disappear stay public in the new tables. Do not serve the API from them yet.
 - Large boards can exceed the 10-second request timeout when many are read at once.
@@ -96,4 +108,4 @@ Closing is simulation only: nothing sets `closedAt`, and nothing deletes.
 
 ## Next step
 
-Both merges are done. **Wait for the owner's next instructions.**
+**Wait for the owner's next instructions.** Candidates already discussed, none started: approve and merge `feat/admin-review-page`; run the Oracle collection to fill in listed skills (the owner said "not yet"); show employer-listed skills on the Admin job page; the eligibility override policy; registry actions and starting a collection from the panel (see `2026-12-22-admin-panel-audit.md`); a data-quality page; closing rule for incomplete lists; Manatal jobs with no apply link (505).
