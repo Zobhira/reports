@@ -1,6 +1,6 @@
 # Admin Registry Health page
 
-2026-12-21. Branch `feat/admin-registry-page` (commit `c367b9a`), built on main `5ecb1ad`. **Local only: not pushed or merged.** Admin app only; no API, schema, extraction, collection, scheduling or deployment change.
+2026-12-21. Branch `feat/admin-registry-page` (commit `c367b9a`), built on main `5ecb1ad`. **Approved, pushed and merged:** merge commit **`142cf0d998c383947338c08b9bea1976b4cbc71f`** is the remote main (local and remote verified equal). Before merging, on the branch: ATS 483, database 2, API 36 tests, typecheck and the admin build all passed. Admin app only; no API, schema, extraction, collection, scheduling or deployment change.
 
 ## What was built
 
@@ -24,12 +24,16 @@
 - **Issue found and fixed:** the same error text appeared twice in an opened row (once as "Last error", once in the latest result); it now shows once.
 - **Tests:** ATS 483, database 2, API 36 pass; typecheck and the admin build pass (build output removed). The servers I started were stopped. Nothing was written to the database.
 
+## Health and completeness stay separate (your instruction)
+
+They are two different statuses and the page keeps them apart everywhere: **health** says how the company's collection is doing (healthy, failing, never collected, disabled); **completeness** says whether the job list read in the latest collection was complete (complete, incomplete, unknown, not collected yet). They are separate columns with their own badges and colours, separate filters (`health=` and `completeness=` in the address) and separate counts (health tiles on the page; completeness counts on the Dashboard). Neither is derived from the other: for example three Oracle companies are healthy and also "list incomplete", and a disabled company can show a completeness from its last run. Nothing was changed for this; it already worked that way.
+
 ## Notes
 
 - "Last error" can be set on a healthy company: the API keeps the note from a collection that succeeded but could not prove the list complete (for example the three Oracle companies above). It is shown as it is stored.
 - The latest-result view in a row reads only that company's row in its latest run; there is no per-company run history yet (it would need an API addition).
 - No sorting by column; companies are in id order.
 
-## For your decision
+## Next (not started)
 
-Push and merge `feat/admin-registry-page` (`c367b9a`)?
+Waiting for your instructions.
