@@ -1,6 +1,6 @@
 # Zobhira: context handoff
 
-Last updated 2026-12-22, after merging Job Quality Gate stage 2 (`main` = `36bf3a5`). Read this first in a fresh conversation.
+Last updated 2026-12-22, after merging the Admin Quality Gate visibility (`main` = `4cb08cc`). Read this first in a fresh conversation.
 
 ## Product
 
@@ -25,7 +25,7 @@ A job board for **interns to mid level (0–5 years)**, India-focused. Senior jo
 
 ## Code state
 
-`main` = `36bf3a54a4806557dfde7ee9735aa03419c9d33a` (pushed, local = remote; Quality Gate stage 2 merged on top of `d3ce9b4`, stage 1 on top of `bc3467a`). Everything below is merged. Nothing is waiting except what is listed as unmerged.
+`main` = `4cb08ccdbe6512caec13f76680cb8fc6beadf90c` (pushed, local = remote; Admin Quality Gate visibility merged on top of `36bf3a5`, stage 2 on `d3ce9b4`, stage 1 on `bc3467a`). Everything below is merged. Nothing is waiting except what is listed as unmerged.
 
 | Area | State |
 |---|---|
@@ -115,5 +115,5 @@ Admin Panel: set `ENABLE_ADMIN_ROUTES=true` in `apps/api/.env` (the API reads th
 
 ## Next step
 
-**Wait for the owner's next instructions.** Quality Gate audit 2 (24,621 jobs, after run 81) supersedes the first audit's counts. - ADMIN QUALITY GATE VISIBILITY built, LOCAL ONLY (branch `feat/admin-quality-gate`, commit `8ced112`, on main `36bf3a5`; NOT pushed, NOT merged, awaiting approval; report `2026-12-22-admin-quality-gate-visibility.md`): read-only admin API filters `quality` and `reason`, per-job quality block and checklist, summary counts; Jobs page filters and badge (old Quality column renamed Source markers); Quality Checklist on the job page; Dashboard Quality Gate tiles; run detail shows qualityChanged as "Quality rows rewritten". Stale, outdated or missing results read as Not computed and hide stored content. Quality is kept apart from eligibility and review decisions. Tested on real Neon in a browser (tiles 16,790 / 4,522 / 3,270 / 39 / 0; stale test on company 626 then restored). Tests: ATS 569, API 55, database 2, typecheck and admin build pass.
-Pending the owner's decision: review and approve `feat/admin-quality-gate` before any push or merge. Not started and not approved: a full collection with the quality hook, public skill search, any change to public API visibility, job closing or deletion, human eligibility overrides, scheduling, deployment.
+**Wait for the owner's next instructions.** Quality Gate audit 2 (24,621 jobs, after run 81) supersedes the first audit's counts. - ADMIN QUALITY GATE VISIBILITY (APPROVED, pushed and MERGED into main as `4cb08cc`; merge report `2026-12-22-admin-quality-gate-merge.md`; branch `feat/admin-quality-gate`, commit `8ced112`; ATS 569, API 55, database 2, typecheck and admin build pass on merged main; quality status, automatic eligibility and human review decisions stay separate; report `2026-12-22-admin-quality-gate-visibility.md`): read-only admin API filters `quality` and `reason`, per-job quality block and checklist, summary counts; Jobs page filters and badge (old Quality column renamed Source markers); Quality Checklist on the job page; Dashboard Quality Gate tiles; run detail shows qualityChanged as "Quality rows rewritten". Stale, outdated or missing results read as Not computed and hide stored content. Quality is kept apart from eligibility and review decisions. Tested on real Neon in a browser (tiles 16,790 / 4,522 / 3,270 / 39 / 0; stale test on company 626 then restored). Tests: ATS 569, API 55, database 2, typecheck and admin build pass.
+Pending the owner's decision: nothing is in progress. Main is `4cb08ccdbe6512caec13f76680cb8fc6beadf90c`. Not started and not approved: a full collection with the quality hook, public skill search, any change to public API visibility, job closing or deletion, human eligibility overrides, scheduling, deployment. Wait for instructions; start nothing.
