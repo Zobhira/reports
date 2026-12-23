@@ -1,7 +1,7 @@
 # Legacy API retirement, stage 1: Admin guard on all /companies routes
 
 Date: 2026-12-23
-Branch `feat/guard-companies-routes` (commit `68030c9`), based on main `0a904a3`. **Committed locally only. Not pushed, not merged.**
+Branch `feat/guard-companies-routes` (`68030c9`), based on main `0a904a3`. **MERGED to main `cd05fbc646bdc18ad6110d8b356d16dd1ef20689` on 2026-12-23 after owner approval (see section 5).**
 No Admin page migrated, no route deleted, no schema or data change, no collection, closing, scheduling or deployment. Neon was read by the Admin Panel during the browser smoke test only (normal page loads).
 
 ## 1. The change
@@ -41,6 +41,14 @@ I did not click a company row (that triggers the legacy live employer call); its
 - A deployed API (production, or any request through a proxy) no longer exposes the company registry (tokens, careers URLs, tiers) or the live employer route, and visitors can no longer make the API call employers.
 - Locally nothing changes as long as `ENABLE_ADMIN_ROUTES=true` is in `apps/api/.env`. Without it the Companies page, the Jobs company search and the Registry provider filter show "did not answer", like every other Admin page.
 - Not done yet (as instructed): stage 2 (move Companies row list and Job page to stored data) and stage 3 (delete the live route, `getCompanyJobs`, `ENABLE_REVIEW_ROUTES`).
+
+## 5. Merge (2026-12-23, owner approved)
+
+Branch pushed, merged into main with a merge commit, main pushed. Local and remote main agree: `cd05fbc646bdc18ad6110d8b356d16dd1ef20689` (main was `0a904a3`). The merge changed 5 files: `app.ts` (the guard line), the new `companies.guard.test.ts` and three existing test files. **The guard file `localAdminOnly.ts` is not among them: it is unchanged.** `app.ts` on main holds `app.use('/companies', localAdminOnly)` in front of the companies router, so all `/companies*` routes (list, providers, one company, `/jobs`, `/jobs/review`) are protected; `/public` and `/health` are outside it.
+
+On merged main: ATS 600, API 133, database 2 tests pass; typecheck passes; admin build passes (local runs, no CI).
+
+Stage 2 (move the Admin Companies row list and Job page to stored data) and stage 3 (delete the live route, `getCompanyJobs`, `ENABLE_REVIEW_ROUTES`) are **not started**, as instructed.
 
 ## Not done
 
