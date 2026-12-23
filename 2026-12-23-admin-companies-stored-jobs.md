@@ -1,7 +1,7 @@
 # Legacy API retirement, stage 2: Admin Companies page reads stored jobs
 
 Date: 2026-12-23
-Branch `feat/admin-companies-stored-jobs`, based on main `cd05fbc`. **Committed locally only (commit `8f6dac4`). Not pushed, not merged.**
+Branch `feat/admin-companies-stored-jobs`, based on main `cd05fbc`. commit `8f6dac4`. **MERGED to main `b37924c9a7ceb852f34845beb9fcca1c5b62975b` on 2026-12-23 after owner approval (see section 4).**
 Admin-only change (3 files). The backend legacy routes are NOT deleted (stage 3). No collection, schema, data, closing, scheduling or deployment change.
 
 ## 1. What changed
@@ -29,6 +29,16 @@ Neon use: about 140 small reads from the Admin pages and company checks; no writ
 
 - The page now shows only what was collected and stored; the live "what does the employer list right now" view is gone, as the owner's plan intended (the open question on an Admin-only live button is not needed unless the owner wants it).
 - The old live route still exists on the API behind the Admin guard until stage 3.
+
+## 4. Merge (2026-12-23, owner approved)
+
+Branch pushed, merged into main with a merge commit, main pushed. Local and remote main agree: `b37924c9a7ceb852f34845beb9fcca1c5b62975b` (main was `cd05fbc`). The merge changed exactly the four Admin files (`App.tsx`, `lib/api.ts`, `pages/Companies.tsx`, and the deleted `pages/JobDetail.tsx`); no API, schema or backend route file. On merged main: ATS 600, API 133, database 2 tests pass; typecheck passes; admin build passes (local runs, no CI).
+
+**Browser check repeated on merged main** (real Neon data, my own servers, stopped afterwards): company with jobs (47 of 169; Junior filter 2; first job opened `/jobs/461`; Back returned to `/companies`; link "See all" is `/jobs?company=1`), company with 184 jobs (50 rows, Load more gave 100), company with none (0 and the empty message). **No live employer requests: 281 browser requests, 0 to any host other than my local API and Vite, 0 to `/companies/:id/jobs`; the API log (144 requests) has 0 hits on that route.** Two earlier repeat runs failed or sampled too early because Neon answered slowly while the test suites ran at the same time (my test script used fixed waits); the script now waits for the page to finish loading, and the page code was not changed. Preserved as merged: stored-job paging (50 per page, Load more), the level filter, the India-open and all-stored counts, "See all in Jobs", and navigation to `/jobs/:id`.
+
+**Bookmarks no longer supported:** old links of the form `/companies/:companyId/jobs/:externalId` (the removed live job page) are not supported any more. They show an empty page, like any unknown Admin address, and there is no redirect (the page was reachable only from the Companies row, and those links now point to `/jobs/:id`). Use the Jobs page or the company row to find a job.
+
+**Not touched:** the backend legacy routes (`/companies/:id/jobs` and `/jobs/review`) still exist behind the Admin guard until stage 3, which is **not started**.
 
 ## Not done
 
