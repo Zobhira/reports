@@ -1,7 +1,7 @@
 # Step 2: foreign jobs wrongly judged India-eligible
 
 Date: 2026-12-23
-Branch `fix/india-eligibility-false-positives`, commit `f49ffab`, on main `14ca871`. **Pushed as a branch only. Not merged. No stored data was changed.**
+Branch `fix/india-eligibility-false-positives`, commit `f49ffab`. **MERGED to main `d279d5b3551e5e51cbcbb4a73c2215a0965c2a2e` on 2026-12-23 after owner approval, and the 16 stored verdicts were re-judged on Neon development (section 9).**
 No freshness work, no eligibility-unrelated change, no Quality Gate or review change.
 
 ## 1. Root cause of each of the 15 (plus one more)
@@ -90,6 +90,34 @@ Stored verdicts are written when a job is collected or re-judged. This change do
 4. 160 Keka jobs have an empty location and stay unclear; nothing was changed for them.
 5. No CI exists; all results above are local runs.
 
+## 9. Merge and data change (done 2026-12-23, owner approved)
+
+1. Main was still `14ca871`; the branch was based on it and its diff was exactly the 4 intended files. Merged with a merge commit and pushed: main `d279d5b3551e5e51cbcbb4a73c2215a0965c2a2e`. (The PR was opened by the owner; I could not click merge, so the merge was done locally and pushed.)
+2. Rollback snapshot saved before writing: `2026-12-23-rejudge-16-rollback-snapshot.md` (verdict, evidence, location of the 16, plus fingerprints of everything else).
+3. `rejudge --write` ran for exactly those 16 ids on Neon development: all 16 `eligible/IN_LOCATION` -> `ineligible/FOREIGN_ONSITE`; "Quality recomputed for 16 job(s)".
+
+Verification after the write (before and after snapshots compared):
+
+| Check | Result |
+|---|---|
+| Eligibility history | 16 new rows, one per job, each holding the old `eligible/IN_LOCATION` verdict with its evidence (history 39 -> 55) |
+| Quality Gate of the 16 | all now EXCLUDED_NOT_ELIGIBLE, current (rules version 1, not stale); before: all PUBLIC_READY |
+| Quality counts | Public-ready 16,790 -> 16,774; Excluded 39 -> 55; Needs review 4,522 and Missing source data 3,270 unchanged |
+| Eligibility counts | eligible 20,391 -> 20,375; ineligible 39 -> 55; unclear 4,191 unchanged |
+| All other jobs (fingerprint of every other row) | identical |
+| All other quality rows | identical |
+| Experience requirements (24,759 rows; the 16 jobs' 10 rows too) | identical |
+| Review decisions and review history | none exist; unchanged |
+| The 16 jobs' title, location, countries, experience level, closed state | unchanged |
+| Admin India filter after | India-open 20,375, Public-ready India 16,774 (260 remote open to India); `in`, `IND`, `India` agree; the filter's foreign-country guard now finds 0 jobs to exclude |
+| Tests on merged main | ATS 593, API 73, database 2 pass; typecheck pass |
+
+Nothing was deleted, closed or hidden by hand; the 16 jobs are still stored with their original data.
+
+## Public catalog policy (owner decision, 2026-12-23)
+
+Public jobs = India-based jobs and remote jobs explicitly open to India. Foreign on-site and hybrid jobs stay excluded. This matches what the Quality Gate and the India filter do now. No public API was built.
+
 ## Not done
 
-No merge, no production write, no freshness work, no Quality Gate or review change, no data change. The PR is not created (no GitHub access from here); compare URL for you: the branch `fix/india-eligibility-false-positives` against `main`.
+No public API, no freshness work, no job closing or deletion, no scheduling, no deployment.
