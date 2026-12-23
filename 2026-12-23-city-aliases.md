@@ -1,7 +1,7 @@
 # City aliases for job search
 
 Date: 2026-12-23
-Branch `feat/city-aliases`, based on main `ce12581`, commit below. **Committed locally only. Not pushed, not merged.**
+Branch `feat/city-aliases` (`3685b88`), based on main `ce12581`. **MERGED to main `fcad9f2745c0c28b862c71dec4bf710bdde8ee6c` on 2026-12-23 after owner approval (see section 8).**
 No schema change, no change to stored job data, no collection, closing, scheduling or deployment. The Admin UI was not edited (its location box sends the same text; only the matching behind it changed).
 
 ## 1. What changed
@@ -84,6 +84,23 @@ Reading it:
 - A typed text with a state or country after the city ("Bangalore, Karnataka") is a plain substring match, not an alias match.
 - Location is still matched as text; there is no city table or geocoding.
 
+## 8. Merge (2026-12-23, owner approved)
+
+The branch was pushed and merged into main with a merge commit, then main was pushed. Local and remote main agree: `fcad9f2745c0c28b862c71dec4bf710bdde8ee6c` (main was still `ce12581` before the merge; 8 files, 299 lines added, 9 removed). On merged main: ATS 600, API 98, database 2 tests pass; typecheck passes; admin build passes. No CI exists; these are local runs.
+
+Preserved as merged: the shared city alias rule (one list, one SQL condition for the public search, admin Jobs and admin Skills), additional-location matching, the city plus India filter regression fix (both conditions in AND, with its regression fixture), the employer's spelling in data and responses.
+
+**Broad location text, checked on real data through the real routes:**
+
+| Request | Result |
+|---|---|
+| admin Jobs, location "a" (matches over 20,000 jobs) | **400 `location_too_broad`**, no list |
+| admin Jobs, location "e" and "," (under 20,000 matches) | 200, answered in full and correctly, but slow: about 4 and 7 seconds |
+| admin Jobs, location "bangalore" | 200, total 5,815 |
+| admin Skills and public search, location "a" | 200, 16,464 Public-ready jobs, a plain substring answered in full (counting runs in the database, so no cap is needed there) |
+
+So a broad text is either refused clearly or answered completely; it is never a silently shortened list. Known limit: very broad texts under the cap are slow in the admin Jobs list only, because the list first collects the matching job ids. This is an admin-only screen and real cities are fast; if it matters later, the list can be moved to a database-side condition (more work, not started).
+
 ## Not done
 
-No push, no merge, no schema or data change, no collection, closing, scheduling or deployment.
+No schema change, no stored-data change, no collection, closing, scheduling or deployment. No additional implementation started.
