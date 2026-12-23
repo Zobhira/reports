@@ -1,7 +1,7 @@
 # Legacy API retirement, stage 3: the live company jobs routes are removed
 
 Date: 2026-12-24
-Branch `feat/retire-live-company-jobs` (commit `7f5efe1`), based on main `b37924c`. **Committed locally only. Not pushed, not merged.**
+Branch `feat/retire-live-company-jobs` (commit `7f5efe1`), based on main `b37924c`. **MERGED to main `91a1d1314fa872c51005f088902d9db17f424c55` on 2026-12-24 after owner approval (see section 7).**
 API-only change (6 files, 40 lines added, 323 removed). No schema, data, collection behavior, closing, scheduling or deployment change. `packages/ats` and `packages/database` have **0 changed files**.
 
 ## 1. What was removed
@@ -49,6 +49,19 @@ My own API (port 4001) and Vite (5174), headless Chrome, both stopped afterwards
 - The old Admin address `/companies/:id/jobs/:externalId` was already unsupported (stage 2); the API now also answers 404 for it.
 - Older documents under `docs/` still describe the live route as history; not edited.
 - The "Review" setting named in older reports is gone; the Admin Eligibility review page uses `/admin/review/*`, which is unrelated and unchanged.
+
+## 7. Merge (2026-12-24, owner approved)
+
+Branch (`7f5efe1`) pushed, merged into main with a merge commit, main pushed. Local and remote main agree: `91a1d1314fa872c51005f088902d9db17f424c55` (main was `b37924c`). The merge changed six API files only (`.env.example`, `app.ts`, the companies routes, service, guard test, and the deleted `companyJobs.test.ts`); **0 files in `packages/`, and `localAdminOnly.ts` is unchanged.** On merged main: ATS 600, API 125, database 2 tests pass; typecheck passes; admin build passes (local runs, no CI).
+
+Confirmed on merged main:
+- **Legacy live-job and review endpoints are removed.** `GET /companies/:id/jobs` and `/jobs/review` no longer exist; every other address under `/companies` is a JSON 404 (tested for local Admin too, and for POST, PUT, DELETE). `ENABLE_REVIEW_ROUTES` is gone from code and `.env.example`.
+- **Registry endpoints remain local-admin-only.** `/companies`, `/companies/providers`, `/companies/:id` answer 404 with the switch off, in production, forwarded (five headers) or non-local; local Admin use is unchanged (tests).
+- **Public search works unchanged.** `/public/jobs` and `/public/jobs/:id` code is untouched, their tests pass, and the earlier live probe returned the same answers.
+- **ATS collectors and manual collection commands intact.** `packages/ats` has 0 changed files; its scripts (`collect`, `provider-run`, `quality:*`, `rejudge`, `discovery:*` and the others) are as before; the collector still fetches through the connectors; the 600 ATS tests pass. I did not run a collection (not asked).
+- **API requests cannot trigger employer fetches.** The API source imports no connectors (a test scans for it) and a test with a trapped `fetch` shows zero outbound requests from every registry, retired, public, Admin and health route.
+
+Nothing further was started.
 
 ## Not done
 
