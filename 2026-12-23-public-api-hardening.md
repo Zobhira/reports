@@ -1,7 +1,7 @@
 # Public API hardening and structured logging
 
 Date: 2026-12-23
-Branch `feat/public-api-hardening` (commit `82dc37e`), based on main `fcad9f2`. **Committed locally only. Not pushed, not merged.**
+Branch `feat/public-api-hardening` (`82dc37e`), based on main `fcad9f2`. **MERGED to main `0a904a3bb4ffbab62dfcf8db82448cc4d5a650dc` on 2026-12-23 after owner approval (see section 6).**
 No schema change, no stored-data change, no collection, closing, scheduling or deployment. No Redis or outside service. No new dependency (the `cors` package was already used).
 Public search results, India eligibility and the Quality Gate were not touched (the public search tests pass unchanged, and a live search for "bangalore" still returns 5,496 on Neon).
 
@@ -73,6 +73,16 @@ New tests cover: limit, headers, 429, window reopening, forged forwarded address
 - Real client addresses behind a proxy need `PUBLIC_TRUST_PROXY_HOPS` set correctly at deployment; wrong values either merge all callers into the proxy's address or let a caller choose their own.
 - The old open route `/companies/:id/jobs` is still outside these protections (the owner chose to keep it for now); it is the first thing to retire before a public launch.
 - Admin routes log like all others (endpoint pattern and code, no query values).
+
+## 6. Merge (2026-12-23, owner approved)
+
+Branch pushed, merged into main with a merge commit, main pushed. Local and remote main agree: `0a904a3bb4ffbab62dfcf8db82448cc4d5a650dc` (main was `fcad9f2`; 16 files, 813 lines added, 35 removed). None of the admin guard, schema, quality or eligibility files were changed by the merge. On merged main: ATS 600, API 126, database 2 tests pass; typecheck passes; admin build passes (local runs, no CI).
+
+**Rate limit is per process and resets on restart (documented):** the counts live in the memory of one API process. Restarting the API clears them, and if several API processes run each has its own counts, so the real ceiling is the limit times the number of processes. A shared limit (or the proxy's own) is a deployment decision, not started. This is also stated in `rateLimit.ts` and section 5 above.
+
+**Sensitive data check on merged main.** A live run on Neon (my own API on port 4001, stopped afterwards) sent search, bad input, missing job, over-limit and admin requests. The responses and the log lines were then searched for the database host, user name and password taken from the local settings: **0 found**. No IP address appears in any log line (only the one-way clientId). Query text is not logged. The test suite additionally plants a password, host and file path in a fake database failure: none reaches the response, headers or log. Results unchanged (search "bangalore" 5,496).
+
+Preserved as merged: public rate limit with headers and 429, configurable CORS allow-list, safe errors with request id, structured logging, input bounds, and the unchanged Admin guard and Admin CORS.
 
 ## Not done
 
