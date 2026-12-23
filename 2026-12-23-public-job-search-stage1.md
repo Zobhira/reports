@@ -1,7 +1,7 @@
 # Public Job Search API, stage 1
 
 Date: 2026-12-23
-Branch `feat/public-job-search`, based on main `d279d5b`. **Committed locally only. Not pushed, not merged.**
+Branch `feat/public-job-search` (`0331698`), based on main `d279d5b`. **MERGED to main `ce1258176b19ec2d4284b62a7c7416706c375423` on 2026-12-23 after owner approval (see section 8).**
 No change to the Admin UI, the database schema, collection, eligibility decisions, job closing, scheduling or deployment. New files plus one line in `app.ts` that mounts the router.
 
 ## 1. What it is
@@ -101,6 +101,18 @@ No index or schema change was made. If search speed matters later, an index on t
 6. **Old route:** the existing live-fetch route `/companies/:id/jobs` is still there and still ignores the Quality Gate. It was not touched (outside this stage); the audit asked for it to be retired before any public launch.
 7. The public numeric job id is the internal id. Only public jobs can be fetched by it, so nothing else is revealed; a different public id can be introduced later if wanted.
 
+## 8. Merge (2026-12-23, owner approved)
+
+Design decisions confirmed by the owner: short summary in search results, full sanitized description only in the detail route, the old live company route stays for now, no pagination index yet. The real-data smoke test (`2026-12-23-public-search-smoke-test.md`) found no defect.
+
+The branch was pushed, then merged into main with a merge commit and pushed. Local and remote main agree: `ce1258176b19ec2d4284b62a7c7416706c375423` (main was still `d279d5b` before the merge; the merge adds exactly the 5 intended files, 547 lines). On merged main: ATS 593, API 90, database 2 tests pass; typecheck passes; admin build passes. No CI exists; these are local runs.
+
+All safeguards are preserved as merged: current non-stale PUBLIC_READY only, automatic India eligibility (human review never read), not closed, http(s) apply link, exact safe fields, plain-text sanitized descriptions, stable newest-first pagination with totals, unverified jobs labelled, no outbound requests.
+
+## Pending search improvement (recorded, not implemented)
+
+City aliases: "Bengaluru" and "Bangalore" are matched as typed, so each finds only its own spelling (3,470 and 2,129 jobs). A small alias step (for example Bengaluru/Bangalore, Gurugram/Gurgaon, Mumbai/Bombay) is to be added later. Not started.
+
 ## Not done
 
-No push, no merge, no admin UI, schema, collection or eligibility change, no closing, scheduling or deployment.
+No schema change, no collection change, no job closing, scheduling or deployment. Not started: hardening (rate limit, public CORS), retiring the old live company route, cursor pages, the sort-date index, freshness rule.
